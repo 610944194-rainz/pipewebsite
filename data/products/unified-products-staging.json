@@ -2098942,11 +2098942,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2099005,7 +2099005,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2102231,120 +2102231,6 @@
     }
   },
   {
-    "id": "gqtobaccos-14373",
-    "source": "gqtobaccos",
-    "sourceProductId": "14373",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/john-brumfit-great-british-classics-bent-pot/",
-    "entityType": "offer",
-    "displayName": "John Brumfit - Great British Classics \"Zulu\"",
-    "displayNameEn": "John Brumfit - Great British Classics \"Zulu\"",
-    "displayNameZh": null,
-    "rawTitle": "John Brumfit - Great British Classics \"Zulu\"",
-    "brand": {
-      "rawName": "John Brumfit",
-      "canonicalName": "John Brumfit",
-      "slug": "john-brumfit",
-      "zhName": null,
-      "country": null,
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": "Zulu",
-      "shapeSlug": "zulu",
-      "shapeZhName": null,
-      "finish": "Smooth",
-      "finishSlug": "smooth",
-      "finishZhName": "光面",
-      "bowlMaterial": "Briar",
-      "bowlMaterialSlug": "briar",
-      "bowlMaterialZhName": "石楠木",
-      "stemMaterial": "Tapered (Fishtail)",
-      "stemMaterialSlug": "tapered-fishtail",
-      "stemMaterialZhName": null,
-      "filter": "None",
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": true,
-        "finish": true,
-        "bowlMaterial": true,
-        "stemMaterial": true,
-        "filter": true
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 42.99,
-      "rawText": "GBP 42.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/14373/68734/zulu_1__31913__84977__20750.1728567118.jpg?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/14373/68734/zulu_1__31913__84977__20750.1728567118.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/14373/68734/zulu_1__31913__84977__20750.1728567118.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/14373/68735/zulu_2__85085__20156__11475.1728567118.jpg?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 147,
-      "heightMm": 46,
-      "weightGrams": 36,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": 18,
-      "outsideDiameterMm": 33
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "John Brumfit",
-      "title": "John Brumfit - Great British Classics \"Zulu\"",
-      "keywords": [
-        "The John Brumfit pipes are made in Italy for Gawith Hoggarth. These low/mid range pipes are made at the briars source in Italy the western world&rsquo;s largest producer of Briar pipes. The &ldquo;Great British Classics&rdquo; are a collection of traditional shapes, in a matte walnut brown finish. Unlike many other Italian pipes, these are made without filters and using Acrylic/Lucite, just good old fashioned Vulcanite. Pipe Details Pipe Material : Briar Shape :Zulu Finish : Smooth Colour : Brown Mouthpiece : Tapered (Fishtail) Filter : None Dimensions Pipe Length : 147mm Bowl Height : 46mm Pipe Width : 33 mm Chamber Width : 18 mm Pipe Weight :36 grams",
-        "Briar",
-        "Zulu",
-        "Smooth",
-        "Tapered (Fishtail)",
-        "None"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
     "id": "gqtobaccos-14374",
     "source": "gqtobaccos",
     "sourceProductId": "14374",
@@ -2102391,11 +2102277,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2102451,7 +2102337,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2102933,11 +2102819,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2102993,7 +2102879,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2104533,11 +2104419,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2104593,7 +2104479,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2106347,11 +2106233,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2106407,7 +2106293,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2106575,11 +2106461,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2106635,7 +2106521,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2107993,119 +2107879,6 @@
       "listingEligible": true,
       "publicIndexEligible": true,
       "publiclySellable": true,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
-    "id": "gqtobaccos-20460",
-    "source": "gqtobaccos",
-    "sourceProductId": "20460",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/savinelli-lancelot-smooth-natural-315-6mm/",
-    "entityType": "offer",
-    "displayName": "Savinelli - Lancelot Smooth Natural - 315 - 6mm",
-    "displayNameEn": "Savinelli - Lancelot Smooth Natural - 315 - 6mm",
-    "displayNameZh": null,
-    "rawTitle": "Savinelli - Lancelot Smooth Natural - 315 - 6mm",
-    "brand": {
-      "rawName": "Savinelli",
-      "canonicalName": "Savinelli",
-      "slug": "savinelli",
-      "zhName": "沙芬",
-      "country": "Italy",
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": "Prince",
-      "shapeSlug": "prince",
-      "shapeZhName": "王子斗",
-      "finish": "Smooth",
-      "finishSlug": "smooth",
-      "finishZhName": "光面",
-      "bowlMaterial": "Briar",
-      "bowlMaterialSlug": "briar",
-      "bowlMaterialZhName": "石楠木",
-      "stemMaterial": "Tapered Acrylic (Fishtail)",
-      "stemMaterialSlug": "tapered-acrylic-fishtail",
-      "stemMaterialZhName": null,
-      "filter": "6mm",
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": true,
-        "finish": true,
-        "bowlMaterial": true,
-        "stemMaterial": true,
-        "filter": true
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 82.99,
-      "rawText": "GBP 82.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/20460/82230/savinelli_lancelot_315_smooth_1__34887__05400__51751.1728568983.jpg?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/20460/82230/savinelli_lancelot_315_smooth_1__34887__05400__51751.1728568983.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/20460/82230/savinelli_lancelot_315_smooth_1__34887__05400__51751.1728568983.jpg?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 144,
-      "heightMm": 35,
-      "weightGrams": 44,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": 20,
-      "outsideDiameterMm": null
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "Savinelli",
-      "title": "Savinelli - Lancelot Smooth Natural - 315 - 6mm",
-      "keywords": [
-        "If we would imagine a medieval knight smoking a pipe, that pipe would be for sure the Savinelli Lancelot pipe. The attractive band is made by acrylic material and aluminum, a very light metal for not adding weight to pipe. The band's design reminds the lances used by horsemen during medieval Tournament. Takes a 6mm filter. Pipe Details Pipe Material : Briar Shape : Prince Finish : Smooth Colour : Brown Mouthpiece : Tapered Acrylic (Fishtail) Filter : 6mm Dimensions Pipe Length :144mm Bowl Height : 35 mm Bowl Width : 42 mm Chamber Width : 20 mm Pipe Weight : 44 grams",
-        "Briar",
-        "Prince",
-        "Smooth",
-        "Tapered Acrylic (Fishtail)",
-        "6mm"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2113766,118 +2113539,6 @@
       "listingEligible": true,
       "publicIndexEligible": true,
       "publiclySellable": true,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
-    "id": "gqtobaccos-23022",
-    "source": "gqtobaccos",
-    "sourceProductId": "23022",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/savinelli-granola-141-6mm-filter-pipe/",
-    "entityType": "offer",
-    "displayName": "Savinelli - Granola - 141 - 6mm Filter Pipe",
-    "displayNameEn": "Savinelli - Granola - 141 - 6mm Filter Pipe",
-    "displayNameZh": null,
-    "rawTitle": "Savinelli - Granola - 141 - 6mm Filter Pipe",
-    "brand": {
-      "rawName": "Savinelli",
-      "canonicalName": "Savinelli",
-      "slug": "savinelli",
-      "zhName": "沙芬",
-      "country": "Italy",
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": "Billiard",
-      "shapeSlug": "billiard",
-      "shapeZhName": "撞球斗",
-      "finish": "Natural",
-      "finishSlug": "natural",
-      "finishZhName": "自然色",
-      "bowlMaterial": "Briar",
-      "bowlMaterialSlug": "briar",
-      "bowlMaterialZhName": "石楠木",
-      "stemMaterial": "Tapered Acrylic (Fishtail)",
-      "stemMaterialSlug": "tapered-acrylic-fishtail",
-      "stemMaterialZhName": null,
-      "filter": null,
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": true,
-        "finish": true,
-        "bowlMaterial": true,
-        "stemMaterial": true,
-        "filter": false
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 89.99,
-      "rawText": "GBP 89.99",
-      "msrpAmount": 167.45,
-      "msrpRawText": "GBP 167.45",
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/23022/86563/aeorghjpaehjpha__17556__63715__87041.1728569810.jpg?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/23022/86563/aeorghjpaehjpha__17556__63715__87041.1728569810.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/23022/86563/aeorghjpaehjpha__17556__63715__87041.1728569810.jpg?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 135,
-      "heightMm": 42,
-      "weightGrams": 39,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": 19,
-      "outsideDiameterMm": 37
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "Savinelli",
-      "title": "Savinelli - Granola - 141 - 6mm Filter Pipe",
-      "keywords": [
-        "From the Natural series, we propose you a new flawless pipe: Granola. Its acrylic stem shows warm brown motives that recall mixed cereals. A box with a dedicated design enriches the product Savinelli Tobacco Pipes started in 1876, by Achille Savinelli Sr, who in the centre of Milan, opened one of the world&rsquo;s first tobacco shops. To this day passionate smokers still meet at the store location to share their love of his brilliant tobacco pipes. Savinelli has stayed a family business from its inception, with the shop and brand passing down generations. At a time where Italy was mass producing poor quality pipes, the Savinelli name was at the forefront of innovation and quality, combining family tradition with quality materials. Today, the Savinelli tobacco pipe range is thriving and here at GQ Tobaccos , we have a huge collection of authentic Savinelli pipes and pipe tobacco for customers to order. For any more information on these or any of our other traditional and historical tobacco pipes, get in touch with our team. Pipe Details Pipe Material : Briar Shape : Billiard Finish : Natural Colour : Brown Mouthpiece : Tapered Acrylic (Fishtail) Dimensions Pipe Length : 135mm Pipe Height : 42mm Pipe Width : 37 mm Chamber Width : 19 mm Pipe Weight : 39 grams",
-        "Briar",
-        "Billiard",
-        "Natural",
-        "Tapered Acrylic (Fishtail)"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2121419,230 +2121080,6 @@
     }
   },
   {
-    "id": "gqtobaccos-25873",
-    "source": "gqtobaccos",
-    "sourceProductId": "25873",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/northern-briars-bruyere-regal-gr4-billiard-pipe/",
-    "entityType": "offer",
-    "displayName": "Northern Briars - Bruyere Regal (Gr4) - Billiard Pipe",
-    "displayNameEn": "Northern Briars - Bruyere Regal (Gr4) - Billiard Pipe",
-    "displayNameZh": null,
-    "rawTitle": "Northern Briars - Bruyere Regal (Gr4) - Billiard Pipe",
-    "brand": {
-      "rawName": "Northern Briars",
-      "canonicalName": "Northern Briars",
-      "slug": "northern-briars",
-      "zhName": null,
-      "country": null,
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": null,
-      "shapeSlug": null,
-      "shapeZhName": null,
-      "finish": null,
-      "finishSlug": null,
-      "finishZhName": null,
-      "bowlMaterial": "Briar",
-      "bowlMaterialSlug": "briar",
-      "bowlMaterialZhName": "石楠木",
-      "stemMaterial": "Vuclanite (Fishtail)",
-      "stemMaterialSlug": "vuclanite-fishtail",
-      "stemMaterialZhName": null,
-      "filter": "None",
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": false,
-        "finish": false,
-        "bowlMaterial": true,
-        "stemMaterial": true,
-        "filter": true
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 172.99,
-      "rawText": "GBP 172.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25873/91498/gcdmhgdc__55472.1793202074.jpg?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25873/91498/gcdmhgdc__55472.1793202074.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/25873/91498/gcdmhgdc__55472.1793202074.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25873/91497/fcjghcmj__63205.1793202074.jpg?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 145,
-      "heightMm": 49,
-      "weightGrams": 50,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": 20,
-      "outsideDiameterMm": 47
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "Northern Briars",
-      "title": "Northern Briars - Bruyere Regal (Gr4) - Billiard Pipe",
-      "keywords": [
-        "Every Northern Briar's pipe is made by hand on a 70 foot traditional British narrow boat. Originally these boats transported Coal, Lumber and other materials / products around the UK. Now converted with a very small work shop, Ian works and lives on board. Ever pipe Ian creates is based in the grain, shape and size of the briar, giving each pipe its own unique quality. Ian is a third generation pipe maker and been involved in pipe making since he was young boy. Like all family business, Ian started off polishing and worked his way up, over the years he was taught silversmithing from his grandfather and stem production by his father. Before his father stopped making pipes, Ian's main role was repairs and stem manufacture. Now Northern Briar's are one of the biggest selling Artisan pips produced in the UK, with many going around the world. With his history and attention to detail Northern Briar pipes offer the smoker the chance to own a piece of classic English manufacture, without the production line attitude found with the remaining UK factories. Ever pipe is made form Mediterranean briar and using German rods for Vulcanite & acrylic stems. This pipes comes in a leather pipe bag and gilted/maroon box. Due to the nature of these pipe, we only have the model shown/described on this page, once its gone, its gone. Pipe Details Pipe Material : Briar Colour : Brown Mouthpiece : Vuclanite (Fishtail) Filter : None Dimensions Pipe Length : 145mm Bowl Height : 49 mm Pipe Width : 47 mm Chamber Width : 20 mm Pipe Weight : 50 grams",
-        "Briar",
-        "Vuclanite (Fishtail)",
-        "None"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
-    "id": "gqtobaccos-25911",
-    "source": "gqtobaccos",
-    "sourceProductId": "25911",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/peterson-st-patricks-day-2026-rustic-120-pipe/",
-    "entityType": "offer",
-    "displayName": "Peterson - St Patricks Day 2026 - Rustic 120 - Pipe",
-    "displayNameEn": "Peterson - St Patricks Day 2026 - Rustic 120 - Pipe",
-    "displayNameZh": null,
-    "rawTitle": "Peterson - St Patricks Day 2026 - Rustic 120 - Pipe",
-    "brand": {
-      "rawName": "Peterson Pipes",
-      "canonicalName": "Peterson Pipes",
-      "slug": "peterson-pipes",
-      "zhName": null,
-      "country": null,
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": null,
-      "shapeSlug": null,
-      "shapeZhName": null,
-      "finish": "Rustic",
-      "finishSlug": "rustic",
-      "finishZhName": null,
-      "bowlMaterial": "Briar",
-      "bowlMaterialSlug": "briar",
-      "bowlMaterialZhName": "石楠木",
-      "stemMaterial": "Acrylic",
-      "stemMaterialSlug": "acrylic",
-      "stemMaterialZhName": "亚克力",
-      "filter": "None",
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": false,
-        "finish": true,
-        "bowlMaterial": true,
-        "stemMaterial": true,
-        "filter": true
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 74.99,
-      "rawText": "GBP 74.99",
-      "msrpAmount": 101,
-      "msrpRawText": "GBP 101.00",
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25911/91565/peterson_rusticated_120_pipe__59868.1794326591.jpg?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25911/91565/peterson_rusticated_120_pipe__59868.1794326591.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/25911/91565/peterson_rusticated_120_pipe__59868.1794326591.jpg?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": null,
-      "heightMm": null,
-      "weightGrams": null,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": null,
-      "outsideDiameterMm": null
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "Peterson Pipes",
-      "title": "Peterson - St Patricks Day 2026 - Rustic 120 - Pipe",
-      "keywords": [
-        "Expertly crafted in Dublin from high-quality briar, the St Patrick&rsquo;s Day 2026 pipe showcases Peterson&rsquo;s renowned engineering and attention to detail. The bowl is finished in a rich emerald-inspired stain, complemented by a polished nickel band engraved with Peterson&rsquo;s iconic branding. A sleek acrylic mouthpiece completes the design, offering both durability and a comfortable smoking experience. Available in a range of Peterson&rsquo;s classic shapes, each pipe combines timeless aesthetics with the dependable performance that has made Peterson a favourite among pipe smokers for generations. Whether you&rsquo;re adding to your collection or looking for a pipe to mark the occasion, the Peterson St Patrick&rsquo;s Day 2026 is a fitting tribute to Ireland&rsquo;s most famous celebration. Pipe Details Pipe Material : Briar Finish : Rustic Mouthpiece : Acrylic Filter : None Dimensions Overall length 145&ndash;150 mm Bowl height 48&ndash;52 mm Bowl outside diameter 35&ndash;38 mm Chamber diameter 19&ndash;20 mm Chamber depth 38&ndash;42 mm Weight 45&ndash;55 g",
-        "Briar",
-        "Rustic",
-        "Acrylic",
-        "None"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
     "id": "gqtobaccos-25912",
     "source": "gqtobaccos",
     "sourceProductId": "25912",
@@ -2122202,226 +2121639,6 @@
     }
   },
   {
-    "id": "gqtobaccos-25931",
-    "source": "gqtobaccos",
-    "sourceProductId": "25931",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/peterson-christmas-2026-1s-deluxe-system-rustic-pipe/",
-    "entityType": "offer",
-    "displayName": "Peterson - Christmas 2026 - 1s - Deluxe System Rustic Pipe",
-    "displayNameEn": "Peterson - Christmas 2026 - 1s - Deluxe System Rustic Pipe",
-    "displayNameZh": null,
-    "rawTitle": "Peterson - Christmas 2026 - 1s - Deluxe System Rustic Pipe",
-    "brand": {
-      "rawName": "Peterson Pipes",
-      "canonicalName": "Peterson Pipes",
-      "slug": "peterson-pipes",
-      "zhName": null,
-      "country": null,
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": null,
-      "shapeSlug": null,
-      "shapeZhName": null,
-      "finish": null,
-      "finishSlug": null,
-      "finishZhName": null,
-      "bowlMaterial": "Briar",
-      "bowlMaterialSlug": "briar",
-      "bowlMaterialZhName": "石楠木",
-      "stemMaterial": null,
-      "stemMaterialSlug": null,
-      "stemMaterialZhName": null,
-      "filter": "none",
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": false,
-        "finish": false,
-        "bowlMaterial": true,
-        "stemMaterial": false,
-        "filter": true
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 106.99,
-      "rawText": "GBP 106.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25931/91605/kbhoisegegs__66366.1795444962.jpg?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25931/91605/kbhoisegegs__66366.1795444962.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/25931/91605/kbhoisegegs__66366.1795444962.jpg?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 137,
-      "heightMm": 46,
-      "weightGrams": 61,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": 19,
-      "outsideDiameterMm": 38
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "Peterson Pipes",
-      "title": "Peterson - Christmas 2026 - 1s - Deluxe System Rustic Pipe",
-      "keywords": [
-        "2026&rsquo;s Peterson Christmas pipes continue one of the Irish marque&rsquo;s longest-standing annual traditions with classic Yuletide spirit shining through a timeless crimson rustication dressing Deluxe System shapes. Each pipe is equipped with a P-Lip stem and adorned with a broad shining copper mount, a decoration fitting for the most wonderful time of the year. Pipe Details Pipe Material : Briar Filter : none Dimensions Pipe Length : 137mm Pipe Height : 46mm Pipe Width : 38mm Chamber Width : 19mm Pipe Weight : 61 grams",
-        "Briar",
-        "none"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
-    "id": "gqtobaccos-25933",
-    "source": "gqtobaccos",
-    "sourceProductId": "25933",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/peterson-christmas-2026-3s-deluxe-system-rustic-pipe/",
-    "entityType": "offer",
-    "displayName": "Peterson - Christmas 2026 - 3s - Deluxe System Rustic Pipe",
-    "displayNameEn": "Peterson - Christmas 2026 - 3s - Deluxe System Rustic Pipe",
-    "displayNameZh": null,
-    "rawTitle": "Peterson - Christmas 2026 - 3s - Deluxe System Rustic Pipe",
-    "brand": {
-      "rawName": "Peterson Pipes",
-      "canonicalName": "Peterson Pipes",
-      "slug": "peterson-pipes",
-      "zhName": null,
-      "country": null,
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": null,
-      "shapeSlug": null,
-      "shapeZhName": null,
-      "finish": null,
-      "finishSlug": null,
-      "finishZhName": null,
-      "bowlMaterial": "Briar",
-      "bowlMaterialSlug": "briar",
-      "bowlMaterialZhName": "石楠木",
-      "stemMaterial": null,
-      "stemMaterialSlug": null,
-      "stemMaterialZhName": null,
-      "filter": "none",
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": false,
-        "finish": false,
-        "bowlMaterial": true,
-        "stemMaterial": false,
-        "filter": true
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 106.99,
-      "rawText": "GBP 106.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25933/91607/odsjesgjseb__34286.1795445231.jpg?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25933/91607/odsjesgjseb__34286.1795445231.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/25933/91607/odsjesgjseb__34286.1795445231.jpg?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 145,
-      "heightMm": 41,
-      "weightGrams": 60,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": 20,
-      "outsideDiameterMm": 41
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "Peterson Pipes",
-      "title": "Peterson - Christmas 2026 - 3s - Deluxe System Rustic Pipe",
-      "keywords": [
-        "2026&rsquo;s Peterson Christmas pipes continue one of the Irish marque&rsquo;s longest-standing annual traditions with classic Yuletide spirit shining through a timeless crimson rustication dressing Deluxe System shapes. Each pipe is equipped with a P-Lip stem and adorned with a broad shining copper mount, a decoration fitting for the most wonderful time of the year. Pipe Details Pipe Material : Briar Filter : none Dimensions Pipe Length : 145mm Pipe Height : 41mm Pipe Width : 41mm Chamber Width : 20mm Pipe Weight : 60 grams",
-        "Briar",
-        "none"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
     "id": "gqtobaccos-25934",
     "source": "gqtobaccos",
     "sourceProductId": "25934",
@@ -2122525,116 +2121742,6 @@
       "listingEligible": true,
       "publicIndexEligible": true,
       "publiclySellable": true,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
-    "id": "gqtobaccos-25935",
-    "source": "gqtobaccos",
-    "sourceProductId": "25935",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/peterson-christmas-2026-11s-deluxe-system-rustic-pipe/",
-    "entityType": "offer",
-    "displayName": "Peterson - Christmas 2026 - 11s - Deluxe System Rustic Pipe",
-    "displayNameEn": "Peterson - Christmas 2026 - 11s - Deluxe System Rustic Pipe",
-    "displayNameZh": null,
-    "rawTitle": "Peterson - Christmas 2026 - 11s - Deluxe System Rustic Pipe",
-    "brand": {
-      "rawName": "Peterson Pipes",
-      "canonicalName": "Peterson Pipes",
-      "slug": "peterson-pipes",
-      "zhName": null,
-      "country": null,
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": null,
-      "shapeSlug": null,
-      "shapeZhName": null,
-      "finish": null,
-      "finishSlug": null,
-      "finishZhName": null,
-      "bowlMaterial": "Briar",
-      "bowlMaterialSlug": "briar",
-      "bowlMaterialZhName": "石楠木",
-      "stemMaterial": null,
-      "stemMaterialSlug": null,
-      "stemMaterialZhName": null,
-      "filter": "none",
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": false,
-        "finish": false,
-        "bowlMaterial": true,
-        "stemMaterial": false,
-        "filter": true
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 106.99,
-      "rawText": "GBP 106.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25935/91609/eksahgraegrhegr__25094.1795445535.jpg?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25935/91609/eksahgraegrhegr__25094.1795445535.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/25935/91609/eksahgraegrhegr__25094.1795445535.jpg?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 140,
-      "heightMm": 51,
-      "weightGrams": 58,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": 19,
-      "outsideDiameterMm": 37
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "Peterson Pipes",
-      "title": "Peterson - Christmas 2026 - 11s - Deluxe System Rustic Pipe",
-      "keywords": [
-        "2026&rsquo;s Peterson Christmas pipes continue one of the Irish marque&rsquo;s longest-standing annual traditions with classic Yuletide spirit shining through a timeless crimson rustication dressing Deluxe System shapes. Each pipe is equipped with a P-Lip stem and adorned with a broad shining copper mount, a decoration fitting for the most wonderful time of the year. Pipe Details Pipe Material : Briar Filter : none Dimensions Pipe Length : 140mm Pipe Height : 51mm Pipe Width : 37mm Chamber Width : 19mm Pipe Weight : 58 grams",
-        "Briar",
-        "none"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
