@@ -2105891,11 +2105891,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2105951,7 +2105951,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2114395,118 +2114395,6 @@
     }
   },
   {
-    "id": "gqtobaccos-23965",
-    "source": "gqtobaccos",
-    "sourceProductId": "23965",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/rattrays-lil-pipe-172-grey-straight-pipe/",
-    "entityType": "offer",
-    "displayName": "Rattrays - Lil Pipe 172 Grey - Straight Pipe",
-    "displayNameEn": "Rattrays - Lil Pipe 172 Grey - Straight Pipe",
-    "displayNameZh": null,
-    "rawTitle": "Rattrays - Lil Pipe 172 Grey - Straight Pipe",
-    "brand": {
-      "rawName": "Rattrays",
-      "canonicalName": "Rattray's",
-      "slug": "rattrays",
-      "zhName": "拉特雷",
-      "country": "Scotland",
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": "Straight",
-      "shapeSlug": "straight",
-      "shapeZhName": null,
-      "finish": "Smooth",
-      "finishSlug": "smooth",
-      "finishZhName": "光面",
-      "bowlMaterial": "Briar",
-      "bowlMaterialSlug": "briar",
-      "bowlMaterialZhName": "石楠木",
-      "stemMaterial": null,
-      "stemMaterialSlug": null,
-      "stemMaterialZhName": null,
-      "filter": "None",
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": true,
-        "finish": true,
-        "bowlMaterial": true,
-        "stemMaterial": false,
-        "filter": true
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 98.99,
-      "rawText": "GBP 98.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/23965/88140/hgcjghutfk__29292__89625__24376.1728571037.jpg?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/23965/88140/hgcjghutfk__29292__89625__24376.1728571037.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/23965/88140/hgcjghutfk__29292__89625__24376.1728571037.jpg?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 130,
-      "heightMm": 35,
-      "weightGrams": 42,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": 20,
-      "outsideDiameterMm": 43
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "Rattray's",
-      "title": "Rattrays - Lil Pipe 172 Grey - Straight Pipe",
-      "keywords": [
-        "The diversity of shapes in the Rattray's collection needs no comparison, as we constantly come across models that immediately captivate us. It's in those moments that we spontaneously decide to set the machines in motion, so that other pipe enthusiasts can also enjoy these treasures. This is the case with the Lil Pipe. The classic shapes immediately caught our attention. The \"To Go\" format is perfect for a medium-length smoke and fits into any jacket pocket. The filter-free pipe allows for an unadulterated, honest smoking pleasure. Pipe Details Pipe Material : Briar Shape : Straight Finish : Smooth Filter : None Dimensions Pipe Length : 130 mm Pipe Height : 35 mm Pipe Width : 43 mm Chamber Width : 20 mm Pipe Weight : 42 grams",
-        "Briar",
-        "Straight",
-        "Smooth",
-        "None"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
     "id": "gqtobaccos-24180",
     "source": "gqtobaccos",
     "sourceProductId": "24180",
@@ -2120112,11 +2120000,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2120170,7 +2120058,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2121453,11 +2121341,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2121509,7 +2121397,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
