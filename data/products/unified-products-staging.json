@@ -2105845,120 +2105845,6 @@
     }
   },
   {
-    "id": "gqtobaccos-17676",
-    "source": "gqtobaccos",
-    "sourceProductId": "17676",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/savinelli-oscar-brownblast-628-6mm-filter-pipe/",
-    "entityType": "offer",
-    "displayName": "Savinelli - Oscar Brownblast - 628 - 6mm Filter Pipe",
-    "displayNameEn": "Savinelli - Oscar Brownblast - 628 - 6mm Filter Pipe",
-    "displayNameZh": null,
-    "rawTitle": "Savinelli - Oscar Brownblast - 628 - 6mm Filter Pipe",
-    "brand": {
-      "rawName": "Savinelli",
-      "canonicalName": "Savinelli",
-      "slug": "savinelli",
-      "zhName": "沙芬",
-      "country": "Italy",
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": "Brandy",
-      "shapeSlug": "brandy",
-      "shapeZhName": "白兰地斗",
-      "finish": "Sandblast",
-      "finishSlug": "sandblast",
-      "finishZhName": "喷砂",
-      "bowlMaterial": "Briar",
-      "bowlMaterialSlug": "briar",
-      "bowlMaterialZhName": "石楠木",
-      "stemMaterial": "Tapered Acrylic (Fishtail)",
-      "stemMaterialSlug": "tapered-acrylic-fishtail",
-      "stemMaterialZhName": null,
-      "filter": "6mm",
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": true,
-        "finish": true,
-        "bowlMaterial": true,
-        "stemMaterial": true,
-        "filter": true
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 74.99,
-      "rawText": "GBP 74.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/17676/76625/savinelli_oscar_brownblast_628_pipe_1__25347__76977__96211.1728568065.jpg?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/17676/76625/savinelli_oscar_brownblast_628_pipe_1__25347__76977__96211.1728568065.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/17676/76625/savinelli_oscar_brownblast_628_pipe_1__25347__76977__96211.1728568065.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/17676/76626/savinelli_oscar_brownblast_628_pipe_2__79162__64506__02468.1728568065.jpg?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 139,
-      "heightMm": 50,
-      "weightGrams": 52,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": 19,
-      "outsideDiameterMm": 40
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "Savinelli",
-      "title": "Savinelli - Oscar Brownblast - 628 - 6mm Filter Pipe",
-      "keywords": [
-        "The Oscar Brownblast is new for 2020. A traditional line for Savinelli, the Oscar Brownblast range is ideal for those who like a high quality pipe without too much of a show and dance. The pipes are available in Savinelli's classic shapes with their signature brown rustication fitted with a beige band. This range of pipes is available with a 6mm Balsa Filter or a 9mm Balsa Filter. Savinelli Tobacco Pipes started in 1876, by Achille Savinelli Sr, who in the centre of Milan, opened one of the world&rsquo;s first tobacco shops. To this day passionate smokers still meet at the store location to share their love of his brilliant tobacco pipes. Savinelli has stayed a family business from its inception, with the shop and brand passing down generations. At a time where Italy was mass producing poor quality pipes, the Savinelli name was at the forefront of innovation and quality, combining family tradition with quality materials. Today, the Savinelli tobacco pipe range is thriving and here at GQ Tobaccos , we have a huge collection of authentic Savinelli pipes and pipe tobacco for customers to order. For any more information on these or any of our other traditional and historical tobacco pipes, get in touch with our team. Pipe Details Pipe Material : Briar Shape : Brandy Finish : Sandblast Colour : Brown Mouthpiece : Tapered Acrylic (Fishtail) Filter : 6mm Dimensions Pipe Length : 139 mm Pipe Height : 50 mm Pipe Width :40 mm Chamber Width : 19 mm Pipe Weight : 52 grams",
-        "Briar",
-        "Brandy",
-        "Sandblast",
-        "Tapered Acrylic (Fishtail)",
-        "6mm"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
     "id": "gqtobaccos-17800",
     "source": "gqtobaccos",
     "sourceProductId": "17800",
@@ -2114100,11 +2113986,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2114159,7 +2114045,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2119954,118 +2119840,6 @@
     }
   },
   {
-    "id": "gqtobaccos-25815",
-    "source": "gqtobaccos",
-    "sourceProductId": "25815",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/savinelli-churchwarden-brownblast-104-pipe/",
-    "entityType": "offer",
-    "displayName": "Savinelli - churchwarden Brownblast 104 - Pipe",
-    "displayNameEn": "Savinelli - churchwarden Brownblast 104 - Pipe",
-    "displayNameZh": null,
-    "rawTitle": "Savinelli - churchwarden Brownblast 104 - Pipe",
-    "brand": {
-      "rawName": "Savinelli",
-      "canonicalName": "Savinelli",
-      "slug": "savinelli",
-      "zhName": "沙芬",
-      "country": "Italy",
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": "Straight Billiard",
-      "shapeSlug": "straight-billiard",
-      "shapeZhName": null,
-      "finish": null,
-      "finishSlug": null,
-      "finishZhName": null,
-      "bowlMaterial": "Briar",
-      "bowlMaterialSlug": "briar",
-      "bowlMaterialZhName": "石楠木",
-      "stemMaterial": "Saddle Ebonite (Vulcanite) (Fishtail)",
-      "stemMaterialSlug": "saddle-ebonite-vulcanite-fishtail",
-      "stemMaterialZhName": null,
-      "filter": "6mm Balsa Filters",
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": true,
-        "finish": false,
-        "bowlMaterial": true,
-        "stemMaterial": true,
-        "filter": true
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 89.99,
-      "rawText": "GBP 89.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25815/91385/jevhesohag__69207.1791902498.jpg?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25815/91385/jevhesohag__69207.1791902498.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/25815/91385/jevhesohag__69207.1791902498.jpg?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 260,
-      "heightMm": 46,
-      "weightGrams": 46,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": 18,
-      "outsideDiameterMm": 35
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "Savinelli",
-      "title": "Savinelli - churchwarden Brownblast 104 - Pipe",
-      "keywords": [
-        "DESCRIPTION Churchwarden is a pipe of many virtues. Thanks to the long section to go through, the smoke has all the necessary time to burn off the heat giving a very fresh smoke which no other standard pipe can offer. It is also very easy to smoke while busy in activities like reading or watching Tv. That's why it is sometime referred to as \"reading pipe\" or \"armchair pipe\". Thanks to the long acrylic tapered stem it is not necessary to raise your hand to take the pipe to your mouth. This feature makes the smoke particularly relaxing and comforting. Model 104 is a straight Billiard with cylindrical shank and bowl. One of the most classic models suitable to all smokers. Especially suggested for its lightness. Pipe Details Pipe Material : Briar Shape : Straight Billiard Mouthpiece : Saddle Ebonite (Vulcanite) (Fishtail) Filter : 6mm Balsa Filters Dimensions Pipe Length :260mm Pipe Height : 46mm Pipe Width : 35mm Chamber Width : 18mm Pipe Weight : 46 grams",
-        "Briar",
-        "Straight Billiard",
-        "Saddle Ebonite (Vulcanite) (Fishtail)",
-        "6mm Balsa Filters"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
     "id": "gqtobaccos-25821",
     "source": "gqtobaccos",
     "sourceProductId": "25821",
@@ -2121231,11 +2121005,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2121274,116 +2121048,6 @@
       "title": "Peterson - Christmas 2026 - 5s - Deluxe System Rustic Pipe",
       "keywords": [
         "2026&rsquo;s Peterson Christmas pipes continue one of the Irish marque&rsquo;s longest-standing annual traditions with classic Yuletide spirit shining through a timeless crimson rustication dressing Deluxe System shapes. Each pipe is equipped with a P-Lip stem and adorned with a broad shining copper mount, a decoration fitting for the most wonderful time of the year. Pipe Details Pipe Material : Briar Filter : none Dimensions Pipe Length : 138mm Pipe Height : 46mm Pipe Width : 34mm Chamber Width : 20mm Pipe Weight : 52 grams",
-        "Briar",
-        "none"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": true,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
-    "id": "gqtobaccos-25937",
-    "source": "gqtobaccos",
-    "sourceProductId": "25937",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/peterson-christmas-2026-xl5s-deluxe-system-rustic-pipe/",
-    "entityType": "offer",
-    "displayName": "Peterson - Christmas 2026 - XL5s - Deluxe System Rustic Pipe",
-    "displayNameEn": "Peterson - Christmas 2026 - XL5s - Deluxe System Rustic Pipe",
-    "displayNameZh": null,
-    "rawTitle": "Peterson - Christmas 2026 - XL5s - Deluxe System Rustic Pipe",
-    "brand": {
-      "rawName": "Peterson Pipes",
-      "canonicalName": "Peterson Pipes",
-      "slug": "peterson-pipes",
-      "zhName": null,
-      "country": null,
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": null,
-      "shapeSlug": null,
-      "shapeZhName": null,
-      "finish": null,
-      "finishSlug": null,
-      "finishZhName": null,
-      "bowlMaterial": "Briar",
-      "bowlMaterialSlug": "briar",
-      "bowlMaterialZhName": "石楠木",
-      "stemMaterial": null,
-      "stemMaterialSlug": null,
-      "stemMaterialZhName": null,
-      "filter": "none",
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": false,
-        "finish": false,
-        "bowlMaterial": true,
-        "stemMaterial": false,
-        "filter": true
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 106.99,
-      "rawText": "GBP 106.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25937/91611/oehaeorghae__08876.1795445856.jpg?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25937/91611/oehaeorghae__08876.1795445856.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/25937/91611/oehaeorghae__08876.1795445856.jpg?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 154,
-      "heightMm": 58,
-      "weightGrams": 72,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": 21,
-      "outsideDiameterMm": 41
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "Peterson Pipes",
-      "title": "Peterson - Christmas 2026 - XL5s - Deluxe System Rustic Pipe",
-      "keywords": [
-        "2026&rsquo;s Peterson Christmas pipes continue one of the Irish marque&rsquo;s longest-standing annual traditions with classic Yuletide spirit shining through a timeless crimson rustication dressing Deluxe System shapes. Each pipe is equipped with a P-Lip stem and adorned with a broad shining copper mount, a decoration fitting for the most wonderful time of the year. Pipe Details Pipe Material : Briar Filter : none Dimensions Pipe Length : 154mm Pipe Height : 58mm Pipe Width : 41mm Chamber Width : 21mm Pipe Weight : 72grams",
         "Briar",
         "none"
       ]
