@@ -1495,11 +1495,16 @@ export async function extractDetailProduct(page, listItem, listType = "new") {
       const brand = titleParts.length > 1 ? titleParts[0] : listItem.brand || "";
       const title = titleParts.length > 1 ? titleParts.slice(1).join(":").trim() : fullTitle;
 
-      const priceText = normalizeText(rawText);
-      const prices = [...priceText.matchAll(/\$\s*[\d,]+(?:\.\d{2})?/g)].map((match) => normalizeText(match[0]));
-      const originalPrice = normalizeText(priceText.match(/\bReg\.\s*(\$\s*[\d,]+(?:\.\d{2})?)/i)?.[0] || "");
-      const msrp = normalizeText(priceText.match(/\bMSRP\s*:?\s*(\$\s*[\d,]+(?:\.\d{2})?)/i)?.[1] || "");
-      const price = prices.find((item) => item !== originalPrice && item !== msrp) || listItem.price || "";
+      const priceArea = document.querySelector(".detailPage-priceArea") ||
+        [...usefulRoot.querySelectorAll(".product-price")].find((element) => !isInsideExcludedSection(element));
+      const priceText = normalizeText(priceArea?.innerText);
+      const regularPattern = /\bReg\.\s*(\$\s*[\d,]+(?:\.\d{2})?)/i;
+      const msrpPattern = /\bMSRP\s*:?\s*(\$\s*[\d,]+(?:\.\d{2})?)/i;
+      const originalPrice = priceText.match(regularPattern)?.[0] || "";
+      const msrp = priceText.match(msrpPattern)?.[1] || "";
+      const currentPriceText = priceText.replace(regularPattern, "").replace(msrpPattern, "");
+      const price = currentPriceText.match(/\$\s*[\d,]+(?:\.\d{2})?/)?.[0] ||
+        listItem.price || listItem.listPrice || "";
 
       const purchaseElements = Array.from(
         usefulRoot.querySelectorAll(

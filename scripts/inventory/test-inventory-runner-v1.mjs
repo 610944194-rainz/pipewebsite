@@ -4194,6 +4194,8 @@ try {
       title: "Derry Rusticated (106) Fishtail Tobacco Pipe",
       imageUrl:
         "https://assets.smokingpipes.com/images/products-hr/002-029-140032.9587.jpg",
+      priceHtml: "$131.60 Reg. $154.82 MSRP: $180.00",
+      expectedPrice: "$131.60",
     },
     {
       sourceProductId: "676110",
@@ -4201,16 +4203,29 @@ try {
       title: "Rustic (1201) Tobacco Pipe",
       imageUrl:
         "https://assets.smokingpipes.com/images/products-hr/002-512-12099.9587.jpg",
+      priceHtml: "$125.00",
+      expectedPrice: "$125.00",
+    },
+    {
+      sourceProductId: "743478",
+      productCode: "002-512-12099",
+      title: "Rusticated Tobacco Pipe",
+      imageUrl:
+        "https://assets.smokingpipes.com/images/products-hr/002-512-12099.9587.jpg",
+      priceHtml: "Reg. $200.00 MSRP: $250.00",
+      listPrice: "$170.00",
+      expectedPrice: "$170.00",
     },
   ]) {
     await detailParserFixturePage.setContent(`
+      <header>Free Shipping on all U.S. orders over $125!</header>
       <main class="detailPage-wrap">
         <h1 class="detailPage-prodName">${fixture.title}</h1>
         <div class="detailPage-prodSku">Product Number: ${fixture.productCode}</div>
         <div class="detailPage-gallery">
           <img src="${fixture.imageUrl}" alt="${fixture.title}">
         </div>
-        <div class="detailPage-priceArea">$131.60</div>
+        <div class="detailPage-priceArea">${fixture.priceHtml}</div>
         <div>Shape: Billiard</div>
         <div>Finish: Rusticated</div>
       </main>
@@ -4220,11 +4235,13 @@ try {
       {
         sourceProductId: fixture.sourceProductId,
         title: fixture.title,
+        listPrice: fixture.listPrice,
       },
       "new"
     );
     assert.equal(parsed.sourceProductId, fixture.sourceProductId);
     assert.equal(parsed.productCode, fixture.productCode);
+    assert.equal(parsed.price, fixture.expectedPrice);
     assert.equal(parsed.mainImageUrl, fixture.imageUrl);
     assert.ok(parsed.specsText.includes("Shape: Billiard"));
     assert.equal(

@@ -220,12 +220,16 @@ try {
   Invoke-Git -Directory $ReleaseRoot -Arguments @("merge", "--ff-only", "origin/main") | Out-Null
   if (-not $bundleMatchesRemoteMain) {
     $builderScript = Join-Path $RuntimeRoot "scripts/inventory/smokingpipes-build-release-bundle-v2.mjs"
+    $bundleMaxAutoApply = 0
+    if (-not [int]::TryParse([string]$manifest.maxAutoApply, [ref]$bundleMaxAutoApply) -or $bundleMaxAutoApply -lt 1) {
+      throw "bundle maxAutoApply must be a positive integer before rebuilding"
+    }
     $previousErrorActionPreference = $ErrorActionPreference
     try {
       $ErrorActionPreference = "Continue"
       Push-Location -LiteralPath $RuntimeRoot
       try {
-        $rebuildOutput = @(& node $builderScript "--state-root=$StateRoot" "--cycle-id=$CycleId" "--runtime-root=$RuntimeRoot" "--base-main-sha=$remoteMain" "--baseline-root=$ReleaseRoot" 2>&1)
+        $rebuildOutput = @(& node $builderScript "--state-root=$StateRoot" "--cycle-id=$CycleId" "--runtime-root=$RuntimeRoot" "--base-main-sha=$remoteMain" "--baseline-root=$ReleaseRoot" "--max-auto-apply=$bundleMaxAutoApply" 2>&1)
         $rebuildExitCode = $LASTEXITCODE
       } finally {
         Pop-Location

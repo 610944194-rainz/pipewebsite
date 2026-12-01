@@ -321,6 +321,21 @@ export async function resolveActiveSmokingpipesCycle({
   if (latest.phase && canonicalSmokingpipesCyclePhase(latest.phase) !== cycle.phase) {
     throw new Error(`latest.json phase does not match cycle ${latestCycleId}`);
   }
+  // This retained cycle contains expired Black Friday prices. Leave it
+  // available for explicit inspection and restart the scheduled collection.
+  if (
+    latestCycleId === "2026-11-27" &&
+    asiaShanghaiDateKey(now) >= "2026-12-01" &&
+    cycle.phase === "retryable" &&
+    cycle.failure?.stage === "bundle-build" &&
+    cycle.failure?.message === "bundle selected IDs exceed maxAutoApply: 3233 > 2000" &&
+    cycle.failure?.requiresManualReview !== true &&
+    cycle.collection.pendingDetailIds?.length === 0 &&
+    !cycle.bundle &&
+    !cycle.release
+  ) {
+    return { cycleId: cycleIdForDate(now), source: "current-date", cycle: null, supersededLatest: latest };
+  }
   if (RESUMABLE_PHASES.has(cycle.phase)) {
     return { cycleId: latestCycleId, source: "latest", cycle };
   }

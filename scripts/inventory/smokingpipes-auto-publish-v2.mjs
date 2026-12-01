@@ -466,14 +466,16 @@ export async function runSmokingpipesAutoPublishV2({
         networkAccessed: false,
       });
     }
-    if (active.prunedLatest) {
+    const previousLatest = active.prunedLatest || active.supersededLatest;
+    if (previousLatest) {
       const backup = path.join(
         stateRoot,
         "recovery",
-        `latest-${active.prunedLatest.cycleId}-${hashJson(active.prunedLatest)}.json`
+        `latest-${previousLatest.cycleId}-${hashJson(previousLatest)}.json`
       );
-      await writeJsonAtomic(backup, active.prunedLatest);
-      console.warn(`Smokingpipes archived the missing completed cycle index ${active.prunedLatest.cycleId}; starting ${activeCycleId}`);
+      await writeJsonAtomic(backup, previousLatest);
+      const reason = active.prunedLatest ? "missing completed cycle" : "expired Black Friday prices";
+      console.warn(`Smokingpipes archived cycle index ${previousLatest.cycleId} (${reason}); starting ${activeCycleId}`);
     }
     console.error("SCHEDULER_STAGE collection");
     const collection = await collector({

@@ -378,8 +378,8 @@ export async function runSmokingpipesCollectOnlyV2({
     cycle.phase === "ready" ||
     (cycle.phase === "retryable" &&
       cycle.failure?.requiresManualReview !== true &&
-      cycle.bundle?.bundleId &&
-      cycle.bundle?.path)
+      (cycle.failure?.stage === "bundle-build" ||
+        (cycle.bundle?.bundleId && cycle.bundle?.path)))
   ) {
     return { status: "release-resume-required", cycle, networkAccessed: false };
   }

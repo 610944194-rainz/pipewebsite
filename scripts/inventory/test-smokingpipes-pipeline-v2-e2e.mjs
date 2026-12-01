@@ -1101,6 +1101,32 @@ async function main() {
     assert.equal(detailDeadlineResult.cycle.collection.pendingDetailIds.length, 47);
     assert.equal(detailDeadlineResult.cycle.failure.stage, "daily-deadline");
 
+    const expiredStateRoot = path.join(temporaryRoot, "expired-black-friday-state");
+    const expiredCycle = await writeCycle(expiredStateRoot, {
+      ...createCycle({ cycleId: "2026-11-27" }),
+      phase: "retryable",
+      failure: {
+        stage: "bundle-build",
+        message: "bundle selected IDs exceed maxAutoApply: 3233 > 2000",
+      },
+    });
+    const expiredNow = new Date("2026-12-01T12:30:00.000Z");
+    const expiredIndex = await readJson(path.join(expiredStateRoot, "latest.json"));
+    const afterBlackFriday = await resolveActiveSmokingpipesCycle({ stateRoot: expiredStateRoot, now: expiredNow });
+    assert.equal(afterBlackFriday.cycleId, "2026-12-01");
+    assert.deepEqual(afterBlackFriday.supersededLatest, expiredIndex);
+    const explicitExpired = await resolveActiveSmokingpipesCycle({
+      stateRoot: expiredStateRoot,
+      cycleId: expiredCycle.cycleId,
+      now: expiredNow,
+    });
+    assert.deepEqual(explicitExpired.cycle, expiredCycle);
+    const beforeExpiry = await resolveActiveSmokingpipesCycle({
+      stateRoot: expiredStateRoot,
+      now: new Date("2026-11-30T12:30:00.000Z"),
+    });
+    assert.equal(beforeExpiry.cycleId, expiredCycle.cycleId);
+
     const legacyBaselineRoot = path.join(temporaryRoot, "legacy-falcon-baseline");
     const legacyFalcon = {
       ...structuredClone(template),
@@ -1129,15 +1155,45 @@ async function main() {
         sourcePriceGBP: 10, sourcePriceCurrency: "GBP", shape: "Billiard", material: "Corn Cob",
       }]
     );
-    const built = await buildSmokingpipesReleaseBundleV2({
+    const retryBundleOptions = {
       stateRoot,
       cycleId: "2030-01-01",
       baselineRoot: legacyBaselineRoot,
       baseMainSha: "fixture-base",
       generatorCommitSha: "fixture-generator",
-      maxAutoApply: 2000,
+    };
+    let failedBundleBuild;
+    await assert.rejects(
+      buildSmokingpipesReleaseBundleV2({ ...retryBundleOptions, maxAutoApply: 1 }),
+      (error) => {
+        assert.match(error.message, /bundle selected IDs exceed maxAutoApply/);
+        failedBundleBuild = error.message;
+        return true;
+      }
+    );
+    const cycleBeforeRetry = await readCycle(stateRoot, retryBundleOptions.cycleId);
+    await transitionCycle({
+      stateRoot,
+      cycle: cycleBeforeRetry,
+      phase: "retryable",
+      reason: "bundle-build-failed",
+      patch: { failure: { stage: "bundle-build", message: failedBundleBuild } },
+    });
+    const resumedAfterBuildFailure = await runSmokingpipesCollectOnlyV2({
+      stateRoot,
+      runtimeRoot,
+      cycleId: retryBundleOptions.cycleId,
+      live: false,
+    });
+    assert.equal(resumedAfterBuildFailure.status, "release-resume-required");
+    assert.equal(resumedAfterBuildFailure.networkAccessed, false);
+    assert.equal(resumedAfterBuildFailure.cycle.bundle?.bundleId, undefined);
+    const built = await buildSmokingpipesReleaseBundleV2({
+      ...retryBundleOptions,
+      maxAutoApply: 3233,
     });
     assert.equal(built.status, "bundle-ready");
+    assert.equal(built.manifest.maxAutoApply, 3233);
     const retainedCatalog = await readJson(path.join(built.bundleRoot, "outputs", "data", "generated", "public-products", "catalog.json"));
     const retainedLookup = await readJson(path.join(built.bundleRoot, "outputs", "data", "generated", "public-products", "detail-lookup.json"));
     assert.equal(retainedCatalog.products.some((product) => product.id === "gqtobaccos-retained"), true);
@@ -2046,12 +2102,13 @@ async function main() {
       'const bundleRoot = process.env.SMOKINGPIPES_TEST_BUNDLE_ROOT;',
       'if (!bundleRoot) throw new Error("SMOKINGPIPES_TEST_BUNDLE_ROOT is required");',
       'if (process.env.SMOKINGPIPES_TEST_BUILDER_COUNT_PATH) {',
-      '  fs.appendFileSync(process.env.SMOKINGPIPES_TEST_BUILDER_COUNT_PATH, "rebuilt\\n");',
+      '  const maxAutoApply = process.argv.find((arg) => arg.startsWith("--max-auto-apply="));',
+      '  fs.appendFileSync(process.env.SMOKINGPIPES_TEST_BUILDER_COUNT_PATH, maxAutoApply + "\\n");',
       '}',
       'console.log(JSON.stringify({ status: "bundle-ready", bundleRoot }));',
     ].join("\n"));
 
-    async function writeFixtureBundle(bundleRoot, outputValues, baseMainSha, bundleId) {
+    async function writeFixtureBundle(bundleRoot, outputValues, baseMainSha, bundleId, maxAutoApply = 2000) {
       for (const [file, value] of Object.entries(outputValues)) {
         const target = path.join(bundleRoot, "outputs", file);
         await writeJsonAtomic(target, value);
@@ -2060,6 +2117,7 @@ async function main() {
         bundleId,
         baseMainSha,
         actualAppliedCount: 2,
+        maxAutoApply,
         outputFiles: Object.keys(outputValues).sort(),
       });
       return Object.keys(outputValues).sort();
@@ -2151,12 +2209,13 @@ async function main() {
     const mismatchRebuiltBundleRoot = path.join(subsetRoot, "mismatch-rebuilt-bundle");
     const mismatchOutputs = structuredClone(subsetOutputs);
     for (const file of changedFiles) mismatchOutputs[file] = { file, version: "rebuilt-after-main-B" };
-    await writeFixtureBundle(mismatchInputBundleRoot, subsetOutputs, subsetBaseSha, "mismatch-input-bundle");
+    await writeFixtureBundle(mismatchInputBundleRoot, subsetOutputs, subsetBaseSha, "mismatch-input-bundle", 3233);
     await writeFixtureBundle(
       mismatchRebuiltBundleRoot,
       mismatchOutputs,
       git(subsetSource, ["rev-parse", "HEAD"]),
-      "mismatch-rebuilt-bundle"
+      "mismatch-rebuilt-bundle",
+      3233
     );
     const mismatchPublish = runPublisher([
       "-StateRoot", subsetStateRoot,
@@ -2172,7 +2231,7 @@ async function main() {
     assert.equal(lastJson(mismatchPublish.stdout).status, "published");
     assert.deepEqual(
       (await fs.promises.readFile(subsetBuilderCountPath, "utf8")).trim().split(/\r?\n/),
-      ["rebuilt"]
+      ["--max-auto-apply=3233"]
     );
 
     // Release fetch uses the existing Invoke-Git path for every attempt. Two
