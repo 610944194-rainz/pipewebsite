@@ -2123903,8 +2123903,8 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": false,
       "publicIndexEligible": false,
       "publiclySellable": false,
@@ -2124010,8 +2124010,8 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": false,
       "publicIndexEligible": false,
       "publiclySellable": false,
@@ -2124117,8 +2124117,8 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": false,
       "publicIndexEligible": false,
       "publiclySellable": false,
@@ -2139543,119 +2139543,6 @@
     }
   },
   {
-    "id": "gqtobaccos-23436",
-    "source": "gqtobaccos",
-    "sourceProductId": "23436",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/basket-pipe-stonehaven-smooth-or-rustic/",
-    "entityType": "offer",
-    "displayName": "Basket Pipe - Stonehaven (Smooth or Rustic)",
-    "displayNameEn": "Basket Pipe - Stonehaven (Smooth or Rustic)",
-    "displayNameZh": null,
-    "rawTitle": "Basket Pipe - Stonehaven (Smooth or Rustic)",
-    "brand": {
-      "rawName": "Basket Pipes",
-      "canonicalName": "Basket Pipes",
-      "slug": "basket-pipes",
-      "zhName": null,
-      "country": null,
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": "Lovat",
-      "shapeSlug": "lovat",
-      "shapeZhName": "罗瓦斗",
-      "finish": "Smooth or Rusticated",
-      "finishSlug": "smooth-or-rusticated",
-      "finishZhName": null,
-      "bowlMaterial": "Briar",
-      "bowlMaterialSlug": "briar",
-      "bowlMaterialZhName": "石楠木",
-      "stemMaterial": "Vulcanite (Fishtail)",
-      "stemMaterialSlug": "vulcanite-fishtail",
-      "stemMaterialZhName": null,
-      "filter": "None",
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": true,
-        "finish": true,
-        "bowlMaterial": true,
-        "stemMaterial": true,
-        "filter": true
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 9.99,
-      "rawText": "GBP 9.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/23436/87243/_MG_4377__03025__49156__86561.1728570014.JPG?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/23436/87243/_MG_4377__03025__49156__86561.1728570014.JPG?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/23436/87243/_MG_4377__03025__49156__86561.1728570014.JPG?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 108,
-      "heightMm": 44,
-      "weightGrams": 24,
-      "chamberDepthMm": 34,
-      "chamberDiameterMm": 17,
-      "outsideDiameterMm": 30
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "Basket Pipes",
-      "title": "Basket Pipe - Stonehaven (Smooth or Rustic)",
-      "keywords": [
-        "The Stonehaven is a small Lovat shaped briar pipe and its low price makes it ideal as a starter pipe. Due to its small size this little lovat is ideal to stick in your pocket for the day, at hand when you want a quick smoke. While these pipes might not be cut from stunning looking briar, or turned by one of the world&rsquo;s finest carvers. It still offers the cool and dry smoking experience found with briar and for a low price. These will not win any awards for the quality, but with a little care, will last for years in the right hands. Finished in either smooth or rusticated, with a dark brown stain and vulcanite mouthpieces. Pipe Details Pipe Material : Briar Shape : Lovat Finish : Smooth or Rusticated Colour : Brown Mouthpiece : Vulcanite (Fishtail) Filter : None Dimensions Pipe Length : 108mm Pipe Height : 44mm Pipe Width : 30mm Chamber Width : 17mm Chamber Depth : 34mm Pipe Weight : 24grams",
-        "Briar",
-        "Lovat",
-        "Smooth or Rusticated",
-        "Vulcanite (Fishtail)",
-        "None"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
     "id": "gqtobaccos-23912",
     "source": "gqtobaccos",
     "sourceProductId": "23912",
@@ -2146049,11 +2145936,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2146107,7 +2145994,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2146555,116 +2146442,6 @@
       "listingEligible": true,
       "publicIndexEligible": true,
       "publiclySellable": true,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
-    "id": "gqtobaccos-25934",
-    "source": "gqtobaccos",
-    "sourceProductId": "25934",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/peterson-christmas-2026-5s-deluxe-system-rustic-pipe/",
-    "entityType": "offer",
-    "displayName": "Peterson - Christmas 2026 - 5s - Deluxe System Rustic Pipe",
-    "displayNameEn": "Peterson - Christmas 2026 - 5s - Deluxe System Rustic Pipe",
-    "displayNameZh": null,
-    "rawTitle": "Peterson - Christmas 2026 - 5s - Deluxe System Rustic Pipe",
-    "brand": {
-      "rawName": "Peterson Pipes",
-      "canonicalName": "Peterson Pipes",
-      "slug": "peterson-pipes",
-      "zhName": null,
-      "country": null,
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": null,
-      "shapeSlug": null,
-      "shapeZhName": null,
-      "finish": null,
-      "finishSlug": null,
-      "finishZhName": null,
-      "bowlMaterial": "Briar",
-      "bowlMaterialSlug": "briar",
-      "bowlMaterialZhName": "石楠木",
-      "stemMaterial": null,
-      "stemMaterialSlug": null,
-      "stemMaterialZhName": null,
-      "filter": "none",
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": false,
-        "finish": false,
-        "bowlMaterial": true,
-        "stemMaterial": false,
-        "filter": true
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 106.99,
-      "rawText": "GBP 106.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25934/91608/hshbgrsgl__97376.1795445361.jpg?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25934/91608/hshbgrsgl__97376.1795445361.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/25934/91608/hshbgrsgl__97376.1795445361.jpg?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 138,
-      "heightMm": 46,
-      "weightGrams": 52,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": 20,
-      "outsideDiameterMm": 34
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "Peterson Pipes",
-      "title": "Peterson - Christmas 2026 - 5s - Deluxe System Rustic Pipe",
-      "keywords": [
-        "2026&rsquo;s Peterson Christmas pipes continue one of the Irish marque&rsquo;s longest-standing annual traditions with classic Yuletide spirit shining through a timeless crimson rustication dressing Deluxe System shapes. Each pipe is equipped with a P-Lip stem and adorned with a broad shining copper mount, a decoration fitting for the most wonderful time of the year. Pipe Details Pipe Material : Briar Filter : none Dimensions Pipe Length : 138mm Pipe Height : 46mm Pipe Width : 34mm Chamber Width : 20mm Pipe Weight : 52 grams",
-        "Briar",
-        "none"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
