@@ -1,34 +1,34 @@
 {
   "version": "featured-products-v1",
-  "generatedAt": "2026-12-01T00:00:00.000Z",
-  "seedDate": "2026-12-01",
+  "generatedAt": "2026-12-03T00:00:00.000Z",
+  "seedDate": "2026-12-03",
   "homepage": [
-    "smokingpipes-738379",
-    "smokingpipes-703419",
-    "smokingpipes-676748",
-    "smokingpipes-738975"
+    "smokingpipes-738844",
+    "smokingpipes-737995",
+    "smokingpipes-723253",
+    "smokingpipes-704320"
   ],
   "featured": [
-    "smokingpipes-738379",
-    "smokingpipes-703419",
-    "smokingpipes-676748",
-    "smokingpipes-738975",
-    "smokingpipes-714648",
-    "smokingpipes-733800",
-    "smokingpipes-738960",
-    "smokingpipes-733803",
-    "smokingpipes-729005",
-    "smokingpipes-737430",
-    "smokingpipes-735955",
-    "smokingpipes-735954",
-    "smokingpipes-735957",
-    "smokingpipes-729250",
+    "smokingpipes-738844",
+    "smokingpipes-737995",
+    "smokingpipes-723253",
+    "smokingpipes-704320",
+    "smokingpipes-712533",
+    "smokingpipes-734050",
+    "smokingpipes-729562",
+    "smokingpipes-738837",
+    "smokingpipes-686286",
+    "smokingpipes-723250",
+    "smokingpipes-661168",
+    "smokingpipes-732469",
     "smokingpipes-723787",
-    "smokingpipes-742881",
-    "smokingpipes-717436",
-    "smokingpipes-726911",
-    "smokingpipes-726913",
-    "danish-35446"
+    "smokingpipes-676057",
+    "smokingpipes-703761",
+    "smokingpipes-676043",
+    "smokingpipes-732475",
+    "smokingpipes-735398",
+    "smokingpipes-676176",
+    "smokingpipes-676175"
   ],
   "rules": {
     "homepageSize": 4,
@@ -36,5 +36,7 @@
     "maxPerBrand": 3,
     "homepageMaxPerBrand": 1
   },
-  "warnings": []
+  "warnings": [
+    "Homepage image accessibility check was inconclusive for 1 candidates; they remain eligible as fallbacks."
+  ]
 }
