@@ -37543,12 +37543,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -37611,11 +37611,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -92431,12 +92431,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -92497,11 +92497,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -92671,12 +92671,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -92737,11 +92737,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -127462,12 +127462,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -127528,11 +127528,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -128062,12 +128062,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -128128,11 +128128,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -206935,12 +206935,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -207001,11 +207001,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -214472,12 +214472,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -214542,11 +214542,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -228224,12 +228224,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -228291,11 +228291,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -353763,12 +353763,12 @@
       "canonical": "estate"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -353828,11 +353828,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -361535,12 +361535,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -361601,11 +361601,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -370177,12 +370177,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -370244,11 +370244,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -374017,12 +374017,12 @@
       "canonical": "estate"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -374082,11 +374082,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -379104,6 +379104,127 @@
     }
   },
   {
+    "id": "danish-21636088625713",
+    "source": "danish",
+    "sourceProductId": "21636088625713",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/estate-dunhill-shell-3658-cutty-churchwarden-2004",
+    "entityType": "offer",
+    "displayName": "Estate Dunhill, Shell 3658, Cutty Churchwarden, 2004",
+    "displayNameEn": "Estate Dunhill, Shell 3658, Cutty Churchwarden, 2004",
+    "displayNameZh": null,
+    "rawTitle": "Estate Dunhill, Shell 3658, Cutty Churchwarden, 2004",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Churchwarden",
+      "shapeSlug": "churchwarden",
+      "shapeZhName": "阅读斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "Estate 二手斗",
+      "canonical": "estate"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 562.5,
+      "rawText": "USD 562.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 4106,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C020056-1f066d99-62b1-46dc-aa02-d9c7328c62ee.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C020056-1f066d99-62b1-46dc-aa02-d9c7328c62ee.JPG",
+        "https://dps-media.aperi.io/_C020057-d5f46268-f149-4d05-babd-2a5134494d93.JPG",
+        "https://dps-media.aperi.io/_C020058-0d7e79bd-12c6-4d69-9769-6b02ec698330.JPG",
+        "https://dps-media.aperi.io/_C020059-865308f8-6add-43c0-9247-00003de16065.JPG",
+        "https://dps-media.aperi.io/_C020060-0ab2f6ae-53a7-46d4-b3aa-3ad339924663.JPG",
+        "https://dps-media.aperi.io/_C020061-e703429c-6a5e-4dfc-9fc3-8c99c1f8039e.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 265,
+      "heightMm": 44,
+      "weightGrams": 32,
+      "chamberDepthMm": 19,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 31
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Estate Dunhill, Shell 3658, Cutty Churchwarden, 2004",
+      "keywords": [
+        "est15596",
+        "Estate 二手斗",
+        "Churchwarden",
+        "阅读斗",
+        "Sandblast",
+        "喷砂",
+        "Briar",
+        "石楠木",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-21966889447348",
     "source": "danish",
     "sourceProductId": "21966889447348",
@@ -380110,12 +380231,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -380180,11 +380301,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -381024,6 +381145,127 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-51656392901283",
+    "source": "danish",
+    "sourceProductId": "51656392901283",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/estate-dunhill-shell-oda-840-f-t-2002-bent-billard",
+    "entityType": "offer",
+    "displayName": "Estate Dunhill, Shell ODA 840 F/T, 2002 Bent Billard",
+    "displayNameEn": "Estate Dunhill, Shell ODA 840 F/T, 2002 Bent Billard",
+    "displayNameZh": null,
+    "rawTitle": "Estate Dunhill, Shell ODA 840 F/T, 2002 Bent Billard",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "Estate 二手斗",
+      "canonical": "estate"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 625,
+      "rawText": "USD 625.00",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 4563,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C020068-a1ef58dc-bfa3-43fc-9b4b-171f12420b30.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C020068-a1ef58dc-bfa3-43fc-9b4b-171f12420b30.JPG",
+        "https://dps-media.aperi.io/_C020069-a685b8ba-0017-49c5-8871-3435b7ff4590.JPG",
+        "https://dps-media.aperi.io/_C020070-d9a83396-94d8-4a71-8732-c06395d45bba.JPG",
+        "https://dps-media.aperi.io/_C020071-623f7ce0-798b-4864-b84f-4665474f08ee.JPG",
+        "https://dps-media.aperi.io/_C020072-e58cbda5-60ab-470a-bb0b-c271bffd83e8.JPG",
+        "https://dps-media.aperi.io/_C020073-e23e8f5f-e2a0-493a-be67-a4762e0274d8.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 153,
+      "heightMm": 55,
+      "weightGrams": 71,
+      "chamberDepthMm": 46,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 41
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Estate Dunhill, Shell ODA 840 F/T, 2002 Bent Billard",
+      "keywords": [
+        "est15598",
+        "Estate 二手斗",
+        "Billiard",
+        "撞球斗",
+        "Sandblast",
+        "喷砂",
+        "Briar",
+        "石楠木",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -382232,6 +382474,126 @@
     }
   },
   {
+    "id": "danish-72715487459981",
+    "source": "danish",
+    "sourceProductId": "72715487459981",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/estate-dunhill-shell-lb-1960-billard",
+    "entityType": "offer",
+    "displayName": "Estate Dunhill, Shell LB, 1960 Billard",
+    "displayNameEn": "Estate Dunhill, Shell LB, 1960 Billard",
+    "displayNameZh": null,
+    "rawTitle": "Estate Dunhill, Shell LB, 1960 Billard",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "Estate 二手斗",
+      "canonical": "estate"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 562.5,
+      "rawText": "USD 562.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 4106,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C020087-36263064-bf10-4adb-a0db-f553aa025637.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C020087-36263064-bf10-4adb-a0db-f553aa025637.JPG",
+        "https://dps-media.aperi.io/_C020088-f888f12c-3c56-43b7-90fe-e97f9cc2382d.JPG",
+        "https://dps-media.aperi.io/_C020091-117b22f4-1fc0-42e3-8980-d00a7cc185a7.JPG",
+        "https://dps-media.aperi.io/_C020090-c6feadef-1f6b-45b1-bf6a-d3d5a3ad1118.JPG",
+        "https://dps-media.aperi.io/_C020092-15ee603c-854b-4b2a-bc82-5e6a352a6a5b.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 148,
+      "heightMm": 51,
+      "weightGrams": 50,
+      "chamberDepthMm": 42,
+      "chamberDiameterMm": 20,
+      "outsideDiameterMm": 39
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Estate Dunhill, Shell LB, 1960 Billard",
+      "keywords": [
+        "est15601",
+        "Estate 二手斗",
+        "Billiard",
+        "撞球斗",
+        "Sandblast",
+        "喷砂",
+        "Briar",
+        "石楠木",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-75809443709929",
     "source": "danish",
     "sourceProductId": "75809443709929",
@@ -382396,12 +382758,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
     },
     "price": {
       "currency": "USD",
@@ -382463,11 +382825,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -384640,6 +385002,127 @@
     }
   },
   {
+    "id": "danish-126467815240529",
+    "source": "danish",
+    "sourceProductId": "126467815240529",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/estate-dunhill-tanshell-513-1977-billard",
+    "entityType": "offer",
+    "displayName": "Estate Dunhill, Tanshell 513, 1977 Billard",
+    "displayNameEn": "Estate Dunhill, Tanshell 513, 1977 Billard",
+    "displayNameZh": null,
+    "rawTitle": "Estate Dunhill, Tanshell 513, 1977 Billard",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "Estate 二手斗",
+      "canonical": "estate"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 625,
+      "rawText": "USD 625.00",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 4563,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C020093-958c815b-bc00-4244-92d4-622f900cc1b0.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C020093-958c815b-bc00-4244-92d4-622f900cc1b0.JPG",
+        "https://dps-media.aperi.io/_C020094-21d47107-b56b-461a-9f02-aa0640df20a7.JPG",
+        "https://dps-media.aperi.io/_C020095-3fff36ce-c347-4b0c-bd2c-3ba73e5294a6.JPG",
+        "https://dps-media.aperi.io/_C020096-5227d909-be7d-4b67-8c36-1bfa99e49034.JPG",
+        "https://dps-media.aperi.io/_C020097-34bf2864-2012-42fd-ac70-dc8d1112b87c.JPG",
+        "https://dps-media.aperi.io/_C020098-40885c28-6f83-4099-a9e9-d83788625183.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 144,
+      "heightMm": 50,
+      "weightGrams": 48,
+      "chamberDepthMm": 41,
+      "chamberDiameterMm": 20,
+      "outsideDiameterMm": 38
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Estate Dunhill, Tanshell 513, 1977 Billard",
+      "keywords": [
+        "est15602",
+        "Estate 二手斗",
+        "Billiard",
+        "撞球斗",
+        "Sandblast",
+        "喷砂",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-127314684031473",
     "source": "danish",
     "sourceProductId": "127314684031473",
@@ -386206,6 +386689,127 @@
     }
   },
   {
+    "id": "danish-165232567089718",
+    "source": "danish",
+    "sourceProductId": "165232567089718",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/estate-dunhill-shell-oda-848-f-t-1999-dublin",
+    "entityType": "offer",
+    "displayName": "Estate Dunhill, Shell ODA 848 F/T, 1999 Dublin",
+    "displayNameEn": "Estate Dunhill, Shell ODA 848 F/T, 1999 Dublin",
+    "displayNameZh": null,
+    "rawTitle": "Estate Dunhill, Shell ODA 848 F/T, 1999 Dublin",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Dublin",
+      "shapeSlug": "dublin",
+      "shapeZhName": "都柏林斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "Estate 二手斗",
+      "canonical": "estate"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 625,
+      "rawText": "USD 625.00",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 4563,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C020062-a64078dd-efdd-4528-90cf-629931a1b7d1.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C020062-a64078dd-efdd-4528-90cf-629931a1b7d1.JPG",
+        "https://dps-media.aperi.io/_C020063-037f1cc1-4eb4-472b-9d59-6df9c34eb187.JPG",
+        "https://dps-media.aperi.io/_C020064-b67a1d59-e75f-458a-9ea4-1f4711bd3847.JPG",
+        "https://dps-media.aperi.io/_C020065-a84f5bcf-ef6a-4958-8c31-d68dbad56144.JPG",
+        "https://dps-media.aperi.io/_C020066-85e54512-5896-46cf-bc60-70f51cf332f1.JPG",
+        "https://dps-media.aperi.io/_C020067-238ed3fb-4ab3-478f-af6c-33b32e245ef5.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 170,
+      "heightMm": 55,
+      "weightGrams": 54,
+      "chamberDepthMm": 48,
+      "chamberDiameterMm": 22,
+      "outsideDiameterMm": 41
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Estate Dunhill, Shell ODA 848 F/T, 1999 Dublin",
+      "keywords": [
+        "est15597",
+        "Estate 二手斗",
+        "Dublin",
+        "都柏林斗",
+        "Sandblast",
+        "喷砂",
+        "Briar",
+        "石楠木",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-165290640301101",
     "source": "danish",
     "sourceProductId": "165290640301101",
@@ -386306,6 +386910,128 @@
         "硫化橡胶",
         "可购买",
         "Lasse Skovgaard"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-168015427251603",
+    "source": "danish",
+    "sourceProductId": "168015427251603",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/estate-dunhill-collector-shilling-2001-freehand",
+    "entityType": "offer",
+    "displayName": "Estate Dunhill, Collector Shilling, 2001 Freehand",
+    "displayNameEn": "Estate Dunhill, Collector Shilling, 2001 Freehand",
+    "displayNameZh": null,
+    "rawTitle": "Estate Dunhill, Collector Shilling, 2001 Freehand",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Freehand",
+      "shapeSlug": "freehand",
+      "shapeZhName": "自由式斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Cumberland",
+      "stemMaterialSlug": "cumberland",
+      "stemMaterialZhName": "坎伯兰",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "Estate 二手斗",
+      "canonical": "estate"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 937.5,
+      "rawText": "USD 937.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 6844,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C020080-f3991999-6e9a-49f4-9f49-71a18a1e13fa.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C020080-f3991999-6e9a-49f4-9f49-71a18a1e13fa.JPG",
+        "https://dps-media.aperi.io/_C020081-7e3b5ceb-8cb5-4bd0-a952-e5621904a9e5.JPG",
+        "https://dps-media.aperi.io/_C020082-b664d1bc-6de1-458f-9329-a175ef49c0ed.JPG",
+        "https://dps-media.aperi.io/_C020083-4c4c72a5-1dd3-48aa-a6f8-14e1283a83cc.JPG",
+        "https://dps-media.aperi.io/_C020084-8d48d7a6-6d31-4d78-a570-6e39e3c645da.JPG",
+        "https://dps-media.aperi.io/_C020085-aae9e7b6-5229-4d4b-a838-97f4872e3dac.JPG",
+        "https://dps-media.aperi.io/_C020086-e9651d9a-5084-471d-9c8c-031df8d536d7.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 158,
+      "heightMm": 59,
+      "weightGrams": 62,
+      "chamberDepthMm": 50,
+      "chamberDiameterMm": 23,
+      "outsideDiameterMm": 44
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Estate Dunhill, Collector Shilling, 2001 Freehand",
+      "keywords": [
+        "est15600",
+        "Estate 二手斗",
+        "Freehand",
+        "自由式斗",
+        "Sandblast",
+        "喷砂",
+        "Cumberland",
+        "坎伯兰",
+        "可购买",
+        "Dunhill"
       ]
     },
     "integration": {
@@ -389217,6 +389943,127 @@
     }
   },
   {
+    "id": "danish-240847408936578",
+    "source": "danish",
+    "sourceProductId": "240847408936578",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/estate-dunhill-root-briar-6103-double-grooved-billard-2002",
+    "entityType": "offer",
+    "displayName": "Estate Dunhill, Root Briar 6103, Double Grooved Billard, 2002",
+    "displayNameEn": "Estate Dunhill, Root Briar 6103, Double Grooved Billard, 2002",
+    "displayNameZh": null,
+    "rawTitle": "Estate Dunhill, Root Briar 6103, Double Grooved Billard, 2002",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "Estate 二手斗",
+      "canonical": "estate"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 781.25,
+      "rawText": "USD 781.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 5703,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C020044-e2cf4b49-9912-46c4-a470-aabfcf0123d9.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C020044-e2cf4b49-9912-46c4-a470-aabfcf0123d9.JPG",
+        "https://dps-media.aperi.io/_C020045-bbd76df2-3aa2-47f6-b27d-50364e694cef.JPG",
+        "https://dps-media.aperi.io/_C020046-7f2e3ebd-66db-48d2-a257-ef79a928faee.JPG",
+        "https://dps-media.aperi.io/_C020047-db31ea39-90bc-44a1-a156-02c944a2fb6d.JPG",
+        "https://dps-media.aperi.io/_C020048-1e180f21-51d1-4621-8b4a-ad57b365fbb3.JPG",
+        "https://dps-media.aperi.io/_C020049-d48a0783-e275-45f2-82f5-c72984763e46.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 159,
+      "heightMm": 53,
+      "weightGrams": 61,
+      "chamberDepthMm": 46,
+      "chamberDiameterMm": 20.9,
+      "outsideDiameterMm": 42
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Estate Dunhill, Root Briar 6103, Double Grooved Billard, 2002",
+      "keywords": [
+        "est15594",
+        "Estate 二手斗",
+        "Billiard",
+        "撞球斗",
+        "Smooth",
+        "光面",
+        "Briar",
+        "石楠木",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-241278867092971",
     "source": "danish",
     "sourceProductId": "241278867092971",
@@ -390423,6 +391270,127 @@
     }
   },
   {
+    "id": "danish-252154073906391",
+    "source": "danish",
+    "sourceProductId": "252154073906391",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/estate-dunhill-root-briar-3601-prince-churchwarden-2004",
+    "entityType": "offer",
+    "displayName": "Estate Dunhill, Root Briar 3601, Prince Churchwarden, 2004",
+    "displayNameEn": "Estate Dunhill, Root Briar 3601, Prince Churchwarden, 2004",
+    "displayNameZh": null,
+    "rawTitle": "Estate Dunhill, Root Briar 3601, Prince Churchwarden, 2004",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Churchwarden",
+      "shapeSlug": "churchwarden",
+      "shapeZhName": "阅读斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "Estate 二手斗",
+      "canonical": "estate"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 937.5,
+      "rawText": "USD 937.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 6844,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C020050-c57339a0-7553-417f-b661-c864dbcab2b5.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C020050-c57339a0-7553-417f-b661-c864dbcab2b5.JPG",
+        "https://dps-media.aperi.io/_C020051-be125e8f-24a7-494f-8b4b-32d04ab200ac.JPG",
+        "https://dps-media.aperi.io/_C020052-21a26954-962e-491c-84da-0aae4507c931.JPG",
+        "https://dps-media.aperi.io/_C020053-5e5aeb9c-92c5-42aa-8e97-924c42df0850.JPG",
+        "https://dps-media.aperi.io/_C020054-fac5b255-bba5-4521-8499-dcc14cb3ff18.JPG",
+        "https://dps-media.aperi.io/_C020055-d97ed176-71cc-4639-b407-ca10e6f0b8d9.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 253,
+      "heightMm": 39,
+      "weightGrams": 45,
+      "chamberDepthMm": 29,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 36.5
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Estate Dunhill, Root Briar 3601, Prince Churchwarden, 2004",
+      "keywords": [
+        "est15595",
+        "Estate 二手斗",
+        "Churchwarden",
+        "阅读斗",
+        "Smooth",
+        "光面",
+        "Briar",
+        "石楠木",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-253711940109521",
     "source": "danish",
     "sourceProductId": "253711940109521",
@@ -390652,6 +391620,127 @@
       "adapterWarnings": [
         "bowlMaterial:null"
       ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-258697519065690",
+    "source": "danish",
+    "sourceProductId": "258697519065690",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/estate-dunhill-shell-lb-f-t-1962-billard",
+    "entityType": "offer",
+    "displayName": "Estate Dunhill, Shell LB F/T, 1962 Billard",
+    "displayNameEn": "Estate Dunhill, Shell LB F/T, 1962 Billard",
+    "displayNameZh": null,
+    "rawTitle": "Estate Dunhill, Shell LB F/T, 1962 Billard",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "Estate 二手斗",
+      "canonical": "estate"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 481.25,
+      "rawText": "USD 481.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 3513,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C020074-a34c8ddc-ba3f-4cb0-be3a-df35caa13e3d.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C020074-a34c8ddc-ba3f-4cb0-be3a-df35caa13e3d.JPG",
+        "https://dps-media.aperi.io/_C020075-93acd1d3-7872-4675-a7c7-ea0cbe88730e.JPG",
+        "https://dps-media.aperi.io/_C020076-0492279e-a9b9-4e5a-8f3f-e84f5abf37bb.JPG",
+        "https://dps-media.aperi.io/_C020077-0b6f9307-570f-44de-9c3a-8b87f7744180.JPG",
+        "https://dps-media.aperi.io/_C020078-afa67bfe-4aec-4a62-a33a-26cc70835297.JPG",
+        "https://dps-media.aperi.io/_C020079-28bef534-2a2f-468d-83ca-7ecf9145d88b.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 147,
+      "heightMm": 51,
+      "weightGrams": 54,
+      "chamberDepthMm": 42,
+      "chamberDiameterMm": 20,
+      "outsideDiameterMm": 40
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Estate Dunhill, Shell LB F/T, 1962 Billard",
+      "keywords": [
+        "est15599",
+        "Estate 二手斗",
+        "Billiard",
+        "撞球斗",
+        "Sandblast",
+        "喷砂",
+        "Briar",
+        "石楠木",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
     },
     "publication": {
       "status": "eligible",
