@@ -1195,7 +1195,10 @@ async function main() {
     assert.equal(built.status, "bundle-ready");
     assert.equal(built.manifest.maxAutoApply, 3233);
     const retainedCatalog = await readJson(path.join(built.bundleRoot, "outputs", "data", "generated", "public-products", "catalog.json"));
-    const retainedLookup = await readJson(path.join(built.bundleRoot, "outputs", "data", "generated", "public-products", "detail-lookup.json"));
+    const lookupPath = path.join(built.bundleRoot, "outputs", "data", "generated", "public-products", "detail-lookup.json");
+    const lookupText = await fs.promises.readFile(lookupPath, "utf8");
+    const retainedLookup = JSON.parse(lookupText);
+    assert.equal(lookupText, `${JSON.stringify(retainedLookup)}\n`, "bundle detail lookup must be serialized without indentation");
     assert.equal(retainedCatalog.products.some((product) => product.id === "gqtobaccos-retained"), true);
     assert.ok(retainedLookup.byId["gqtobaccos-retained"]);
     const validation = await validateSmokingpipesReleaseBundleV2({

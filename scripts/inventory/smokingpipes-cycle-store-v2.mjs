@@ -153,14 +153,14 @@ export async function readJson(filePath, fallback = null) {
   }
 }
 
-export async function writeJsonAtomic(filePath, value) {
+export async function writeJsonAtomic(filePath, value, { compact = false } = {}) {
   const directory = path.dirname(filePath);
   await fs.promises.mkdir(directory, { recursive: true });
   const temporary = path.join(
     directory,
     `.${path.basename(filePath)}.${process.pid}.${crypto.randomUUID()}.tmp`
   );
-  await fs.promises.writeFile(temporary, `${JSON.stringify(value, null, 2)}\n`, "utf8");
+  await fs.promises.writeFile(temporary, `${JSON.stringify(value, null, compact ? 0 : 2)}\n`, "utf8");
   try {
     await fs.promises.rename(temporary, filePath);
   } catch (error) {

@@ -337,6 +337,7 @@ Status: ${validation.status}
 - filters consistent: ${validation.crossChecks.filtersConsistent}
 - manifest hashes consistent: ${validation.crossChecks.manifestHashesConsistent}
 - performance budgets passed: ${validation.performance.budgetsPassed}
+- lookup file bytes: ${validation.performance.lookupBytes} / ${PUBLIC_INDEX_PERFORMANCE_BUDGETS.lookupMaxBytes}
 
 ## Errors
 
@@ -702,6 +703,7 @@ async function main() {
   const catalogFileBytes = fsSync.statSync(OUTPUTS.catalog).size;
   const catalogCompactBytes = byteLength(catalogCompactText);
   const lookupBytes = fsSync.statSync(OUTPUTS.lookup).size;
+  const lookupCompactBytes = byteLength(`${JSON.stringify(lookup)}\n`);
   const brandsBytes = fsSync.statSync(OUTPUTS.brands).size;
   const filtersBytes = fsSync.statSync(OUTPUTS.filters).size;
   const catalogRecordSizes = catalog.map((product) => byteLength(compactJson(product)));
@@ -715,6 +717,7 @@ async function main() {
       100,
     catalogMaxRecordBytes: Math.max(...catalogRecordSizes),
     lookupBytes,
+    lookupCompactBytes,
     brandsBytes,
     filtersBytes,
     detailMaxShardBytes: detailShardStats.length
@@ -727,8 +730,15 @@ async function main() {
     expectedCatalogCount,
   });
   const budgetChecks = budgetEvaluation.checks;
+  const lookupLimit = PUBLIC_INDEX_PERFORMANCE_BUDGETS.lookupMaxBytes;
+  const lookupSize = `${lookupBytes} bytes on disk, ${lookupCompactBytes} bytes compact, limit ${lookupLimit} bytes, ${catalog.length} catalog products`;
   for (const [name, passed] of Object.entries(budgetChecks)) {
-    if (!passed) errors.push(`Performance budget failed: ${name}`);
+    if (!passed) {
+      errors.push(`Performance budget failed: ${name}${name === "lookupMaxBytes" ? ` (${lookupSize})` : ""}`);
+    }
+  }
+  if (budgetChecks.lookupMaxBytes && lookupBytes >= lookupLimit * 0.9) {
+    warnings.push(`Public detail lookup has reached 90% of its budget (${lookupSize}).`);
   }
 
   for (const [label, value] of [

@@ -27,6 +27,7 @@ import {
 
 export const SMOKINGPIPES_BUNDLE_SCHEMA_V2 = "smokingpipes-release-bundle-v2";
 export const GIT_JSON_MAX_BUFFER_BYTES = 128 * 1024 * 1024;
+const PUBLIC_DETAIL_LOOKUP_FILE = "data/generated/public-products/detail-lookup.json";
 
 function text(value) {
   return String(value ?? "").replace(/\s+/g, " ").trim();
@@ -122,7 +123,7 @@ function bundleOutputMap({ smokingpipesProducts, unifiedProducts, publicCandidat
   output.set("data/generated/public-products/catalog.json", publicCandidate.catalog);
   output.set("data/generated/public-products/filters.json", publicCandidate.filters);
   output.set("data/generated/public-products/brands.json", publicCandidate.brands);
-  output.set("data/generated/public-products/detail-lookup.json", publicCandidate.lookup);
+  output.set(PUBLIC_DETAIL_LOOKUP_FILE, publicCandidate.lookup);
   output.set("data/generated/public-products/recent-new.json", {
     schemaVersion: 1,
     generatedAt,
@@ -147,7 +148,8 @@ function bundleOutputMap({ smokingpipesProducts, unifiedProducts, publicCandidat
 async function writeBundleOutput(bundleRoot, outputMap) {
   for (const [relativeFile, value] of outputMap) {
     const target = path.join(bundleRoot, "outputs", relativeFile);
-    await writeJsonAtomic(target, value);
+    // The public validator measures the bytes written to disk for this index.
+    await writeJsonAtomic(target, value, { compact: relativeFile === PUBLIC_DETAIL_LOOKUP_FILE });
   }
   return [...outputMap.keys()].sort(stableCompare);
 }
