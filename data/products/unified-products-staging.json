@@ -2141337,122 +2141337,6 @@
     }
   },
   {
-    "id": "gqtobaccos-13751",
-    "source": "gqtobaccos",
-    "sourceProductId": "13751",
-    "sourceUrl": "https://www.gqtobaccos.com/missouri-meerschaum-general-corn-cob-pipe/",
-    "entityType": "offer",
-    "displayName": "Missouri Meerschaum - General (Curved)",
-    "displayNameEn": "Missouri Meerschaum - General (Curved)",
-    "displayNameZh": null,
-    "rawTitle": "Missouri Meerschaum - General (Curved)",
-    "brand": {
-      "rawName": "MM Corn Cobs",
-      "canonicalName": "MM Corn Cobs",
-      "slug": "mm-corn-cobs",
-      "zhName": null,
-      "country": null,
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": "Chimney",
-      "shapeSlug": "chimney",
-      "shapeZhName": null,
-      "finish": "Smooth",
-      "finishSlug": "smooth",
-      "finishZhName": "光面",
-      "bowlMaterial": "Corn Cob",
-      "bowlMaterialSlug": "corn-cob",
-      "bowlMaterialZhName": "玉米芯",
-      "stemMaterial": "Tapered with Fishtail (Plastic)",
-      "stemMaterialSlug": "tapered-with-fishtail-plastic",
-      "stemMaterialZhName": null,
-      "filter": "6mm (not included)",
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": true,
-        "finish": true,
-        "bowlMaterial": true,
-        "stemMaterial": true,
-        "filter": true
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 14.49,
-      "rawText": "GBP 14.49",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/13751/66744/IMG_5329__61899__62551__60323.1728566814.JPG?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/13751/66744/IMG_5329__61899__62551__60323.1728566814.JPG?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/13751/66744/IMG_5329__61899__62551__60323.1728566814.JPG?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/13751/66745/IMG_5330__77996__50712__01796.1728566814.JPG?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/13751/66746/IMG_5331__61878__44523__65467.1728566814.JPG?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/13751/66747/IMG_5332__85437__43142__82188.1728566814.JPG?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 146,
-      "heightMm": 74,
-      "weightGrams": 63,
-      "chamberDepthMm": 50,
-      "chamberDiameterMm": 21,
-      "outsideDiameterMm": 38
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "MM Corn Cobs",
-      "title": "Missouri Meerschaum - General (Curved)",
-      "keywords": [
-        "The General offers the largest chamber in all of the standard Missouri Meerschaum range. You could consider this as the smaller brother to the General MacArthur, the short shank makes it easier to smoke hand free. The smooth finish is achieved by first sealing the cob, sanding smooth and given a polished surface. Unlike the cheaper cobs, the General is fitted with a longer lasting hardwood plug and can be used with or without 6mm filters (not included) Corn cobs have a slightly bad reputation, they are seen as the disposable pipe. A cheap alternative to briar and therefore inferior too, but thats not fair at all. The Missouri Meerschaum pipes are made by hand, using specifically bread corn. The porous husk allows for a dryer smoke, absorbing the moisture and like Clay & Meerschaum smokes very cool. Unlike Briar and other wooden pipes, a carbon cake is not required. The first few smokes have a sweet, nutty taste but after that the pipe holds no background flavours and always gives a pure taste to the tobacco. Many blenders (our self's included) use Missouri Meerschaum Corn Cob pipes to sample blends, for the neutral taste. Read our Interview with Bob \"Knightdor\" Carter (MM Corn Cob Advocate) Pipe Details Pipe Material : Corn Cob Shape : Chimney Finish : Smooth Colour : Natural Mouthpiece : Tapered with Fishtail (Plastic) Filter : 6mm (not included) Dimensions Pipe Length : 146mm Pipe Height : 74mm Pipe Width : 38mm Chamber Width : 21mm Chamber Depth : 50mm Weight : 63grams *All Missouri Meerschaum Pipes are made by hand and differ in size slightly and weight.",
-        "Corn Cob",
-        "Chimney",
-        "Smooth",
-        "Tapered with Fishtail (Plastic)",
-        "6mm (not included)"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
     "id": "gqtobaccos-13752",
     "source": "gqtobaccos",
     "sourceProductId": "13752",
@@ -2141848,11 +2141732,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2141911,7 +2141795,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2142260,122 +2142144,6 @@
       "listingEligible": true,
       "publicIndexEligible": true,
       "publiclySellable": true,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
-    "id": "gqtobaccos-13881",
-    "source": "gqtobaccos",
-    "sourceProductId": "13881",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/missouri-meerschaum-washington-rob-roy-bent/",
-    "entityType": "offer",
-    "displayName": "Missouri Meerschaum - Washington Rob Roy (Bent)",
-    "displayNameEn": "Missouri Meerschaum - Washington Rob Roy (Bent)",
-    "displayNameZh": null,
-    "rawTitle": "Missouri Meerschaum - Washington Rob Roy (Bent)",
-    "brand": {
-      "rawName": "MM Corn Cobs",
-      "canonicalName": "MM Corn Cobs",
-      "slug": "mm-corn-cobs",
-      "zhName": null,
-      "country": null,
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": "Rob Roy",
-      "shapeSlug": "rob-roy",
-      "shapeZhName": null,
-      "finish": "Smooth",
-      "finishSlug": "smooth",
-      "finishZhName": "光面",
-      "bowlMaterial": "Corn Cob",
-      "bowlMaterialSlug": "corn-cob",
-      "bowlMaterialZhName": "玉米芯",
-      "stemMaterial": "Tapered with Fishtail (Plastic)",
-      "stemMaterialSlug": "tapered-with-fishtail-plastic",
-      "stemMaterialZhName": null,
-      "filter": "None",
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": true,
-        "finish": true,
-        "bowlMaterial": true,
-        "stemMaterial": true,
-        "filter": true
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 9.99,
-      "rawText": "GBP 9.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/13881/67238/IMG_4834__43784__55469__52958.1728566889.JPG?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/13881/67238/IMG_4834__43784__55469__52958.1728566889.JPG?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/13881/67238/IMG_4834__43784__55469__52958.1728566889.JPG?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/13881/67239/IMG_4835__82964__13901__13459.1728566889.JPG?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/13881/67240/IMG_4837__18148__84664__80775.1728566889.JPG?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/13881/67241/IMG_4836__57896__57223__40443.1728566889.JPG?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 152,
-      "heightMm": 44,
-      "weightGrams": 41,
-      "chamberDepthMm": 32,
-      "chamberDiameterMm": 19,
-      "outsideDiameterMm": 39
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "MM Corn Cobs",
-      "title": "Missouri Meerschaum - Washington Rob Roy (Bent)",
-      "keywords": [
-        "The Washington series brings the classic Legend shapes finished in the clear lacquer found on higher graded corn cobs. The Rob Roy shape features a wider and more rounded bowl, which tapers off towards the base, resulting in an almost strawberry or acorn to the bowl. The corn cob is filled with plaster and sprayed with a clear lacquer and given a putty base. Fitted with a black 6mm (Medico) filter stem. Uses the 6mm Medico filter and can be smoked without (more common than with) Corn cobs have a slightly bad reputation, they are seen as the disposable pipe. A cheap alternative to briar and therefore inferior too, but thats not fair at all. The Missouri Meerschaum pipes are made by hand, using specifically bread corn. The porous husk allows for a dryer smoke, absorbing the moisture and like Clay & Meerschaum smokes very cool. Unlike Briar and other wooden pipes, a carbon cake is not required. The first few smokes have a sweet, nutty taste but after that the pipe holds no background flavours and always gives a pure taste to the tobacco. Many blenders (our self's included) use Missouri Meerschaum Corn Cob pipes to sample blends, for the neutral taste. Read our Interview with Bob \"Knightdor\" Carter (MM Corn Cob Advocate) Pipe Details Pipe Material : Corn Cob Shape : Rob Roy Finish : Smooth Colour : Natural Mouthpiece : Tapered with Fishtail (Plastic) Filter : None Dimensions Pipe Length : 152mm Pipe Height : 44mm Pipe Width : 39mm Chamber Width : 19mm Chamber Depth : 32mm Weight : 41grams *All Missouri Meerschaum Pipes are made by hand and differ in size slightly and weight.",
-        "Corn Cob",
-        "Rob Roy",
-        "Smooth",
-        "Tapered with Fishtail (Plastic)",
-        "None"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2145825,11 +2145593,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2145886,7 +2145654,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2155297,119 +2155065,6 @@
     }
   },
   {
-    "id": "gqtobaccos-23025",
-    "source": "gqtobaccos",
-    "sourceProductId": "23025",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/savinelli-camouflage-smooth-616-pipe-6mm-filter/",
-    "entityType": "offer",
-    "displayName": "Savinelli - Camouflage Smooth - 616 Pipe - 6mm Filter",
-    "displayNameEn": "Savinelli - Camouflage Smooth - 616 Pipe - 6mm Filter",
-    "displayNameZh": null,
-    "rawTitle": "Savinelli - Camouflage Smooth - 616 Pipe - 6mm Filter",
-    "brand": {
-      "rawName": "Savinelli",
-      "canonicalName": "Savinelli",
-      "slug": "savinelli",
-      "zhName": "沙芬",
-      "country": "Italy",
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": "Bent Author",
-      "shapeSlug": "bent-author",
-      "shapeZhName": null,
-      "finish": "Smooth",
-      "finishSlug": "smooth",
-      "finishZhName": "光面",
-      "bowlMaterial": "Briar",
-      "bowlMaterialSlug": "briar",
-      "bowlMaterialZhName": "石楠木",
-      "stemMaterial": "Acrylic (Fishtail)",
-      "stemMaterialSlug": "acrylic-fishtail",
-      "stemMaterialZhName": null,
-      "filter": "6mm",
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": true,
-        "finish": true,
-        "bowlMaterial": true,
-        "stemMaterial": true,
-        "filter": true
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 86.99,
-      "rawText": "GBP 86.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/23025/86566/sgpml__95187__56701__58992.1728569810.jpg?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/23025/86566/sgpml__95187__56701__58992.1728569810.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/23025/86566/sgpml__95187__56701__58992.1728569810.jpg?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 151,
-      "heightMm": 54,
-      "weightGrams": 64,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": 22,
-      "outsideDiameterMm": 44
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "Savinelli",
-      "title": "Savinelli - Camouflage Smooth - 616 Pipe - 6mm Filter",
-      "keywords": [
-        "When I first received this pipe I thought Savinelli had sent me a pipe without a stem!! After examining this a little closer I realised it was just a camouflage stem. Jokes aside Savinelli make some fantastic quality pipes that really do smoke exceptionally well, as you can expect the briar is top quality and the latest stem looks great and is ideal for an outdoor pipe. Savinelli Tobacco Pipes started in 1876, by Achille Savinelli Sr, who in the centre of Milan, opened one of the world&rsquo;s first tobacco shops. To this day passionate smokers still meet at the store location to share their love of his brilliant tobacco pipes. Savinelli has stayed a family business from its inception, with the shop and brand passing down generations. At a time where Italy was mass producing poor quality pipes, the Savinelli name was at the forefront of innovation and quality, combining family tradition with quality materials. Today, the Savinelli tobacco pipe range is thriving and here at GQ Tobaccos , we have a huge collection of authentic Savinelli pipes and pipe tobacco for customers to order. For any more information on these or any of our other traditional and historical tobacco pipes, get in touch with our team. Pipe Details Pipe Material : Briar Shape :Bent Author Finish : Smooth Colour : Brown Mouthpiece : Acrylic (Fishtail) Filter : 6mm Dimensions Pipe Length : 151 mm Pipe Height : 54mm Pipe Width : 44 mm Chamber Width :22 mm Pipe Weight : 64 grams",
-        "Briar",
-        "Bent Author",
-        "Smooth",
-        "Acrylic (Fishtail)",
-        "6mm"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
     "id": "gqtobaccos-23130",
     "source": "gqtobaccos",
     "sourceProductId": "23130",
@@ -2163557,11 +2163212,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2163617,7 +2163272,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
