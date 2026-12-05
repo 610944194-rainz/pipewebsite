@@ -2181326,123 +2181326,6 @@
     }
   },
   {
-    "id": "gqtobaccos-13777",
-    "source": "gqtobaccos",
-    "sourceProductId": "13777",
-    "sourceUrl": "https://www.gqtobaccos.com/john-brumfit-great-british-classics-canadian/",
-    "entityType": "offer",
-    "displayName": "John Brumfit - Great British Classics \"Canadian\"",
-    "displayNameEn": "John Brumfit - Great British Classics \"Canadian\"",
-    "displayNameZh": null,
-    "rawTitle": "John Brumfit - Great British Classics \"Canadian\"",
-    "brand": {
-      "rawName": "John Brumfit",
-      "canonicalName": "John Brumfit",
-      "slug": "john-brumfit",
-      "zhName": null,
-      "country": null,
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": "Canadian",
-      "shapeSlug": "canadian",
-      "shapeZhName": "加拿大斗",
-      "finish": "Smooth",
-      "finishSlug": "smooth",
-      "finishZhName": "光面",
-      "bowlMaterial": "Briar",
-      "bowlMaterialSlug": "briar",
-      "bowlMaterialZhName": "石楠木",
-      "stemMaterial": "Tapered (Fishtail)",
-      "stemMaterialSlug": "tapered-fishtail",
-      "stemMaterialZhName": null,
-      "filter": "None",
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": true,
-        "finish": true,
-        "bowlMaterial": true,
-        "stemMaterial": true,
-        "filter": true
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 42.99,
-      "rawText": "GBP 42.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/13777/66836/IMG_0953__01482__67628__00223.1728566829.JPG?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/13777/66836/IMG_0953__01482__67628__00223.1728566829.JPG?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/13777/66836/IMG_0953__01482__67628__00223.1728566829.JPG?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/13777/66837/IMG_0954__78967__76648__71688.1728566829.JPG?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/13777/66838/IMG_0956__95495__38612__04083.1728566829.JPG?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/13777/66839/IMG_0955__24554__57600__88916.1728566829.JPG?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/13777/66840/IMG_0958__25042__09306__04329.1728566829.JPG?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 145,
-      "heightMm": 41,
-      "weightGrams": 37,
-      "chamberDepthMm": 40,
-      "chamberDiameterMm": 18,
-      "outsideDiameterMm": 30
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "John Brumfit",
-      "title": "John Brumfit - Great British Classics \"Canadian\"",
-      "keywords": [
-        "The long oval shank gives the Canadian its distinguishing shape. Highly favoured among Virginia smokers, along with the Liverpool variation. The longer shank allows for a little cooling of the tobacco and allows the smoker to sup slowly. The John Brumfit pipes are made in Italy for Gawith Hoggarth. These low/mid range pipes are made at the briars source in Italy the western world&rsquo;s largest producer of Briar pipes. The &ldquo;Great British Classics&rdquo; are a collection of traditional shapes, in a matte walnut brown finish. Unlike many other Italian pipes, these are made without filters and using Acrylic/Lucite, just good old fashioned Vulcanite. Pipe Details Pipe Material : Briar Shape : Canadian Finish : Smooth Colour : Brown Mouthpiece : Tapered (Fishtail) Filter : None Dimensions Pipe Length : 145mm Pipe Height : 41mm Pipe Width : 30mm Chamber Width : 18mm Chamber Depth : 40mm Pipe Weight : 37grams",
-        "Briar",
-        "Canadian",
-        "Smooth",
-        "Tapered (Fishtail)",
-        "None"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
     "id": "gqtobaccos-13801",
     "source": "gqtobaccos",
     "sourceProductId": "13801",
@@ -2185180,121 +2185063,6 @@
       "listingEligible": true,
       "publicIndexEligible": true,
       "publiclySellable": true,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
-    "id": "gqtobaccos-15117",
-    "source": "gqtobaccos",
-    "sourceProductId": "15117",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/savinelli-othello-smooth-409-6mm-filter/",
-    "entityType": "offer",
-    "displayName": "Savinelli - Otello - Smooth - 409 - 6mm Filter",
-    "displayNameEn": "Savinelli - Otello - Smooth - 409 - 6mm Filter",
-    "displayNameZh": null,
-    "rawTitle": "Savinelli - Otello - Smooth - 409 - 6mm Filter",
-    "brand": {
-      "rawName": "Savinelli",
-      "canonicalName": "Savinelli",
-      "slug": "savinelli",
-      "zhName": "沙芬",
-      "country": "Italy",
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": "Straight Dublin",
-      "shapeSlug": "straight-dublin",
-      "shapeZhName": null,
-      "finish": "Smooth",
-      "finishSlug": "smooth",
-      "finishZhName": "光面",
-      "bowlMaterial": "Briar",
-      "bowlMaterialSlug": "briar",
-      "bowlMaterialZhName": "石楠木",
-      "stemMaterial": "Acrylic (Fishtail)",
-      "stemMaterialSlug": "acrylic-fishtail",
-      "stemMaterialZhName": null,
-      "filter": "6mm Balsa",
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": true,
-        "finish": true,
-        "bowlMaterial": true,
-        "stemMaterial": true,
-        "filter": true
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 79.99,
-      "rawText": "GBP 79.99",
-      "msrpAmount": 108.45,
-      "msrpRawText": "GBP 108.45",
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/15117/70646/savinelli_othello_409_smooth_1__50300__32198__49246.1728567328.jpg?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/15117/70646/savinelli_othello_409_smooth_1__50300__32198__49246.1728567328.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/15117/70646/savinelli_othello_409_smooth_1__50300__32198__49246.1728567328.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/15117/70647/othello_smooth_409_3__87846__79207__51906.1728567328.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/15117/70648/othello_savinelli_409_smooth_2__34931__24094__20734.1728567328.jpg?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 137,
-      "heightMm": 48,
-      "weightGrams": 38,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": 20,
-      "outsideDiameterMm": 36
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "Savinelli",
-      "title": "Savinelli - Otello - Smooth - 409 - 6mm Filter",
-      "keywords": [
-        "New for 2018 is the Savinelli Othello Range Othello was a character from Shakespeare's tragedy of the same name, and inspiration of these pipes is taken from this character. This range is available in smooth or rustic, the smooth finish is a light brown stain with a beautiful grain These pipes are fitted with a stepped saddle stem and a metal band. Like most Savinelli pipes these take the 6mm Balsa filter. Pipe Details Pipe Material : Briar Shape : Straight Dublin Finish : Smooth Colour : Light brown Mouthpiece : Acrylic (Fishtail) Filter : 6mm Balsa Dimensions Pipe Length : 137 mm Bowl Height : 48 mm Pipe Width : 36 mm Chamber Width : 20 mm Pipe Weight : 38 grams",
-        "Briar",
-        "Straight Dublin",
-        "Smooth",
-        "Acrylic (Fishtail)",
-        "6mm Balsa"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2191649,11 +2191417,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2191703,7 +2191471,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2195488,11 +2195256,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2195548,7 +2195316,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2202799,120 +2202567,6 @@
       "listingEligible": true,
       "publicIndexEligible": true,
       "publiclySellable": true,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
-    "id": "gqtobaccos-25944",
-    "source": "gqtobaccos",
-    "sourceProductId": "25944",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/savinelli-pirandello-812-smooth-3mm-pipe-321-900/",
-    "entityType": "offer",
-    "displayName": "Savinelli - Pirandello 812 - Smooth - 3mm Pipe - 321/900",
-    "displayNameEn": "Savinelli - Pirandello 812 - Smooth - 3mm Pipe - 321/900",
-    "displayNameZh": null,
-    "rawTitle": "Savinelli - Pirandello 812 - Smooth - 3mm Pipe - 321/900",
-    "brand": {
-      "rawName": "Savinelli",
-      "canonicalName": "Savinelli",
-      "slug": "savinelli",
-      "zhName": "沙芬",
-      "country": "Italy",
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": null,
-      "shapeSlug": null,
-      "shapeZhName": null,
-      "finish": "Smooth",
-      "finishSlug": "smooth",
-      "finishZhName": "光面",
-      "bowlMaterial": "Briar",
-      "bowlMaterialSlug": "briar",
-      "bowlMaterialZhName": "石楠木",
-      "stemMaterial": "Acrylic",
-      "stemMaterialSlug": "acrylic",
-      "stemMaterialZhName": "亚克力",
-      "filter": "3mm",
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": false,
-        "finish": true,
-        "bowlMaterial": true,
-        "stemMaterial": true,
-        "filter": true
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 134.99,
-      "rawText": "GBP 134.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25944/91629/1795447289.1280.1280__57586.1795447369.jpg?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25944/91629/1795447289.1280.1280__57586.1795447369.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/25944/91629/1795447289.1280.1280__57586.1795447369.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25944/91630/1795447289.1280.1280__82542.1795447369.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25944/91628/1795447289.1280.1280__51477.1795447369.jpg?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 147,
-      "heightMm": 46,
-      "weightGrams": 40,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": 18,
-      "outsideDiameterMm": 36
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "Savinelli",
-      "title": "Savinelli - Pirandello 812 - Smooth - 3mm Pipe - 321/900",
-      "keywords": [
-        "Named for and inspired by Italian dramatist, author, poet, and Nobel Laureate Luigi Pirandello, Savinelli's eponymous series comprises the Italian marque's \"812\" semi-bent Canadian shape across 900 serialized pieces. This limited-edition line most notably features a special, plaque accent along the shank &ndash; fitting into such collectible Savinelli series as Leonardo Da Vinci and Venezia &ndash; here depicting the iconic comedy and tragedy masks associated with the theater; crafted from aluminum, the accent depicts Comedy on one half in a smooth finish, while Tragedy's half offers a contrasting satin finish. Each Pirandello pipe bears a smooth finish and dark stain for a timeless aesthetic that draws attention to the shank's plaque, and they're presented in a thematic box and completed by an accompanying lanyard featuring each theatrical mask. This pipe is 321/900 Pipe Details Pipe Material : Briar Finish : Smooth Colour : Brown Mouthpiece : Acrylic Filter : 3mm Dimensions Pipe Length : 147 mm Bowl Height : 46mm Pipe Width : 36 mm Chamber Width : 18 mm Pipe Weight : 40 grams",
-        "Briar",
-        "Smooth",
-        "Acrylic",
-        "3mm"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
