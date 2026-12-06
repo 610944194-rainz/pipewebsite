@@ -126254,12 +126254,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -126321,11 +126321,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -187824,12 +187824,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -187892,11 +187892,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -331637,12 +331637,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -331702,11 +331702,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -363225,12 +363225,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -363292,11 +363292,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -370419,12 +370419,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -370486,11 +370486,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -374255,12 +374255,12 @@
       "canonical": "estate"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -374320,11 +374320,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -378741,6 +378741,125 @@
     }
   },
   {
+    "id": "danish-10015409177791",
+    "source": "danish",
+    "sourceProductId": "10015409177791",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/stanwell-koebenhavn-brown-88-tapered-stem-billard-9-mm",
+    "entityType": "offer",
+    "displayName": "Stanwell, København, Brown 88, Tapered Stem Billard, 9 mm",
+    "displayNameEn": "Stanwell, København, Brown 88, Tapered Stem Billard, 9 mm",
+    "displayNameZh": null,
+    "rawTitle": "Stanwell, København, Brown 88, Tapered Stem Billard, 9 mm",
+    "brand": {
+      "rawName": "Stanwell Pipes",
+      "canonicalName": "Stanwell Pipes",
+      "slug": "stanwell-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 143.75,
+      "rawText": "USD 143.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1049,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C050001-4a10a29b-f435-4e5a-8609-4a69c16af337.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C050001-4a10a29b-f435-4e5a-8609-4a69c16af337.JPG",
+        "https://dps-media.aperi.io/_C050002-cc86636a-4000-49b3-bd1f-090354c0b60b.JPG",
+        "https://dps-media.aperi.io/_C050003-0c2173f3-b9bf-4f0a-953b-470f5da28c3f.JPG",
+        "https://dps-media.aperi.io/_C050004-45c23df8-c5d5-4b65-9bc9-fb24d8f753af.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 146,
+      "heightMm": 52,
+      "weightGrams": 56,
+      "chamberDepthMm": 40,
+      "chamberDiameterMm": 18.8,
+      "outsideDiameterMm": 39
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Stanwell Pipes",
+      "title": "Stanwell, København, Brown 88, Tapered Stem Billard, 9 mm",
+      "keywords": [
+        "17747",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Stanwell Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-11500070586028",
     "source": "danish",
     "sourceProductId": "11500070586028",
@@ -381145,6 +381264,126 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-51113281565905",
+    "source": "danish",
+    "sourceProductId": "51113281565905",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/brebbia-lucy-sabbiata-q-b-pear-9-mm-2",
+    "entityType": "offer",
+    "displayName": "Brebbia, Lucy Sabbiata, Q. B. Pear, 9 mm",
+    "displayNameEn": "Brebbia, Lucy Sabbiata, Q. B. Pear, 9 mm",
+    "displayNameZh": null,
+    "rawTitle": "Brebbia, Lucy Sabbiata, Q. B. Pear, 9 mm",
+    "brand": {
+      "rawName": "Brebbia",
+      "canonicalName": "Brebbia",
+      "slug": "brebbia",
+      "zhName": "芭比",
+      "country": "Italy",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": false,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 168.75,
+      "rawText": "USD 168.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1232,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C050035-8fd7c8c3-d037-42ac-b7cd-11308c8e2cb9.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C050035-8fd7c8c3-d037-42ac-b7cd-11308c8e2cb9.JPG",
+        "https://dps-media.aperi.io/_C050036-1731c984-46f2-49d7-ba2e-6fe3af1aa4bd.JPG",
+        "https://dps-media.aperi.io/_C050037-3d65b38f-adfe-462c-a13b-2d6380e03dc2.JPG",
+        "https://dps-media.aperi.io/_C050038-eaa778ac-101d-4c44-90ff-f674be4a5b1b.JPG",
+        "https://dps-media.aperi.io/_C050039-23ed6581-f5eb-49f0-8b46-8069f00ed391.JPG",
+        "https://dps-media.aperi.io/_C050040-5ed83fb2-adb9-4c79-b18f-9e80e0323d40.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 149,
+      "heightMm": 47,
+      "weightGrams": 65,
+      "chamberDepthMm": 35,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 45
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Brebbia",
+      "title": "Brebbia, Lucy Sabbiata, Q. B. Pear, 9 mm",
+      "keywords": [
+        "breb250",
+        "全新未使用",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Brebbia"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "shape:null",
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -384036,6 +384275,126 @@
     }
   },
   {
+    "id": "danish-98903594892649",
+    "source": "danish",
+    "sourceProductId": "98903594892649",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/brebbia-lucy-selected-q-b-pear-9-mm",
+    "entityType": "offer",
+    "displayName": "Brebbia, Lucy Selected, Q. B. Pear, 9 mm",
+    "displayNameEn": "Brebbia, Lucy Selected, Q. B. Pear, 9 mm",
+    "displayNameZh": null,
+    "rawTitle": "Brebbia, Lucy Selected, Q. B. Pear, 9 mm",
+    "brand": {
+      "rawName": "Brebbia",
+      "canonicalName": "Brebbia",
+      "slug": "brebbia",
+      "zhName": "芭比",
+      "country": "Italy",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": false,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 231.25,
+      "rawText": "USD 231.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1688,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C050005-88cc62c5-8c75-4127-921d-6571033b2b4b.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C050005-88cc62c5-8c75-4127-921d-6571033b2b4b.JPG",
+        "https://dps-media.aperi.io/_C050006-d955e0b9-49bf-4841-91f3-b85931694034.JPG",
+        "https://dps-media.aperi.io/_C050007-f82e5f32-ba21-4a0f-83fd-6cd68388a5c3.JPG",
+        "https://dps-media.aperi.io/_C050008-c3389ee2-bb71-4655-b676-7416dbd0c1cd.JPG",
+        "https://dps-media.aperi.io/_C050009-72d1768c-41ed-4922-8e2f-586aa0b138f8.JPG",
+        "https://dps-media.aperi.io/_C050010-f3b1049e-f0a0-4fae-ae01-74c681e050bf.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 149,
+      "heightMm": 48,
+      "weightGrams": 61,
+      "chamberDepthMm": 35,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 44
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Brebbia",
+      "title": "Brebbia, Lucy Selected, Q. B. Pear, 9 mm",
+      "keywords": [
+        "breb245",
+        "全新未使用",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Brebbia"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "shape:null",
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-100522954353938",
     "source": "danish",
     "sourceProductId": "100522954353938",
@@ -384761,6 +385120,126 @@
     }
   },
   {
+    "id": "danish-120741147868252",
+    "source": "danish",
+    "sourceProductId": "120741147868252",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/brebbia-lucy-rocciata-q-b-pear-9-mm",
+    "entityType": "offer",
+    "displayName": "Brebbia, Lucy Rocciata, Q. B. Pear, 9 mm",
+    "displayNameEn": "Brebbia, Lucy Rocciata, Q. B. Pear, 9 mm",
+    "displayNameZh": null,
+    "rawTitle": "Brebbia, Lucy Rocciata, Q. B. Pear, 9 mm",
+    "brand": {
+      "rawName": "Brebbia",
+      "canonicalName": "Brebbia",
+      "slug": "brebbia",
+      "zhName": "芭比",
+      "country": "Italy",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": "Rusticated",
+      "finishSlug": "rusticated",
+      "finishZhName": "锈刻",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": false,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 181.25,
+      "rawText": "USD 181.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1323,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C050041-308218f7-0b6b-4282-88a3-c6cd0514ef9e.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C050041-308218f7-0b6b-4282-88a3-c6cd0514ef9e.JPG",
+        "https://dps-media.aperi.io/_C050042-080b6f38-87b9-4138-a9d9-507b12fabfb5.JPG",
+        "https://dps-media.aperi.io/_C050043-b69dfb3d-2730-4f76-9c3c-a765caade15b.JPG",
+        "https://dps-media.aperi.io/_C050044-9f2b15ad-eb4c-432e-886d-d6923fb2b450.JPG",
+        "https://dps-media.aperi.io/_C050045-45380145-0c02-4691-80d8-d15b2d3607db.JPG",
+        "https://dps-media.aperi.io/_C050046-3c2e0736-b318-4116-8df5-32bc40dd3d9f.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 147,
+      "heightMm": 48,
+      "weightGrams": 65,
+      "chamberDepthMm": 37,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 45
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Brebbia",
+      "title": "Brebbia, Lucy Rocciata, Q. B. Pear, 9 mm",
+      "keywords": [
+        "breb251",
+        "全新未使用",
+        "Rusticated",
+        "锈刻",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Brebbia"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "shape:null",
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-120823752244112",
     "source": "danish",
     "sourceProductId": "120823752244112",
@@ -384867,6 +385346,126 @@
       "legacyPipeCompatible": true,
       "legacyMissingFields": [],
       "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-121795373184052",
+    "source": "danish",
+    "sourceProductId": "121795373184052",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/brebbia-lucy-noce-q-b-pear-9-mm",
+    "entityType": "offer",
+    "displayName": "Brebbia, Lucy Noce, Q. B. Pear, 9 mm",
+    "displayNameEn": "Brebbia, Lucy Noce, Q. B. Pear, 9 mm",
+    "displayNameZh": null,
+    "rawTitle": "Brebbia, Lucy Noce, Q. B. Pear, 9 mm",
+    "brand": {
+      "rawName": "Brebbia",
+      "canonicalName": "Brebbia",
+      "slug": "brebbia",
+      "zhName": "芭比",
+      "country": "Italy",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": false,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 206.25,
+      "rawText": "USD 206.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1506,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C050017-fb243ce0-d9f8-4632-8bd4-3c62d3977a24.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C050017-fb243ce0-d9f8-4632-8bd4-3c62d3977a24.JPG",
+        "https://dps-media.aperi.io/_C050018-3aa679ff-39ba-4f58-ad16-f6f2b52d05ef.JPG",
+        "https://dps-media.aperi.io/_C050019-4217fb67-77b2-4741-84a1-dafe2b5b2ef3.JPG",
+        "https://dps-media.aperi.io/_C050020-ee33e91e-99c0-4b20-a02b-e572e019601c.JPG",
+        "https://dps-media.aperi.io/_C050021-37130119-68c0-4ed8-88d9-3d579a0d4329.JPG",
+        "https://dps-media.aperi.io/_C050022-79c828b9-a7a5-47a9-8afc-bc799258c01f.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 150,
+      "heightMm": 48,
+      "weightGrams": 62,
+      "chamberDepthMm": 35,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 45
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Brebbia",
+      "title": "Brebbia, Lucy Noce, Q. B. Pear, 9 mm",
+      "keywords": [
+        "breb247",
+        "全新未使用",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Brebbia"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "shape:null",
         "bowlMaterial:null"
       ]
     },
@@ -385483,6 +386082,126 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-131899942565577",
+    "source": "danish",
+    "sourceProductId": "131899942565577",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/brebbia-lucy-noce-q-b-pear-9-mm-2",
+    "entityType": "offer",
+    "displayName": "Brebbia, Lucy Noce, Q. B. Pear, 9 mm",
+    "displayNameEn": "Brebbia, Lucy Noce, Q. B. Pear, 9 mm",
+    "displayNameZh": null,
+    "rawTitle": "Brebbia, Lucy Noce, Q. B. Pear, 9 mm",
+    "brand": {
+      "rawName": "Brebbia",
+      "canonicalName": "Brebbia",
+      "slug": "brebbia",
+      "zhName": "芭比",
+      "country": "Italy",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": false,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 206.25,
+      "rawText": "USD 206.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1506,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C050023-eec1bcef-a4d9-4be5-bc7d-734e27276afe.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C050023-eec1bcef-a4d9-4be5-bc7d-734e27276afe.JPG",
+        "https://dps-media.aperi.io/_C050024-d70779e3-7e9b-4250-bb56-fa2ad37a6041.JPG",
+        "https://dps-media.aperi.io/_C050025-da803cc9-5e3c-4bd1-aa44-0a55eb9c71d4.JPG",
+        "https://dps-media.aperi.io/_C050026-4eec9adc-420b-4d9e-9bf7-b99e8c0185da.JPG",
+        "https://dps-media.aperi.io/_C050027-d12b8e0f-bbb8-4e40-abfe-7480d23976c2.JPG",
+        "https://dps-media.aperi.io/_C050028-ea71f4bb-0c15-4806-8d11-4ee2a59a93d0.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 149,
+      "heightMm": 47,
+      "weightGrams": 53,
+      "chamberDepthMm": 35,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 45
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Brebbia",
+      "title": "Brebbia, Lucy Noce, Q. B. Pear, 9 mm",
+      "keywords": [
+        "breb248",
+        "全新未使用",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Brebbia"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "shape:null",
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -388474,6 +389193,126 @@
         "硫化橡胶",
         "可购买",
         "Suhr Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "shape:null",
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-198413973619819",
+    "source": "danish",
+    "sourceProductId": "198413973619819",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/brebbia-lucy-selected-q-b-pear-9-mm-2",
+    "entityType": "offer",
+    "displayName": "Brebbia, Lucy Selected, Q. B. Pear, 9 mm",
+    "displayNameEn": "Brebbia, Lucy Selected, Q. B. Pear, 9 mm",
+    "displayNameZh": null,
+    "rawTitle": "Brebbia, Lucy Selected, Q. B. Pear, 9 mm",
+    "brand": {
+      "rawName": "Brebbia",
+      "canonicalName": "Brebbia",
+      "slug": "brebbia",
+      "zhName": "芭比",
+      "country": "Italy",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": false,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 231.25,
+      "rawText": "USD 231.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1688,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C050011-fdb56c3a-0bda-42b5-be90-9f450efa6a5d.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C050011-fdb56c3a-0bda-42b5-be90-9f450efa6a5d.JPG",
+        "https://dps-media.aperi.io/_C050012-7520f8dc-1f8a-4f8e-9db5-883b635d63b5.JPG",
+        "https://dps-media.aperi.io/_C050013-861da78c-4f5c-46fa-9748-3964a410be32.JPG",
+        "https://dps-media.aperi.io/_C050014-929a52a1-a1ee-455e-9f43-a45b57f7f599.JPG",
+        "https://dps-media.aperi.io/_C050016-699a36dc-ae4c-4ac4-80bd-239c0ca9f55d.JPG",
+        "https://dps-media.aperi.io/_C050015-e9e7ab4f-3506-4a64-8b7d-02920740bdde.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 150,
+      "heightMm": 48,
+      "weightGrams": 63,
+      "chamberDepthMm": 36,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 45
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Brebbia",
+      "title": "Brebbia, Lucy Selected, Q. B. Pear, 9 mm",
+      "keywords": [
+        "breb246",
+        "全新未使用",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Brebbia"
       ]
     },
     "integration": {
@@ -392117,6 +392956,126 @@
     }
   },
   {
+    "id": "danish-261712335874866",
+    "source": "danish",
+    "sourceProductId": "261712335874866",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/brebbia-lucy-rocciata-q-b-pear-9-mm-2",
+    "entityType": "offer",
+    "displayName": "Brebbia, Lucy Rocciata, Q. B. Pear, 9 mm",
+    "displayNameEn": "Brebbia, Lucy Rocciata, Q. B. Pear, 9 mm",
+    "displayNameZh": null,
+    "rawTitle": "Brebbia, Lucy Rocciata, Q. B. Pear, 9 mm",
+    "brand": {
+      "rawName": "Brebbia",
+      "canonicalName": "Brebbia",
+      "slug": "brebbia",
+      "zhName": "芭比",
+      "country": "Italy",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": "Rusticated",
+      "finishSlug": "rusticated",
+      "finishZhName": "锈刻",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": false,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 181.25,
+      "rawText": "USD 181.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1323,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C050047-a83e0aff-5e35-4144-b3bd-3f5a6c4c6886.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C050047-a83e0aff-5e35-4144-b3bd-3f5a6c4c6886.JPG",
+        "https://dps-media.aperi.io/_C050048-f6ccd2f8-2344-42b1-89a1-8ee8054c8b7c.JPG",
+        "https://dps-media.aperi.io/_C050049-117df9ea-6d4c-42b3-882b-dbb9d70e8c52.JPG",
+        "https://dps-media.aperi.io/_C050050-8cdab186-72c0-4cfa-bc1f-22470bf7cdd8.JPG",
+        "https://dps-media.aperi.io/_C050051-a3f2e6fe-5965-4048-9867-711d1fa9f8f2.JPG",
+        "https://dps-media.aperi.io/_C050052-33c90f5c-45fa-4363-b634-5f5090bda6d1.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 149,
+      "heightMm": 48,
+      "weightGrams": 59,
+      "chamberDepthMm": 36,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 46
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Brebbia",
+      "title": "Brebbia, Lucy Rocciata, Q. B. Pear, 9 mm",
+      "keywords": [
+        "breb252",
+        "全新未使用",
+        "Rusticated",
+        "锈刻",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Brebbia"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "shape:null",
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-261961352875979",
     "source": "danish",
     "sourceProductId": "261961352875979",
@@ -392464,6 +393423,126 @@
       "legacyPipeCompatible": true,
       "legacyMissingFields": [],
       "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-273365203519062",
+    "source": "danish",
+    "sourceProductId": "273365203519062",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/brebbia-lucy-sabbiata-q-b-pear-9-mm",
+    "entityType": "offer",
+    "displayName": "Brebbia, Lucy Sabbiata, Q. B. Pear, 9 mm",
+    "displayNameEn": "Brebbia, Lucy Sabbiata, Q. B. Pear, 9 mm",
+    "displayNameZh": null,
+    "rawTitle": "Brebbia, Lucy Sabbiata, Q. B. Pear, 9 mm",
+    "brand": {
+      "rawName": "Brebbia",
+      "canonicalName": "Brebbia",
+      "slug": "brebbia",
+      "zhName": "芭比",
+      "country": "Italy",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": false,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 168.75,
+      "rawText": "USD 168.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1232,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C050029-89b1712c-dffa-4596-b507-1024eb77e5ef.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C050029-89b1712c-dffa-4596-b507-1024eb77e5ef.JPG",
+        "https://dps-media.aperi.io/_C050030-b008823f-6794-46e8-8229-3b02feaf6112.JPG",
+        "https://dps-media.aperi.io/_C050031-abde195b-1b2c-4e9a-ac91-3ed4f4fd4d5d.JPG",
+        "https://dps-media.aperi.io/_C050032-97e8a849-abb1-4482-9d5a-9813dfc37a97.JPG",
+        "https://dps-media.aperi.io/_C050033-0f550ac1-d33c-4bae-8e42-1e707103e779.JPG",
+        "https://dps-media.aperi.io/_C050034-dff3d254-1e66-46d6-a8b4-bc5569769477.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 148,
+      "heightMm": 48,
+      "weightGrams": 67,
+      "chamberDepthMm": 36,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 45
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Brebbia",
+      "title": "Brebbia, Lucy Sabbiata, Q. B. Pear, 9 mm",
+      "keywords": [
+        "breb249",
+        "全新未使用",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Brebbia"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "shape:null",
         "bowlMaterial:null"
       ]
     },
