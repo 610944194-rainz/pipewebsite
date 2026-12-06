@@ -2185643,10 +2185643,10 @@
     },
     "price": {
       "currency": "GBP",
-      "amount": 57.99,
-      "rawText": "GBP 57.99",
-      "msrpAmount": 74.99,
-      "msrpRawText": "GBP 74.99",
+      "amount": 66.99,
+      "rawText": "GBP 66.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
       "internationalShippingAmount": 20,
       "internationalShippingCurrency": "GBP",
       "siteDisplayAmount": null,
@@ -2192306,10 +2192306,10 @@
     },
     "price": {
       "currency": "GBP",
-      "amount": 57.99,
-      "rawText": "GBP 57.99",
-      "msrpAmount": 74.99,
-      "msrpRawText": "GBP 74.99",
+      "amount": 66.99,
+      "rawText": "GBP 66.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
       "internationalShippingAmount": 20,
       "internationalShippingCurrency": "GBP",
       "siteDisplayAmount": null,
@@ -2192413,10 +2192413,10 @@
     },
     "price": {
       "currency": "GBP",
-      "amount": 57.99,
-      "rawText": "GBP 57.99",
-      "msrpAmount": 74.99,
-      "msrpRawText": "GBP 74.99",
+      "amount": 66.99,
+      "rawText": "GBP 66.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
       "internationalShippingAmount": 20,
       "internationalShippingCurrency": "GBP",
       "siteDisplayAmount": null,
@@ -2192567,114 +2192567,6 @@
       "listingEligible": true,
       "publicIndexEligible": true,
       "publiclySellable": true,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
-    "id": "gqtobaccos-21849",
-    "source": "gqtobaccos",
-    "sourceProductId": "21849",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/rattrays-slainte-grey-barrel-pipe/",
-    "entityType": "offer",
-    "displayName": "Rattrays - Slainte Grey - Barrel Pipe",
-    "displayNameEn": "Rattrays - Slainte Grey - Barrel Pipe",
-    "displayNameZh": null,
-    "rawTitle": "Rattrays - Slainte Grey - Barrel Pipe",
-    "brand": {
-      "rawName": "Rattrays",
-      "canonicalName": "Rattray's",
-      "slug": "rattrays",
-      "zhName": "拉特雷",
-      "country": "Scotland",
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": null,
-      "shapeSlug": null,
-      "shapeZhName": null,
-      "finish": null,
-      "finishSlug": null,
-      "finishZhName": null,
-      "bowlMaterial": null,
-      "bowlMaterialSlug": null,
-      "bowlMaterialZhName": null,
-      "stemMaterial": null,
-      "stemMaterialSlug": null,
-      "stemMaterialZhName": null,
-      "filter": null,
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": false,
-        "finish": false,
-        "bowlMaterial": false,
-        "stemMaterial": false,
-        "filter": false
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 72.99,
-      "rawText": "GBP 72.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/21849/84496/slsdv__29520__32589__24710.1728569426.jpg?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/21849/84496/slsdv__29520__32589__24710.1728569426.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/21849/84496/slsdv__29520__32589__24710.1728569426.jpg?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": null,
-      "heightMm": null,
-      "weightGrams": null,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": null,
-      "outsideDiameterMm": null
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "Rattray's",
-      "title": "Rattrays - Slainte Grey - Barrel Pipe",
-      "keywords": [
-        "The 'Slainte' is a small barrel shaped stand-up pipe."
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2196459,11 +2196351,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
+      "status": "available",
+      "confidence": "complete-current-list",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2196519,7 +2196411,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2199805,10 +2199697,10 @@
     },
     "price": {
       "currency": "GBP",
-      "amount": 99.99,
-      "rawText": "GBP 99.99",
-      "msrpAmount": 149.99,
-      "msrpRawText": "GBP 149.99",
+      "amount": 128.99,
+      "rawText": "GBP 128.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
       "internationalShippingAmount": 20,
       "internationalShippingCurrency": "GBP",
       "siteDisplayAmount": null,
@@ -2200141,10 +2200033,10 @@
     },
     "price": {
       "currency": "GBP",
-      "amount": 84.99,
-      "rawText": "GBP 84.99",
-      "msrpAmount": 115,
-      "msrpRawText": "GBP 115.00",
+      "amount": 99.99,
+      "rawText": "GBP 99.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
       "internationalShippingAmount": 20,
       "internationalShippingCurrency": "GBP",
       "siteDisplayAmount": null,
@@ -2200253,10 +2200145,10 @@
     },
     "price": {
       "currency": "GBP",
-      "amount": 84.99,
-      "rawText": "GBP 84.99",
-      "msrpAmount": 115,
-      "msrpRawText": "GBP 115.00",
+      "amount": 99.99,
+      "rawText": "GBP 99.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
       "internationalShippingAmount": 20,
       "internationalShippingCurrency": "GBP",
       "siteDisplayAmount": null,
@@ -2202815,10 +2202707,10 @@
     },
     "price": {
       "currency": "GBP",
-      "amount": 84.99,
-      "rawText": "GBP 84.99",
-      "msrpAmount": 115,
-      "msrpRawText": "GBP 115.00",
+      "amount": 99.99,
+      "rawText": "GBP 99.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
       "internationalShippingAmount": 20,
       "internationalShippingCurrency": "GBP",
       "siteDisplayAmount": null,
@@ -2203758,6 +2203650,336 @@
         "Smooth",
         "Acrylic",
         "3mm"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
+    }
+  },
+  {
+    "id": "gqtobaccos-25959",
+    "source": "gqtobaccos",
+    "sourceProductId": "25959",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/design-berlin-baltic-sea-straight-prince-9mm-briar-pipe-85031/",
+    "entityType": "offer",
+    "displayName": "Design Berlin - Baltic Sea Straight Prince (85031) (9mm Filter)",
+    "displayNameEn": "Design Berlin - Baltic Sea Straight Prince (85031) (9mm Filter)",
+    "displayNameZh": null,
+    "rawTitle": "Design Berlin - Baltic Sea Straight Prince (85031) (9mm Filter)",
+    "brand": {
+      "rawName": "9mm Filter Pipes",
+      "canonicalName": "9mm Filter Pipes",
+      "slug": "9mm-filter-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "black acrylic",
+      "stemMaterialSlug": "black-acrylic",
+      "stemMaterialZhName": null,
+      "filter": "9mm",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 68,
+      "rawText": "GBP 68.00",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25959/91661/design-berlin-baltic-sea-85031-straight-v5__01059.1796590620.jpg?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25959/91661/design-berlin-baltic-sea-85031-straight-v5__01059.1796590620.jpg?c=2",
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/25959/91661/design-berlin-baltic-sea-85031-straight-v5__01059.1796590620.jpg?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": 37,
+      "weightGrams": 45,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": 20,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "9mm Filter Pipes",
+      "title": "Design Berlin - Baltic Sea Straight Prince (85031) (9mm Filter)",
+      "keywords": [
+        "The 85031 is the low-slung one in the Baltic Sea range. Its broad, rounded Prince bowl sits close to the line of the straight stem, giving it a very different profile from the taller half-bent Dublin. The smooth, polished briar shows off the grain around the rim and down the sides of the bowl. A flared silver-tone mount picks out the join between the warm brown briar and the glossy black acrylic mouthpiece. It’s a small detail, but it gives this otherwise understated shape a bit of character. The stem takes a standard 9mm pipe filter. About Design Berlin Design Berlin traces its roots to Hubert Hartmann’s pipe workshop, founded in 1948. The db name came later, as the brand developed its own take on Danish-inspired pipe shapes. The Baltic Sea range is made in Italy for Design Berlin. It keeps the shapes familiar and lets the details do the talking: the grain in the polished briar and that flared metal mount against the black acrylic. Pipe details Model: 85031 (Straight Prince) Material: smooth polished briar Mouthpiece: black acrylic Filter: 9mm Approximate measurements Length: 145 mm Bowl height: 37 mm Chamber diameter: 20 mm Pipe weight: 45 g See the rest of our Design Berlin pipes .",
+        "black acrylic",
+        "9mm"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
+    }
+  },
+  {
+    "id": "gqtobaccos-25960",
+    "source": "gqtobaccos",
+    "sourceProductId": "25960",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/design-berlin-baltic-sea-half-bent-dublin-9mm-briar-pipe-85032/",
+    "entityType": "offer",
+    "displayName": "Design Berlin - Baltic Sea Half-Bent Dublin (85032) (9mm Filter)",
+    "displayNameEn": "Design Berlin - Baltic Sea Half-Bent Dublin (85032) (9mm Filter)",
+    "displayNameZh": null,
+    "rawTitle": "Design Berlin - Baltic Sea Half-Bent Dublin (85032) (9mm Filter)",
+    "brand": {
+      "rawName": "9mm Filter Pipes",
+      "canonicalName": "9mm Filter Pipes",
+      "slug": "9mm-filter-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "black acrylic",
+      "stemMaterialSlug": "black-acrylic",
+      "stemMaterialZhName": null,
+      "filter": "9mm",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 68,
+      "rawText": "GBP 68.00",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25960/91659/design-berlin-baltic-sea-85032-half-bent-v2__90376.1796586850.jpg?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25960/91659/design-berlin-baltic-sea-85032-half-bent-v2__90376.1796586850.jpg?c=2",
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/25960/91659/design-berlin-baltic-sea-85032-half-bent-v2__90376.1796586850.jpg?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": 50,
+      "weightGrams": 40,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "9mm Filter Pipes",
+      "title": "Design Berlin - Baltic Sea Half-Bent Dublin (85032) (9mm Filter)",
+      "keywords": [
+        "The 85032 is the tallest of the three Baltic Sea shapes. Its Dublin bowl rises to a broad rim and tapers towards the heel, leaving a generous stretch of smooth briar for the grain to show. The slight bend in the black acrylic stem softens the outline without taking away from the upright shape. Look where the briar meets the stem: the polished silver-tone mount flares out just enough to catch the light. It works especially well against the long lines of the bowl. If you like the look of a straight pipe but want a little more curve, this is the middle ground in the range. It takes a standard 9mm pipe filter. About Design Berlin Design Berlin traces its roots to Hubert Hartmann’s pipe workshop, founded in 1948. The db name came later, as the brand developed its own take on Danish-inspired pipe shapes. The Baltic Sea range is made in Italy for Design Berlin. It keeps the shapes familiar and lets the details do the talking: the grain in the polished briar and that flared metal mount against the black acrylic. Pipe details Model: 85032 (Half-Bent Dublin) Material: smooth polished briar Mouthpiece: black acrylic Filter: 9mm Approximate measurements Length: 140 mm Bowl height: 50 mm Chamber diameter: 19 mm Pipe weight: 40 g See the rest of our Design Berlin pipes .",
+        "black acrylic",
+        "9mm"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
+    }
+  },
+  {
+    "id": "gqtobaccos-25961",
+    "source": "gqtobaccos",
+    "sourceProductId": "25961",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/design-berlin-baltic-sea-bent-9mm-briar-pipe-85033/",
+    "entityType": "offer",
+    "displayName": "Design Berlin - Baltic Sea Bent (85033) (9mm Filter)",
+    "displayNameEn": "Design Berlin - Baltic Sea Bent (85033) (9mm Filter)",
+    "displayNameZh": null,
+    "rawTitle": "Design Berlin - Baltic Sea Bent (85033) (9mm Filter)",
+    "brand": {
+      "rawName": "9mm Filter Pipes",
+      "canonicalName": "9mm Filter Pipes",
+      "slug": "9mm-filter-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "black acrylic",
+      "stemMaterialSlug": "black-acrylic",
+      "stemMaterialZhName": null,
+      "filter": "9mm",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 68,
+      "rawText": "GBP 68.00",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25961/91660/design-berlin-baltic-sea-85033-bent-v2__17139.1796586855.jpg?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25961/91660/design-berlin-baltic-sea-85033-bent-v2__17139.1796586855.jpg?c=2",
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/25961/91660/design-berlin-baltic-sea-85033-bent-v2__17139.1796586855.jpg?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": 45,
+      "weightGrams": 40,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "9mm Filter Pipes",
+      "title": "Design Berlin - Baltic Sea Bent (85033) (9mm Filter)",
+      "keywords": [
+        "The 85033 has the strongest curve in the Baltic Sea range. The rounded bowl flows into an upswept shank, and the black acrylic mouthpiece follows that line before turning down at the tip. The shape is compact without looking squat, with plenty of smooth brown briar on show. The flared silver-tone mount sits right on the bend, where it makes a neat break between the grain and the glossy black stem. It’s a more sculpted shape than the straight 85031, but the materials and finish are unmistakably from the same family. The mouthpiece is drilled for a standard 9mm pipe filter. About Design Berlin Design Berlin traces its roots to Hubert Hartmann’s pipe workshop, founded in 1948. The db name came later, as the brand developed its own take on Danish-inspired pipe shapes. The Baltic Sea range is made in Italy for Design Berlin. It keeps the shapes familiar and lets the details do the talking: the grain in the polished briar and that flared metal mount against the black acrylic. Pipe details Model: 85033 (Bent) Material: smooth polished briar Mouthpiece: black acrylic Filter: 9mm Approximate measurements Length: 138 mm Bowl height: 45 mm Chamber diameter: 19 mm Pipe weight: 40 g See the rest of our Design Berlin pipes .",
+        "black acrylic",
+        "9mm"
       ]
     },
     "integration": {
