@@ -2217433,8 +2217433,8 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
+      "status": "available",
+      "confidence": "complete-current-list",
       "listingEligible": false,
       "publicIndexEligible": false,
       "publiclySellable": false,
@@ -2235431,11 +2235431,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2235486,7 +2235486,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2236662,11 +2236662,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2236720,7 +2236720,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2238730,118 +2238730,6 @@
     }
   },
   {
-    "id": "gqtobaccos-25872",
-    "source": "gqtobaccos",
-    "sourceProductId": "25872",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/northern-briars-rox-cut-regal-gr4-1-4-bent-apple-pipe/",
-    "entityType": "offer",
-    "displayName": "Northern Briars - Rox Cut Regal (Gr4) - 1/4 Bent Apple Pipe",
-    "displayNameEn": "Northern Briars - Rox Cut Regal (Gr4) - 1/4 Bent Apple Pipe",
-    "displayNameZh": null,
-    "rawTitle": "Northern Briars - Rox Cut Regal (Gr4) - 1/4 Bent Apple Pipe",
-    "brand": {
-      "rawName": "Northern Briars",
-      "canonicalName": "Northern Briars",
-      "slug": "northern-briars",
-      "zhName": null,
-      "country": null,
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": null,
-      "shapeSlug": null,
-      "shapeZhName": null,
-      "finish": null,
-      "finishSlug": null,
-      "finishZhName": null,
-      "bowlMaterial": "Briar",
-      "bowlMaterialSlug": "briar",
-      "bowlMaterialZhName": "石楠木",
-      "stemMaterial": "Vuclanite (Fishtail)",
-      "stemMaterialSlug": "vuclanite-fishtail",
-      "stemMaterialZhName": null,
-      "filter": "None",
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": false,
-        "finish": false,
-        "bowlMaterial": true,
-        "stemMaterial": true,
-        "filter": true
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 206.99,
-      "rawText": "GBP 206.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25872/91495/fgiusdgf__85639.1793201696.jpg?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25872/91495/fgiusdgf__85639.1793201696.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/25872/91495/fgiusdgf__85639.1793201696.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25872/91496/sjdfhbksjzdvgbh__92173.1793201696.jpg?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 150,
-      "heightMm": 48,
-      "weightGrams": 70,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": 22,
-      "outsideDiameterMm": 41
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "Northern Briars",
-      "title": "Northern Briars - Rox Cut Regal (Gr4) - 1/4 Bent Apple Pipe",
-      "keywords": [
-        "Every Northern Briar's pipe is made by hand on a 70 foot traditional British narrow boat. Originally these boats transported Coal, Lumber and other materials / products around the UK. Now converted with a very small work shop, Ian works and lives on board. Ever pipe Ian creates is based in the grain, shape and size of the briar, giving each pipe its own unique quality. Ian is a third generation pipe maker and been involved in pipe making since he was young boy. Like all family business, Ian started off polishing and worked his way up, over the years he was taught silversmithing from his grandfather and stem production by his father. Before his father stopped making pipes, Ian's main role was repairs and stem manufacture. Now Northern Briar's are one of the biggest selling Artisan pips produced in the UK, with many going around the world. With his history and attention to detail Northern Briar pipes offer the smoker the chance to own a piece of classic English manufacture, without the production line attitude found with the remaining UK factories. Ever pipe is made form Mediterranean briar and using German rods for Vulcanite & acrylic stems. This pipes comes in a leather pipe bag and gilted/maroon box. Due to the nature of these pipe, we only have the model shown/described on this page, once its gone, its gone. Pipe Details Pipe Material : Briar Colour : Brown Mouthpiece : Vuclanite (Fishtail) Filter : None Dimensions Pipe Length : 150mm Bowl Height : 48 mm Pipe Width : 41 mm Chamber Width : 22 mm Pipe Weight : 70 grams",
-        "Briar",
-        "Vuclanite (Fishtail)",
-        "None"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
     "id": "gqtobaccos-25913",
     "source": "gqtobaccos",
     "sourceProductId": "25913",
@@ -2239111,11 +2238999,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2239169,7 +2239057,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2240170,6 +2240058,343 @@
         "The 85033 has the strongest curve in the Baltic Sea range. The rounded bowl flows into an upswept shank, and the black acrylic mouthpiece follows that line before turning down at the tip. The shape is compact without looking squat, with plenty of smooth brown briar on show. The flared silver-tone mount sits right on the bend, where it makes a neat break between the grain and the glossy black stem. It’s a more sculpted shape than the straight 85031, but the materials and finish are unmistakably from the same family. The mouthpiece is drilled for a standard 9mm pipe filter. About Design Berlin Design Berlin traces its roots to Hubert Hartmann’s pipe workshop, founded in 1948. The db name came later, as the brand developed its own take on Danish-inspired pipe shapes. The Baltic Sea range is made in Italy for Design Berlin. It keeps the shapes familiar and lets the details do the talking: the grain in the polished briar and that flared metal mount against the black acrylic. Pipe details Model: 85033 (Bent) Material: smooth polished briar Mouthpiece: black acrylic Filter: 9mm Approximate measurements Length: 138 mm Bowl height: 45 mm Chamber diameter: 19 mm Pipe weight: 40 g See the rest of our Design Berlin pipes .",
         "black acrylic",
         "9mm"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
+    }
+  },
+  {
+    "id": "gqtobaccos-25962",
+    "source": "gqtobaccos",
+    "sourceProductId": "25962",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/savinelli-150th-anniversary-marisetta-black-6mm-pipe-10-150/",
+    "entityType": "offer",
+    "displayName": "Savinelli - 150th Anniversary Marisetta Black - 6mm Pipe - 10/150",
+    "displayNameEn": "Savinelli - 150th Anniversary Marisetta Black - 6mm Pipe - 10/150",
+    "displayNameZh": null,
+    "rawTitle": "Savinelli - 150th Anniversary Marisetta Black - 6mm Pipe - 10/150",
+    "brand": {
+      "rawName": "Savinelli",
+      "canonicalName": "Savinelli",
+      "slug": "savinelli",
+      "zhName": "沙芬",
+      "country": "Italy",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Deeply bent billiard",
+      "shapeSlug": "deeply-bent-billiard",
+      "shapeZhName": null,
+      "finish": "Black Coccodrillo panel finish",
+      "finishSlug": "black-coccodrillo-panel-finish",
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": "6mm",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": false,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 266.69,
+      "rawText": "GBP 266.69",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25962/91666/kvskfbgsb__34586.1796743568.jpg?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25962/91666/kvskfbgsb__34586.1796743568.jpg?c=2",
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/25962/91666/kvskfbgsb__34586.1796743568.jpg?c=2",
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25962/91662/Savinelli-Marisetta-Black-03-finish-detail__73811.1796743135.jpg?c=2",
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25962/91664/Savinelli-Marisetta-Black-02-three-quarter__44809.1796743135.jpg?c=2",
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25962/91665/Savinelli-Marisetta-Black-Profile-Top-Left__61884.1796743567.jpg?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": null,
+      "weightGrams": 59,
+      "chamberDepthMm": 40,
+      "chamberDiameterMm": 18,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Savinelli",
+      "title": "Savinelli - 150th Anniversary Marisetta Black - 6mm Pipe - 10/150",
+      "keywords": [
+        "The deep bend is the first thing you notice on the Savinelli Marisetta Black. Look a little closer and the black Coccodrillo finish takes over: the textured panels catch the light without taking anything away from that sweeping silhouette. The metal anniversary band and glossy black stem keep the rest of the design simple. Made for Savinelli’s 150th anniversary, this edition honours Marisetta Savinelli, whose eye for design helped bring the original Coccodrillo finish to life. Only 150 of the Marisetta Black were made. The pipe in this listing is number 10 of 150 and comes in the anniversary presentation box with Savinelli’s commemorative booklet. Shape: Deeply bent billiard Finish: Black Coccodrillo panel finish Stem: Black acrylic (methacrylate) Filter: 6mm Weight: Approximately 59g (manufacturer’s reference) Edition: No. 10/150 Overall length: 114 mm Arch height: 48 mm Outside bowl diameter: 38 mm Chamber diameter: 18 mm Chamber depth: 40 mm Manufacturer photos show the same model in a different numbered example. The pipe supplied is No. 10/150. See all Savinelli pipes .",
+        "Deeply bent billiard",
+        "Black Coccodrillo panel finish",
+        "6mm"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
+    }
+  },
+  {
+    "id": "gqtobaccos-25963",
+    "source": "gqtobaccos",
+    "sourceProductId": "25963",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/savinelli-150th-anniversary-marisetta-natural-6mm-pipe-76-150/",
+    "entityType": "offer",
+    "displayName": "Savinelli - 150th Anniversary Marisetta Natural - 6mm Pipe - 76/150",
+    "displayNameEn": "Savinelli - 150th Anniversary Marisetta Natural - 6mm Pipe - 76/150",
+    "displayNameZh": null,
+    "rawTitle": "Savinelli - 150th Anniversary Marisetta Natural - 6mm Pipe - 76/150",
+    "brand": {
+      "rawName": "Savinelli",
+      "canonicalName": "Savinelli",
+      "slug": "savinelli",
+      "zhName": "沙芬",
+      "country": "Italy",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Deeply bent billiard",
+      "shapeSlug": "deeply-bent-billiard",
+      "shapeZhName": null,
+      "finish": "Natural",
+      "finishSlug": "natural",
+      "finishZhName": "自然色",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": "6mm",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": false,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 299.99,
+      "rawText": "GBP 299.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25963/91667/srkbmprhbrht__91716.1796743838.jpg?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25963/91667/srkbmprhbrht__91716.1796743838.jpg?c=2",
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/25963/91667/srkbmprhbrht__91716.1796743838.jpg?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": null,
+      "weightGrams": 59,
+      "chamberDepthMm": 40,
+      "chamberDiameterMm": 18,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Savinelli",
+      "title": "Savinelli - 150th Anniversary Marisetta Natural - 6mm Pipe - 76/150",
+      "keywords": [
+        "Marisetta Savinelli, eldest daughter of Achille Savinelli jr. and sister of Giancarlo, has been able to combine her creative sensitivity and the experience gained in the world of style with the manufacturing tradition of the family company. Working alongside his father, he contributed to the development of new projects and finishes that enriched the creative heritage of the brand. Among his most significant contributions stands out the intuition that led to the birth of the famous Coccodrillo finish, an original and refined workmanship, which over time has become one of the most recognizable expressions of Savinelli craftsmanship. On the occasion of Savinelli's 150th Anniversary, the pipe dedicated to her pays homage to this important creative legacy, reinterpreting the unmistakable Coccodrillo style with eleganza e faithfulness. We present the model dedicated to Marisetta, a pipe with a very accentuated curve, proposed in the alligator natural finish. The pipe is embellished with an elegant metal ring depicting the Savinelli brand and the number \"150\". The pipe is combined with a black methacrylate mouthpiece. For this special series, only 150 pieces were produced, all numbered. The pipe is accompanied by an elegant box with a booklet dedicated to the 150th anniversary inside. Made for Savinelli&rsquo;s 150th anniversary, this edition honours Marisetta Savinelli, whose eye for design helped bring the original Coccodrillo finish to life. Only 150 of the Marisetta Black were made. The pipe in this listing is number 76 of 150 and comes in the anniversary presentation box with Savinelli&rsquo;s commemorative booklet. Shape: Deeply bent billiard Finish: Natural Stem: Black acrylic (methacrylate) Filter: 6mm Weight: Approximately 59g (manufacturer&rsquo;s reference) Edition: No. 10/150 Overall length: 114 mm Arch height: 48 mm Outside bowl diameter: 38 mm Chamber diameter: 18 mm Chamber depth: 40 mm Manufacturer photos show the same model in a different numbered example. The pipe supplied is No. 76/150. See all Savinelli pipes .",
+        "Deeply bent billiard",
+        "Natural",
+        "6mm"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
+    }
+  },
+  {
+    "id": "gqtobaccos-25964",
+    "source": "gqtobaccos",
+    "sourceProductId": "25964",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/savinelli-150th-anniversary-tiziana-natural-6mm-pipe-65-150/",
+    "entityType": "offer",
+    "displayName": "Savinelli - 150th Anniversary Tiziana Natural - 6mm Pipe - 65/150",
+    "displayNameEn": "Savinelli - 150th Anniversary Tiziana Natural - 6mm Pipe - 65/150",
+    "displayNameZh": null,
+    "rawTitle": "Savinelli - 150th Anniversary Tiziana Natural - 6mm Pipe - 65/150",
+    "brand": {
+      "rawName": "Savinelli",
+      "canonicalName": "Savinelli",
+      "slug": "savinelli",
+      "zhName": "沙芬",
+      "country": "Italy",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Prince",
+      "shapeSlug": "prince",
+      "shapeZhName": "王子斗",
+      "finish": "Natural",
+      "finishSlug": "natural",
+      "finishZhName": "自然色",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": "6mm",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": false,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 299.99,
+      "rawText": "GBP 299.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25964/91668/ruhn8ewrieg__26025.1796744184.jpg?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25964/91668/ruhn8ewrieg__26025.1796744184.jpg?c=2",
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/25964/91668/ruhn8ewrieg__26025.1796744184.jpg?c=2",
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25964/91669/rnuwhen9geieg__55164.1796744184.jpg?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": null,
+      "weightGrams": 41,
+      "chamberDepthMm": 28,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Savinelli",
+      "title": "Savinelli - 150th Anniversary Tiziana Natural - 6mm Pipe - 65/150",
+      "keywords": [
+        "Tiziana Savinelli, third-born daughter of Achille Savinelli jr. and sister of Giancarlo, she was the first of the four children to join the family business, bringing an innovative and distinctive contribution thanks to her natural artistic and creative sensitivity. His passion for photography, graphics and visual communication resulted in an important impulse towards the development of the brand's image, covering the role of corporate communications manager for many years. The pipe dedicated to her on the occasion of the 150th Savinelli Anniversary pays homage to her artistic vision and the precious contribution she offered to the growth and image of the company. A tribute to creativity, aesthetic sensitivity and the ability to tell, through images, the values ​​of a family history that has continued to stand out in the world of pipe art for one hundred and fifty years. We present the model dedicated to Tiziana, a small half bent Prince with a very fine and elegant line, proposed in the natural smooth finish. The pipe is embellished with an elegant metal ring depicting the Savinelli brand and the number \"150\". The pipe is combined with a methacrylate mouthpiece cumberland. For this special series, only 150 pieces were produced, all numbered. The pipe is accompanied by an elegant box with a booklet dedicated to the 150th anniversary inside. This pipe is number 65. Shape: Prince Finish: Natural Stem: Black acrylic (methacrylate) Filter: 6mm Weight: Approximately 41g (manufacturer&rsquo;s reference) Edition: No. 65/150 Overall length: 160 mm Arch height: 35mm Outside bowl diameter: 41 mm Chamber diameter: 19 mm Chamber depth: 28 mm Manufacturer photos show the same model in a different numbered example. The pipe supplied is No. 65/150. See all Savinelli pipes .",
+        "Prince",
+        "Natural",
+        "6mm"
       ]
     },
     "integration": {
