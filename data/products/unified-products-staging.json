@@ -5380,12 +5380,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -5445,11 +5445,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -48965,12 +48965,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -49034,11 +49034,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -64631,12 +64631,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -64697,11 +64697,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -73194,12 +73194,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -73262,11 +73262,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -88328,12 +88328,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -88394,11 +88394,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -109770,12 +109770,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -109836,11 +109836,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -134698,12 +134698,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -134766,11 +134766,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -228224,12 +228224,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -228291,11 +228291,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -268328,12 +268328,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -268393,11 +268393,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -269399,12 +269399,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -269464,11 +269464,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -270110,12 +270110,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -270174,11 +270174,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -316872,12 +316872,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -316939,11 +316939,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -378741,6 +378741,126 @@
     }
   },
   {
+    "id": "danish-6431251980878",
+    "source": "danish",
+    "sourceProductId": "6431251980878",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/estate-stanwell-pipe-of-the-year-2000-unsmoked",
+    "entityType": "offer",
+    "displayName": "Estate Stanwell, Pipe of the year 2000, Unsmoked",
+    "displayNameEn": "Estate Stanwell, Pipe of the year 2000, Unsmoked",
+    "displayNameZh": null,
+    "rawTitle": "Estate Stanwell, Pipe of the year 2000, Unsmoked",
+    "brand": {
+      "rawName": "Stanwell Pipes",
+      "canonicalName": "Stanwell Pipes",
+      "slug": "stanwell-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Dublin",
+      "shapeSlug": "dublin",
+      "shapeZhName": "都柏林斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "Estate 二手斗",
+      "canonical": "estate"
+    },
+    "inventory": {
+      "status": "sold",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 312.5,
+      "rawText": "USD 312.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 2281,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C080043-1d1dd29a-260d-4d63-a997-05cb681fb6d4.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C080043-1d1dd29a-260d-4d63-a997-05cb681fb6d4.JPG",
+        "https://dps-media.aperi.io/_C080044-90fa2daf-88c6-4715-936e-03b759a61113.JPG",
+        "https://dps-media.aperi.io/_C080045-a9bedcea-1aac-472b-8eb8-3515264c3708.JPG",
+        "https://dps-media.aperi.io/_C080046-d8a7a2cd-43dd-434e-8d30-2cfdf9a0d040.JPG",
+        "https://dps-media.aperi.io/_C080047-1bb5416b-92b3-4a0f-b1d9-9a4b0d15c302.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 143,
+      "heightMm": 50,
+      "weightGrams": 36,
+      "chamberDepthMm": 39,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 36
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Stanwell Pipes",
+      "title": "Estate Stanwell, Pipe of the year 2000, Unsmoked",
+      "keywords": [
+        "est15610",
+        "Estate 二手斗",
+        "Dublin",
+        "都柏林斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "已售",
+        "Stanwell Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
     "id": "danish-10015409177791",
     "source": "danish",
     "sourceProductId": "10015409177791",
@@ -379148,12 +379268,12 @@
       "canonical": "estate"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -379210,6 +379330,126 @@
       "legacyPipeCompatible": true,
       "legacyMissingFields": [],
       "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-20927814130391",
+    "source": "danish",
+    "sourceProductId": "20927814130391",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/estate-stanwell-pipe-of-the-year-2007-unsmoked",
+    "entityType": "offer",
+    "displayName": "Estate Stanwell, Pipe of the year 2007, Unsmoked",
+    "displayNameEn": "Estate Stanwell, Pipe of the year 2007, Unsmoked",
+    "displayNameZh": null,
+    "rawTitle": "Estate Stanwell, Pipe of the year 2007, Unsmoked",
+    "brand": {
+      "rawName": "Stanwell Pipes",
+      "canonicalName": "Stanwell Pipes",
+      "slug": "stanwell-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Rhodesian",
+      "shapeSlug": "rhodesian",
+      "shapeZhName": "牛头斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "Estate 二手斗",
+      "canonical": "estate"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 312.5,
+      "rawText": "USD 312.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 2281,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C080048-8037e6bc-2b74-4c7e-bcc3-055d2aecb060.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C080048-8037e6bc-2b74-4c7e-bcc3-055d2aecb060.JPG",
+        "https://dps-media.aperi.io/_C080049-09fcf5dc-6164-49e9-95af-74974a99f3f2.JPG",
+        "https://dps-media.aperi.io/_C080050-fd597686-0a2e-45f3-bdb4-4f46cd4150d5.JPG",
+        "https://dps-media.aperi.io/_C080051-0e4e6721-be88-4f34-845d-a817c242f058.JPG",
+        "https://dps-media.aperi.io/_C080052-af0fbfd4-eda1-4ce1-9442-787db91c3320.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 145,
+      "heightMm": 38,
+      "weightGrams": 42,
+      "chamberDepthMm": 28,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 44
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Stanwell Pipes",
+      "title": "Estate Stanwell, Pipe of the year 2007, Unsmoked",
+      "keywords": [
+        "est15611",
+        "Estate 二手斗",
+        "Rhodesian",
+        "牛头斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Stanwell Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
     },
     "publication": {
       "status": "eligible",
@@ -381313,12 +381553,12 @@
       "canonical": "estate"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -381378,11 +381618,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -382107,6 +382347,128 @@
     }
   },
   {
+    "id": "danish-64242781471293",
+    "source": "danish",
+    "sourceProductId": "64242781471293",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/tao-bent-billard-w-shank-decor",
+    "entityType": "offer",
+    "displayName": "Tao, Straight Billard w. decor",
+    "displayNameEn": "Tao, Straight Billard w. decor",
+    "displayNameZh": null,
+    "rawTitle": "Tao, Straight Billard w. decor",
+    "brand": {
+      "rawName": "Tao",
+      "canonicalName": "Tao",
+      "slug": "tao",
+      "zhName": "陶",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Cumberland",
+      "stemMaterialSlug": "cumberland",
+      "stemMaterialZhName": "坎伯兰",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 6000,
+      "rawText": "USD 6000.00",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 43800,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C080095-5ee3036f-3ace-4fb9-88ec-a9e9ccfa92ff.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C080095-5ee3036f-3ace-4fb9-88ec-a9e9ccfa92ff.JPG",
+        "https://dps-media.aperi.io/_C080096-36da1905-6db0-4aac-a0ca-e3e54ac41292.JPG",
+        "https://dps-media.aperi.io/_C080097-b0c8e703-3370-4e38-aa09-ebded4b12cdb.JPG",
+        "https://dps-media.aperi.io/_C080098-8309292a-49f6-498d-bc86-8bb48df38612.JPG",
+        "https://dps-media.aperi.io/_C080099-0237528a-f695-4942-bcc4-4574f86ea6a0.JPG",
+        "https://dps-media.aperi.io/_C080100-1b7ec58a-e13b-4d2f-80f8-0a5be870248d.JPG",
+        "https://dps-media.aperi.io/_C080101-edcdcecd-d9ba-4829-ab3c-0d652dee5d04.JPG",
+        "https://dps-media.aperi.io/_C080102-1a0e31ba-d56c-438e-be40-f88fee856de2.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 114,
+      "heightMm": 39,
+      "weightGrams": 30,
+      "chamberDepthMm": 29,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 37
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Tao",
+      "title": "Tao, Straight Billard w. decor",
+      "keywords": [
+        "tao261",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Cumberland",
+        "坎伯兰",
+        "可购买",
+        "Tao"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "finish:null",
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-65552155727740",
     "source": "danish",
     "sourceProductId": "65552155727740",
@@ -382591,6 +382953,127 @@
     }
   },
   {
+    "id": "danish-69465136796898",
+    "source": "danish",
+    "sourceProductId": "69465136796898",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/tom-eltang-the-poker-w-bamboo-black-2",
+    "entityType": "offer",
+    "displayName": "Tom Eltang, The Poker w. bamboo, Black",
+    "displayNameEn": "Tom Eltang, The Poker w. bamboo, Black",
+    "displayNameZh": null,
+    "rawTitle": "Tom Eltang, The Poker w. bamboo, Black",
+    "brand": {
+      "rawName": "Tom Eltang",
+      "canonicalName": "Tom Eltang",
+      "slug": "tom-eltang",
+      "zhName": "汤姆·艾尔唐",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Poker",
+      "shapeSlug": "poker",
+      "shapeZhName": "扑克斗",
+      "finish": "Rusticated",
+      "finishSlug": "rusticated",
+      "finishZhName": "锈刻",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 781.25,
+      "rawText": "USD 781.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 5703,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C080021-f809092e-4b74-4a3e-87a1-e1112d1560d3.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C080021-f809092e-4b74-4a3e-87a1-e1112d1560d3.JPG",
+        "https://dps-media.aperi.io/_C080022-d0bf55e2-7181-4db5-8ff7-ca83b432455a.JPG",
+        "https://dps-media.aperi.io/_C080023-03f35a10-b82a-434c-802e-c96f370aa6f5.JPG",
+        "https://dps-media.aperi.io/_C080024-2199fa83-c676-4df0-a381-0a15b1e2e8ca.JPG",
+        "https://dps-media.aperi.io/_C080025-ce92e728-2d22-4c15-81e6-c49b2216818f.JPG",
+        "https://dps-media.aperi.io/_C080026-f5518362-4da5-4edd-96ac-ac7ec684690c.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 119,
+      "heightMm": 53,
+      "weightGrams": 21,
+      "chamberDepthMm": 42,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 29
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Tom Eltang",
+      "title": "Tom Eltang, The Poker w. bamboo, Black",
+      "keywords": [
+        "TE1809",
+        "全新未使用",
+        "Poker",
+        "扑克斗",
+        "Rusticated",
+        "锈刻",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Tom Eltang"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-69685214429470",
     "source": "danish",
     "sourceProductId": "69685214429470",
@@ -382830,6 +383313,128 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-71749253054779",
+    "source": "danish",
+    "sourceProductId": "71749253054779",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/tao-bent-rhodesian-w-silver",
+    "entityType": "offer",
+    "displayName": "Tao, Bent Rhodesian w. silver",
+    "displayNameEn": "Tao, Bent Rhodesian w. silver",
+    "displayNameZh": null,
+    "rawTitle": "Tao, Bent Rhodesian w. silver",
+    "brand": {
+      "rawName": "Tao",
+      "canonicalName": "Tao",
+      "slug": "tao",
+      "zhName": "陶",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Rhodesian",
+      "shapeSlug": "rhodesian",
+      "shapeZhName": "牛头斗",
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Cumberland",
+      "stemMaterialSlug": "cumberland",
+      "stemMaterialZhName": "坎伯兰",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 5625,
+      "rawText": "USD 5625.00",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 41063,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C080087-41004375-1659-4241-a88a-c85b3fdc2b72.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C080087-41004375-1659-4241-a88a-c85b3fdc2b72.JPG",
+        "https://dps-media.aperi.io/_C080088-025b8c26-0307-4880-96fd-ebd9dad8001f.JPG",
+        "https://dps-media.aperi.io/_C080089-7abf9b10-20bb-417d-b0c0-444346927d42.JPG",
+        "https://dps-media.aperi.io/_C080090-8fc0718c-af0f-48f8-9d9a-6a9f74d4c540.JPG",
+        "https://dps-media.aperi.io/_C080091-a778a4b7-e8f8-4bd5-b68a-139d383d2cb0.JPG",
+        "https://dps-media.aperi.io/_C080092-e3ca4bad-647a-486c-b797-b65aef7f7fab.JPG",
+        "https://dps-media.aperi.io/_C080093-3b836bf2-ec74-4e51-b342-3e52ecf0b6d5.JPG",
+        "https://dps-media.aperi.io/_C080094-171f9e21-642c-495e-8b8f-b5ae0e0f8890.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 116,
+      "heightMm": 45,
+      "weightGrams": 70,
+      "chamberDepthMm": 32,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 45
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Tao",
+      "title": "Tao, Bent Rhodesian w. silver",
+      "keywords": [
+        "tao259",
+        "全新未使用",
+        "Rhodesian",
+        "牛头斗",
+        "Cumberland",
+        "坎伯兰",
+        "可购买",
+        "Tao"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "finish:null",
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -385112,6 +385717,129 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-108105090071887",
+    "source": "danish",
+    "sourceProductId": "108105090071887",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/tao-the-tao-bulldog-w-silver",
+    "entityType": "offer",
+    "displayName": "Tao, The Tao Bulldog w. silver",
+    "displayNameEn": "Tao, The Tao Bulldog w. silver",
+    "displayNameZh": null,
+    "rawTitle": "Tao, The Tao Bulldog w. silver",
+    "brand": {
+      "rawName": "Tao",
+      "canonicalName": "Tao",
+      "slug": "tao",
+      "zhName": "陶",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Bulldog",
+      "shapeSlug": "bulldog",
+      "shapeZhName": "斗牛犬斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Cumberland",
+      "stemMaterialSlug": "cumberland",
+      "stemMaterialZhName": "坎伯兰",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 6562.5,
+      "rawText": "USD 6562.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 47906,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C080064-edd50f04-7ba2-4720-bac9-150bb81cb314.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C080064-edd50f04-7ba2-4720-bac9-150bb81cb314.JPG",
+        "https://dps-media.aperi.io/_C080065-3997891f-3b49-4fe3-aa53-099346134a55.JPG",
+        "https://dps-media.aperi.io/_C080066-de818459-9d0a-48da-91d3-c8bb972587ec.JPG",
+        "https://dps-media.aperi.io/_C080067-3e8dc7af-de15-4cbc-bf0a-ee414c6e09b5.JPG",
+        "https://dps-media.aperi.io/_C080068-3aa5ad4c-ae12-461e-b8c5-559af44f8c0c.JPG",
+        "https://dps-media.aperi.io/_C080069-3698ddb3-6e29-411e-8767-ba3fc8438858.JPG",
+        "https://dps-media.aperi.io/_C080070-0fe9781a-4bea-47e9-a62b-3671ade1a32b.JPG",
+        "https://dps-media.aperi.io/_C080071-37024ab5-3161-45d4-b65e-1cdc369e7825.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 113,
+      "heightMm": 45,
+      "weightGrams": 61,
+      "chamberDepthMm": 32,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 48
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Tao",
+      "title": "Tao, The Tao Bulldog w. silver",
+      "keywords": [
+        "tao256",
+        "全新未使用",
+        "Bulldog",
+        "斗牛犬斗",
+        "Smooth",
+        "光面",
+        "Cumberland",
+        "坎伯兰",
+        "可购买",
+        "Tao"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -387406,6 +388134,245 @@
     }
   },
   {
+    "id": "danish-152130174375368",
+    "source": "danish",
+    "sourceProductId": "152130174375368",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/estate-stanwell-pipe-of-the-year-2009-unsmoked",
+    "entityType": "offer",
+    "displayName": "Estate Stanwell, Pipe of the year 2009, Unsmoked",
+    "displayNameEn": "Estate Stanwell, Pipe of the year 2009, Unsmoked",
+    "displayNameZh": null,
+    "rawTitle": "Estate Stanwell, Pipe of the year 2009, Unsmoked",
+    "brand": {
+      "rawName": "Stanwell Pipes",
+      "canonicalName": "Stanwell Pipes",
+      "slug": "stanwell-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "Estate 二手斗",
+      "canonical": "estate"
+    },
+    "inventory": {
+      "status": "sold",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 312.5,
+      "rawText": "USD 312.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 2281,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C080053-02405554-bdf3-4e78-88f8-2830c0d3c514.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C080053-02405554-bdf3-4e78-88f8-2830c0d3c514.JPG",
+        "https://dps-media.aperi.io/_C080054-c10050e2-d966-48de-bd82-837621b825a4.JPG",
+        "https://dps-media.aperi.io/_C080056-3f569e58-55ff-434b-aa8c-ee7855ca8ac3.JPG",
+        "https://dps-media.aperi.io/_C080057-e6a605a2-25f5-41b6-b670-f795b7f0c898.JPG",
+        "https://dps-media.aperi.io/_C080058-e01a3d2f-9c1c-4a96-9147-c9b47010b0f8.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 132,
+      "heightMm": 43,
+      "weightGrams": 40,
+      "chamberDepthMm": 32,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 42
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Stanwell Pipes",
+      "title": "Estate Stanwell, Pipe of the year 2009, Unsmoked",
+      "keywords": [
+        "est15612",
+        "Estate 二手斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "已售",
+        "Stanwell Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "shape:null",
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-156871021380627",
+    "source": "danish",
+    "sourceProductId": "156871021380627",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/estate-stanwell-pipe-of-the-year-2005-unsmoked",
+    "entityType": "offer",
+    "displayName": "Estate Stanwell, Pipe of the year 2005, Unsmoked",
+    "displayNameEn": "Estate Stanwell, Pipe of the year 2005, Unsmoked",
+    "displayNameZh": null,
+    "rawTitle": "Estate Stanwell, Pipe of the year 2005, Unsmoked",
+    "brand": {
+      "rawName": "Stanwell Pipes",
+      "canonicalName": "Stanwell Pipes",
+      "slug": "stanwell-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Brandy",
+      "shapeSlug": "brandy",
+      "shapeZhName": "白兰地斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "Estate 二手斗",
+      "canonical": "estate"
+    },
+    "inventory": {
+      "status": "sold",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 312.5,
+      "rawText": "USD 312.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 2281,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C080038-9673e19f-4dfc-4021-92f4-ebd287bf8f94.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C080038-9673e19f-4dfc-4021-92f4-ebd287bf8f94.JPG",
+        "https://dps-media.aperi.io/_C080039-0f6bf0b9-74ff-4708-a174-70d21f2f5fb9.JPG",
+        "https://dps-media.aperi.io/_C080040-a0c89121-b269-4ce9-a990-fc9f01a083cd.JPG",
+        "https://dps-media.aperi.io/_C080041-2a4fc019-1530-43d5-9efe-096f71199f77.JPG",
+        "https://dps-media.aperi.io/_C080042-802694d9-1624-470e-a8a5-2ce8179b2386.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 149,
+      "heightMm": 43,
+      "weightGrams": 33,
+      "chamberDepthMm": 36,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 37
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Stanwell Pipes",
+      "title": "Estate Stanwell, Pipe of the year 2005, Unsmoked",
+      "keywords": [
+        "est15609",
+        "Estate 二手斗",
+        "Brandy",
+        "白兰地斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "已售",
+        "Stanwell Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
     "id": "danish-158060256014722",
     "source": "danish",
     "sourceProductId": "158060256014722",
@@ -389215,6 +390182,126 @@
     }
   },
   {
+    "id": "danish-181777387321558",
+    "source": "danish",
+    "sourceProductId": "181777387321558",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/estate-stanwell-pipe-of-the-year-2001-unsmoked",
+    "entityType": "offer",
+    "displayName": "Estate Stanwell, Pipe of the year 2001, Unsmoked",
+    "displayNameEn": "Estate Stanwell, Pipe of the year 2001, Unsmoked",
+    "displayNameZh": null,
+    "rawTitle": "Estate Stanwell, Pipe of the year 2001, Unsmoked",
+    "brand": {
+      "rawName": "Stanwell Pipes",
+      "canonicalName": "Stanwell Pipes",
+      "slug": "stanwell-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Dublin",
+      "shapeSlug": "dublin",
+      "shapeZhName": "都柏林斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "Estate 二手斗",
+      "canonical": "estate"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 312.5,
+      "rawText": "USD 312.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 2281,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C080059-a400e95d-1a96-4ebc-9c55-4d6a7b031814.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C080059-a400e95d-1a96-4ebc-9c55-4d6a7b031814.JPG",
+        "https://dps-media.aperi.io/_C080060-dbd6bda1-e144-49e3-8212-a22d3481d3af.JPG",
+        "https://dps-media.aperi.io/_C080061-e5667f31-de7f-4f3c-a3b4-00aab977f0c7.JPG",
+        "https://dps-media.aperi.io/_C080062-2f2d43a6-1be7-4759-9254-9a3e0a4634b8.JPG",
+        "https://dps-media.aperi.io/_C080063-965512a9-206b-41c6-8d69-d1a798d3eef2.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 137,
+      "heightMm": 48,
+      "weightGrams": 32,
+      "chamberDepthMm": 39,
+      "chamberDiameterMm": 18,
+      "outsideDiameterMm": 31
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Stanwell Pipes",
+      "title": "Estate Stanwell, Pipe of the year 2001, Unsmoked",
+      "keywords": [
+        "est15613",
+        "Estate 二手斗",
+        "Dublin",
+        "都柏林斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Stanwell Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-184107445184098",
     "source": "danish",
     "sourceProductId": "184107445184098",
@@ -389573,6 +390660,246 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-191552704274004",
+    "source": "danish",
+    "sourceProductId": "191552704274004",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/tom-eltang-the-poker-w-bamboo-black-3",
+    "entityType": "offer",
+    "displayName": "Tom Eltang, The Poker w. bamboo, Black",
+    "displayNameEn": "Tom Eltang, The Poker w. bamboo, Black",
+    "displayNameZh": null,
+    "rawTitle": "Tom Eltang, The Poker w. bamboo, Black",
+    "brand": {
+      "rawName": "Tom Eltang",
+      "canonicalName": "Tom Eltang",
+      "slug": "tom-eltang",
+      "zhName": "汤姆·艾尔唐",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Poker",
+      "shapeSlug": "poker",
+      "shapeZhName": "扑克斗",
+      "finish": "Rusticated",
+      "finishSlug": "rusticated",
+      "finishZhName": "锈刻",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 781.25,
+      "rawText": "USD 781.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 5703,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C080027-76f82491-d9ce-4338-b350-38a2e79b4b12.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C080027-76f82491-d9ce-4338-b350-38a2e79b4b12.JPG",
+        "https://dps-media.aperi.io/_C080028-2a189737-4fb1-4858-9284-723a52a175d7.JPG",
+        "https://dps-media.aperi.io/_C080029-260aee1c-a2f2-47cc-ab11-65e31364a548.JPG",
+        "https://dps-media.aperi.io/_C080030-a1191eae-9843-4074-bf92-fc67718325f2.JPG",
+        "https://dps-media.aperi.io/_C080031-d485c75c-300b-4ada-af4e-a058fde01ec3.JPG",
+        "https://dps-media.aperi.io/_C080032-6abf3eb3-02a3-47db-b760-4c074758515c.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 116,
+      "heightMm": 54,
+      "weightGrams": 21,
+      "chamberDepthMm": 41,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 29
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Tom Eltang",
+      "title": "Tom Eltang, The Poker w. bamboo, Black",
+      "keywords": [
+        "TE1810",
+        "全新未使用",
+        "Poker",
+        "扑克斗",
+        "Rusticated",
+        "锈刻",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Tom Eltang"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-193452737216728",
+    "source": "danish",
+    "sourceProductId": "193452737216728",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/eltang-basic-pipe-smooth-poker-olive-wood-3",
+    "entityType": "offer",
+    "displayName": "Eltang Basic Pipe, Smooth Poker, Olive wood",
+    "displayNameEn": "Eltang Basic Pipe, Smooth Poker, Olive wood",
+    "displayNameZh": null,
+    "rawTitle": "Eltang Basic Pipe, Smooth Poker, Olive wood",
+    "brand": {
+      "rawName": "Eltang Basic Pipes",
+      "canonicalName": "Eltang Basic Pipes",
+      "slug": "eltang-basic-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Poker",
+      "shapeSlug": "poker",
+      "shapeZhName": "扑克斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": "Morta",
+      "bowlMaterialSlug": "morta",
+      "bowlMaterialZhName": "沼泽木",
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 156.25,
+      "rawText": "USD 156.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1141,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C080009-e20be726-85c4-4a2b-bfe2-b7bd2e5f4d31.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C080009-e20be726-85c4-4a2b-bfe2-b7bd2e5f4d31.JPG",
+        "https://dps-media.aperi.io/_C080010-41458b7e-662c-410a-8f78-87d80861fc6b.JPG",
+        "https://dps-media.aperi.io/_C080011-dbe0d365-6793-470d-95b6-7949a5d89a14.JPG",
+        "https://dps-media.aperi.io/_C080012-3c591807-b3e9-4473-931e-bef442264d24.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 135,
+      "heightMm": 52,
+      "weightGrams": 28,
+      "chamberDepthMm": 38,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 29
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Eltang Basic Pipes",
+      "title": "Eltang Basic Pipe, Smooth Poker, Olive wood",
+      "keywords": [
+        "eb698",
+        "全新未使用",
+        "Poker",
+        "扑克斗",
+        "Smooth",
+        "光面",
+        "Morta",
+        "沼泽木",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Eltang Basic Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -391023,6 +392350,125 @@
     }
   },
   {
+    "id": "danish-214876721397270",
+    "source": "danish",
+    "sourceProductId": "214876721397270",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-structure-3-bent-bulldog-9-mm",
+    "entityType": "offer",
+    "displayName": "Neerup, Structure 3, Bent Bulldog, 9 mm.",
+    "displayNameEn": "Neerup, Structure 3, Bent Bulldog, 9 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Structure 3, Bent Bulldog, 9 mm.",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Bulldog",
+      "shapeSlug": "bulldog",
+      "shapeZhName": "斗牛犬斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 193.75,
+      "rawText": "USD 193.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1414,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C070013-b3616ca6-91fe-4833-a930-62f2f11442ab.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C070013-b3616ca6-91fe-4833-a930-62f2f11442ab.JPG",
+        "https://dps-media.aperi.io/_C070014-959ef078-ad0f-47b6-8a45-84c15eee3ffa.JPG",
+        "https://dps-media.aperi.io/_C070015-87c8a4ae-861d-4266-be69-f9191fa12a47.JPG",
+        "https://dps-media.aperi.io/_C070016-2dd3e17c-1daa-426c-bb48-c86aa2e0805d.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 132,
+      "heightMm": 50,
+      "weightGrams": 82,
+      "chamberDepthMm": 37,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 51
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Structure 3, Bent Bulldog, 9 mm.",
+      "keywords": [
+        "n3866",
+        "全新未使用",
+        "Bulldog",
+        "斗牛犬斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-218424200293974",
     "source": "danish",
     "sourceProductId": "218424200293974",
@@ -391262,6 +392708,125 @@
     }
   },
   {
+    "id": "danish-228641753803879",
+    "source": "danish",
+    "sourceProductId": "228641753803879",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-structure-3-bent-bulldog-2",
+    "entityType": "offer",
+    "displayName": "Neerup, Structure 3, Bent Bulldog",
+    "displayNameEn": "Neerup, Structure 3, Bent Bulldog",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Structure 3, Bent Bulldog",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Bulldog",
+      "shapeSlug": "bulldog",
+      "shapeZhName": "斗牛犬斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 193.75,
+      "rawText": "USD 193.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1414,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C070005-192702c4-12ae-4d4c-b89f-b2950e82254f.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C070005-192702c4-12ae-4d4c-b89f-b2950e82254f.JPG",
+        "https://dps-media.aperi.io/_C070006-aa7dc7b7-6f9e-448e-93e1-c3401f44b76f.JPG",
+        "https://dps-media.aperi.io/_C070007-c02a35dd-f03f-488e-a0c3-1ddfbb31542a.JPG",
+        "https://dps-media.aperi.io/_C070008-9c0aa9e5-7de9-477c-b685-50c1bb256df4.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 143,
+      "heightMm": 51,
+      "weightGrams": 71,
+      "chamberDepthMm": 38,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 51
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Structure 3, Bent Bulldog",
+      "keywords": [
+        "n3864",
+        "全新未使用",
+        "Bulldog",
+        "斗牛犬斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-228663303833791",
     "source": "danish",
     "sourceProductId": "228663303833791",
@@ -391362,6 +392927,125 @@
         "硫化橡胶",
         "可购买",
         "GBP Pipes, George Boyadjiev"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-230800127855529",
+    "source": "danish",
+    "sourceProductId": "230800127855529",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-structure-3-bent-bulldog-3",
+    "entityType": "offer",
+    "displayName": "Neerup, Structure 3, Bent Bulldog",
+    "displayNameEn": "Neerup, Structure 3, Bent Bulldog",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Structure 3, Bent Bulldog",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Bulldog",
+      "shapeSlug": "bulldog",
+      "shapeZhName": "斗牛犬斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 193.75,
+      "rawText": "USD 193.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1414,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C070009-5f864461-420b-4dee-8dfc-0bd0a179b440.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C070009-5f864461-420b-4dee-8dfc-0bd0a179b440.JPG",
+        "https://dps-media.aperi.io/_C070010-b2c2ca00-cd24-40b9-9949-da25710eab83.JPG",
+        "https://dps-media.aperi.io/_C070011-63836cd3-8df1-48c6-8523-e05f51417602.JPG",
+        "https://dps-media.aperi.io/_C070012-3d714e15-d23f-43fb-b61a-7748c23144cb.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 142,
+      "heightMm": 51,
+      "weightGrams": 82,
+      "chamberDepthMm": 37,
+      "chamberDiameterMm": 20,
+      "outsideDiameterMm": 51
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Structure 3, Bent Bulldog",
+      "keywords": [
+        "n3865",
+        "全新未使用",
+        "Bulldog",
+        "斗牛犬斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
       ]
     },
     "integration": {
@@ -391500,6 +393184,245 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-240056222700855",
+    "source": "danish",
+    "sourceProductId": "240056222700855",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/estate-stanwell-pipe-of-the-year-2010-unsmoked",
+    "entityType": "offer",
+    "displayName": "Estate Stanwell, Pipe of the year 2010, Unsmoked",
+    "displayNameEn": "Estate Stanwell, Pipe of the year 2010, Unsmoked",
+    "displayNameZh": null,
+    "rawTitle": "Estate Stanwell, Pipe of the year 2010, Unsmoked",
+    "brand": {
+      "rawName": "Stanwell Pipes",
+      "canonicalName": "Stanwell Pipes",
+      "slug": "stanwell-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Liverpool",
+      "shapeSlug": "liverpool",
+      "shapeZhName": "利物浦斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "Estate 二手斗",
+      "canonical": "estate"
+    },
+    "inventory": {
+      "status": "sold",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 312.5,
+      "rawText": "USD 312.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 2281,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C080033-b6f33278-dc71-4d84-8a0f-ea96bb4294c2.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C080033-b6f33278-dc71-4d84-8a0f-ea96bb4294c2.JPG",
+        "https://dps-media.aperi.io/_C080034-4bf0ba38-1ef7-4128-bcb5-90112bf363e0.JPG",
+        "https://dps-media.aperi.io/_C080035-7caf8e84-8ea7-4c0a-b17a-0b525a4a9346.JPG",
+        "https://dps-media.aperi.io/_C080036-ec8fcb00-d46e-4f42-acf2-33eab3e396d1.JPG",
+        "https://dps-media.aperi.io/_C080037-371d5cdb-3d2b-48ff-8e7c-39a4221835a1.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 158,
+      "heightMm": 43,
+      "weightGrams": 31,
+      "chamberDepthMm": 31,
+      "chamberDiameterMm": 18,
+      "outsideDiameterMm": 33
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Stanwell Pipes",
+      "title": "Estate Stanwell, Pipe of the year 2010, Unsmoked",
+      "keywords": [
+        "est15608",
+        "Estate 二手斗",
+        "Liverpool",
+        "利物浦斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "已售",
+        "Stanwell Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-240364160779385",
+    "source": "danish",
+    "sourceProductId": "240364160779385",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/eltang-basic-pipe-smooth-poker-olive-wood-2",
+    "entityType": "offer",
+    "displayName": "Eltang Basic Pipe, Smooth Poker, Olive wood",
+    "displayNameEn": "Eltang Basic Pipe, Smooth Poker, Olive wood",
+    "displayNameZh": null,
+    "rawTitle": "Eltang Basic Pipe, Smooth Poker, Olive wood",
+    "brand": {
+      "rawName": "Eltang Basic Pipes",
+      "canonicalName": "Eltang Basic Pipes",
+      "slug": "eltang-basic-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Poker",
+      "shapeSlug": "poker",
+      "shapeZhName": "扑克斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": "Morta",
+      "bowlMaterialSlug": "morta",
+      "bowlMaterialZhName": "沼泽木",
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 156.25,
+      "rawText": "USD 156.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1141,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C080005-9e37a3ca-3e2e-4c5d-b7d2-aea046f5b03e.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C080005-9e37a3ca-3e2e-4c5d-b7d2-aea046f5b03e.JPG",
+        "https://dps-media.aperi.io/_C080006-b4ca901f-9e72-41d4-80d3-6060886836f4.JPG",
+        "https://dps-media.aperi.io/_C080007-f48881ae-b55b-4ff7-800a-178a62ead776.JPG",
+        "https://dps-media.aperi.io/_C080008-987ff3de-0161-4560-bd17-ceeb30679e3f.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 134,
+      "heightMm": 52,
+      "weightGrams": 29,
+      "chamberDepthMm": 39,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 30
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Eltang Basic Pipes",
+      "title": "Eltang Basic Pipe, Smooth Poker, Olive wood",
+      "keywords": [
+        "eb697",
+        "全新未使用",
+        "Poker",
+        "扑克斗",
+        "Smooth",
+        "光面",
+        "Morta",
+        "沼泽木",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Eltang Basic Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -394159,6 +396082,125 @@
     }
   },
   {
+    "id": "danish-268579657018743",
+    "source": "danish",
+    "sourceProductId": "268579657018743",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-structure-3-bent-bulldog",
+    "entityType": "offer",
+    "displayName": "Neerup, Structure 3, Bent Bulldog",
+    "displayNameEn": "Neerup, Structure 3, Bent Bulldog",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Structure 3, Bent Bulldog",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Bulldog",
+      "shapeSlug": "bulldog",
+      "shapeZhName": "斗牛犬斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 193.75,
+      "rawText": "USD 193.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1414,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C070001-23556743-e0ff-4977-90a4-a0c0ede8ae95.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C070001-23556743-e0ff-4977-90a4-a0c0ede8ae95.JPG",
+        "https://dps-media.aperi.io/_C070002-e1bd8caf-1063-4430-af23-bba48d55e27b.JPG",
+        "https://dps-media.aperi.io/_C070003-7ade7e6f-346d-40e3-b2bb-eaeb1f8f1e6a.JPG",
+        "https://dps-media.aperi.io/_C070004-bf764de4-513d-4239-a1f6-92068a5d273c.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 138,
+      "heightMm": 51,
+      "weightGrams": 81,
+      "chamberDepthMm": 37,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 52
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Structure 3, Bent Bulldog",
+      "keywords": [
+        "n3863",
+        "全新未使用",
+        "Bulldog",
+        "斗牛犬斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-270540734465798",
     "source": "danish",
     "sourceProductId": "270540734465798",
@@ -394205,12 +396247,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -394275,11 +396317,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -394568,12 +396610,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -394635,11 +396677,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -395348,6 +397390,127 @@
       "adapterWarnings": [
         "bowlMaterial:null"
       ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-282348751502710",
+    "source": "danish",
+    "sourceProductId": "282348751502710",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/eltang-basic-pipe-smooth-poker-olive-wood",
+    "entityType": "offer",
+    "displayName": "Eltang Basic Pipe, Smooth Poker, Olive wood",
+    "displayNameEn": "Eltang Basic Pipe, Smooth Poker, Olive wood",
+    "displayNameZh": null,
+    "rawTitle": "Eltang Basic Pipe, Smooth Poker, Olive wood",
+    "brand": {
+      "rawName": "Eltang Basic Pipes",
+      "canonicalName": "Eltang Basic Pipes",
+      "slug": "eltang-basic-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Poker",
+      "shapeSlug": "poker",
+      "shapeZhName": "扑克斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": "Morta",
+      "bowlMaterialSlug": "morta",
+      "bowlMaterialZhName": "沼泽木",
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 156.25,
+      "rawText": "USD 156.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1141,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C080001-591f5fe8-e940-4f08-934d-d1998f310051.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C080001-591f5fe8-e940-4f08-934d-d1998f310051.JPG",
+        "https://dps-media.aperi.io/_C080002-27a024d0-1681-48e7-9956-aec908a1f048.JPG",
+        "https://dps-media.aperi.io/_C080003-59f7131b-db66-48e9-9a3c-f56057f9994a.JPG",
+        "https://dps-media.aperi.io/_C080004-51b8f21d-dc4b-4cdb-91b1-5f5240dcbeac.JPG",
+        "https://dps-media.aperi.io/Basci_bag-fc60af1a-170b-49cc-9eb1-ffe88a9c1805.jpg",
+        "https://dps-media.aperi.io/Basic-Lid-Tam-21487d93-a6b4-4728-a4e2-3e17172fc355.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 132,
+      "heightMm": 52,
+      "weightGrams": 24,
+      "chamberDepthMm": 39,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 30
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Eltang Basic Pipes",
+      "title": "Eltang Basic Pipe, Smooth Poker, Olive wood",
+      "keywords": [
+        "eb696",
+        "全新未使用",
+        "Poker",
+        "扑克斗",
+        "Smooth",
+        "光面",
+        "Morta",
+        "沼泽木",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Eltang Basic Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
     },
     "publication": {
       "status": "eligible",
