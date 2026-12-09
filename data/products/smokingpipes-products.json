@@ -10397,16 +10397,16 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "",
-    "inventoryStatus": "sold",
+    "inventoryStatus": "available",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "OUT OF STOCK",
+    "rawListStatus": "",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryWarnings": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "OUT OF STOCK",
+      "rawListStatus": "",
       "rawDetailStatus": "available",
       "reasons": [
         "Explicit OUT OF STOCK observed in progressive list scan.",
@@ -48684,18 +48684,20 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "Germany",
-    "inventoryStatus": "available",
+    "inventoryStatus": "sold",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "",
+    "rawListStatus": "OUT OF STOCK",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryWarnings": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "",
+      "rawListStatus": "OUT OF STOCK",
       "rawDetailStatus": "available",
-      "reasons": [],
+      "reasons": [
+        "Explicit OUT OF STOCK observed in progressive list scan."
+      ],
       "warnings": [],
       "soldEvidence": [],
       "availableEvidence": [
@@ -48892,18 +48894,20 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "Germany",
-    "inventoryStatus": "available",
+    "inventoryStatus": "sold",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "",
+    "rawListStatus": "OUT OF STOCK",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryWarnings": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "",
+      "rawListStatus": "OUT OF STOCK",
       "rawDetailStatus": "available",
-      "reasons": [],
+      "reasons": [
+        "Explicit OUT OF STOCK observed in progressive list scan."
+      ],
       "warnings": [],
       "soldEvidence": [],
       "availableEvidence": [
@@ -221974,18 +221978,20 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "",
-    "inventoryStatus": "available",
+    "inventoryStatus": "sold",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "",
+    "rawListStatus": "OUT OF STOCK",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryWarnings": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "",
+      "rawListStatus": "OUT OF STOCK",
       "rawDetailStatus": "available",
-      "reasons": [],
+      "reasons": [
+        "Explicit OUT OF STOCK observed in progressive list scan."
+      ],
       "warnings": [],
       "soldEvidence": [],
       "availableEvidence": [
@@ -229671,18 +229677,20 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "Italy",
-    "inventoryStatus": "available",
+    "inventoryStatus": "sold",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "",
+    "rawListStatus": "OUT OF STOCK",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryWarnings": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "",
+      "rawListStatus": "OUT OF STOCK",
       "rawDetailStatus": "available",
-      "reasons": [],
+      "reasons": [
+        "Explicit OUT OF STOCK observed in progressive list scan."
+      ],
       "warnings": [],
       "soldEvidence": [
         "weak/global-text-match"
@@ -235434,15 +235442,15 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "France",
-    "inventoryStatus": "available",
+    "inventoryStatus": "sold",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "",
+    "rawListStatus": "OUT OF STOCK",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "",
+      "rawListStatus": "OUT OF STOCK",
       "rawDetailStatus": "available",
       "reasons": [
         "Explicit OUT OF STOCK observed in progressive list scan.",
@@ -239017,16 +239025,16 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "",
-    "inventoryStatus": "available",
+    "inventoryStatus": "sold",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "",
+    "rawListStatus": "OUT OF STOCK",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryWarnings": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "",
+      "rawListStatus": "OUT OF STOCK",
       "rawDetailStatus": "available",
       "reasons": [
         "Explicit OUT OF STOCK observed in progressive list scan.",
@@ -244150,15 +244158,15 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "France",
-    "inventoryStatus": "available",
+    "inventoryStatus": "sold",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "",
+    "rawListStatus": "OUT OF STOCK",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "",
+      "rawListStatus": "OUT OF STOCK",
       "rawDetailStatus": "available",
       "reasons": [
         "Explicit OUT OF STOCK observed in progressive list scan.",
@@ -332956,19 +332964,20 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "",
-    "inventoryStatus": "sold",
+    "inventoryStatus": "available",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "OUT OF STOCK",
+    "rawListStatus": "",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryWarnings": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "OUT OF STOCK",
+      "rawListStatus": "",
       "rawDetailStatus": "available",
       "reasons": [
-        "Explicit OUT OF STOCK observed in progressive list scan."
+        "Explicit OUT OF STOCK observed in progressive list scan.",
+        "Product reappeared in progressive list scan."
       ],
       "warnings": [],
       "soldEvidence": [
@@ -335506,18 +335515,19 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "Italy",
-    "inventoryStatus": "sold",
+    "inventoryStatus": "available",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "OUT OF STOCK",
+    "rawListStatus": "",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "OUT OF STOCK",
+      "rawListStatus": "",
       "rawDetailStatus": "available",
       "reasons": [
-        "Explicit OUT OF STOCK observed in progressive list scan."
+        "Explicit OUT OF STOCK observed in progressive list scan.",
+        "Product reappeared in progressive list scan."
       ]
     },
     "imageUrl": "https://assets.smokingpipes.com/images/products/002-577-19784.8505.jpg",
@@ -337086,15 +337096,15 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "Italy",
-    "inventoryStatus": "sold",
+    "inventoryStatus": "available",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "OUT OF STOCK",
+    "rawListStatus": "",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "OUT OF STOCK",
+      "rawListStatus": "",
       "rawDetailStatus": "available",
       "reasons": [
         "Explicit OUT OF STOCK observed in progressive list scan.",
@@ -337282,21 +337292,22 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "Italy",
-    "inventoryStatus": "sold",
+    "inventoryStatus": "available",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "OUT OF STOCK",
+    "rawListStatus": "",
     "rawDetailStatus": "sold",
     "inventoryReviewReasons": [
       "Detail page says sold while the product remains in the active list range."
     ],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "OUT OF STOCK",
+      "rawListStatus": "",
       "rawDetailStatus": "sold",
       "reasons": [
         "Detail page says sold while the product remains in the active list range.",
-        "Explicit OUT OF STOCK observed in progressive list scan."
+        "Explicit OUT OF STOCK observed in progressive list scan.",
+        "Product reappeared in progressive list scan."
       ]
     },
     "imageUrl": "",
@@ -337675,15 +337686,15 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "Italy",
-    "inventoryStatus": "sold",
+    "inventoryStatus": "available",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "OUT OF STOCK",
+    "rawListStatus": "",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "OUT OF STOCK",
+      "rawListStatus": "",
       "rawDetailStatus": "available",
       "reasons": [
         "Explicit OUT OF STOCK observed in progressive list scan.",
@@ -339242,15 +339253,15 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "Italy",
-    "inventoryStatus": "sold",
+    "inventoryStatus": "available",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "OUT OF STOCK",
+    "rawListStatus": "",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "OUT OF STOCK",
+      "rawListStatus": "",
       "rawDetailStatus": "available",
       "reasons": [
         "Explicit OUT OF STOCK observed in progressive list scan.",
@@ -339843,18 +339854,19 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "Italy",
-    "inventoryStatus": "sold",
+    "inventoryStatus": "available",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "OUT OF STOCK",
+    "rawListStatus": "",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "OUT OF STOCK",
+      "rawListStatus": "",
       "rawDetailStatus": "available",
       "reasons": [
-        "Explicit OUT OF STOCK observed in progressive list scan."
+        "Explicit OUT OF STOCK observed in progressive list scan.",
+        "Product reappeared in progressive list scan."
       ]
     },
     "imageUrl": "https://assets.smokingpipes.com/images/products/002-577-19972.6491.jpg",
@@ -343183,18 +343195,19 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "Italy",
-    "inventoryStatus": "sold",
+    "inventoryStatus": "available",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "OUT OF STOCK",
+    "rawListStatus": "",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "OUT OF STOCK",
+      "rawListStatus": "",
       "rawDetailStatus": "available",
       "reasons": [
-        "Explicit OUT OF STOCK observed in progressive list scan."
+        "Explicit OUT OF STOCK observed in progressive list scan.",
+        "Product reappeared in progressive list scan."
       ]
     },
     "imageUrl": "https://assets.smokingpipes.com/images/products/002-577-20117.9337.jpg",
@@ -391058,16 +391071,16 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "",
-    "inventoryStatus": "available",
+    "inventoryStatus": "sold",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "",
+    "rawListStatus": "OUT OF STOCK",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryWarnings": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "",
+      "rawListStatus": "OUT OF STOCK",
       "rawDetailStatus": "available",
       "reasons": [
         "Explicit OUT OF STOCK observed in progressive list scan.",
@@ -395021,16 +395034,16 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "",
-    "inventoryStatus": "available",
+    "inventoryStatus": "sold",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "",
+    "rawListStatus": "OUT OF STOCK",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryWarnings": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "",
+      "rawListStatus": "OUT OF STOCK",
       "rawDetailStatus": "available",
       "reasons": [
         "Explicit OUT OF STOCK observed in progressive list scan.",
@@ -543793,15 +543806,15 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "Italy",
-    "inventoryStatus": "available",
+    "inventoryStatus": "sold",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "",
+    "rawListStatus": "OUT OF STOCK",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "",
+      "rawListStatus": "OUT OF STOCK",
       "rawDetailStatus": "available",
       "reasons": [
         "Explicit OUT OF STOCK observed in progressive list scan.",
@@ -571017,17 +571030,19 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "Italy",
-    "inventoryStatus": "available",
-    "inventoryConfidence": "full-list-present",
+    "inventoryStatus": "sold",
+    "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "",
+    "rawListStatus": "OUT OF STOCK",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "",
+      "rawListStatus": "OUT OF STOCK",
       "rawDetailStatus": "available",
-      "reasons": []
+      "reasons": [
+        "Explicit OUT OF STOCK observed in progressive list scan."
+      ]
     },
     "imageUrl": "https://c647068.ssl.cf2.rackcdn.com/products/002-491-12155.4152.jpg",
     "mainImageUrl": "https://c647068.ssl.cf2.rackcdn.com/products/002-491-12155.4152.jpg",
@@ -725877,17 +725892,19 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "Ireland",
-    "inventoryStatus": "available",
-    "inventoryConfidence": "full-list-present",
+    "inventoryStatus": "sold",
+    "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "",
+    "rawListStatus": "OUT OF STOCK",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "",
+      "rawListStatus": "OUT OF STOCK",
       "rawDetailStatus": "available",
-      "reasons": []
+      "reasons": [
+        "Explicit OUT OF STOCK observed in progressive list scan."
+      ]
     },
     "imageUrl": "https://assets.smokingpipes.com/images/products/002-029-140270.9006.jpg",
     "mainImageUrl": "https://assets.smokingpipes.com/images/products/002-029-140270.9006.jpg",
@@ -726259,17 +726276,17 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "Ireland",
-    "inventoryStatus": "available",
+    "inventoryStatus": "sold",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "",
+    "rawListStatus": "OUT OF STOCK",
     "rawDetailStatus": "sold",
     "inventoryReviewReasons": [
       "Detail page says sold while the product remains in the active list range."
     ],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "",
+      "rawListStatus": "OUT OF STOCK",
       "rawDetailStatus": "sold",
       "reasons": [
         "Detail page says sold while the product remains in the active list range.",
@@ -740373,17 +740390,19 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "Ireland",
-    "inventoryStatus": "available",
-    "inventoryConfidence": "full-list-present",
+    "inventoryStatus": "sold",
+    "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "",
+    "rawListStatus": "OUT OF STOCK",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "",
+      "rawListStatus": "OUT OF STOCK",
       "rawDetailStatus": "available",
-      "reasons": []
+      "reasons": [
+        "Explicit OUT OF STOCK observed in progressive list scan."
+      ]
     },
     "imageUrl": "https://assets.smokingpipes.com/images/products/002-029-139844.2750.jpg",
     "mainImageUrl": "https://assets.smokingpipes.com/images/products/002-029-139844.2750.jpg",
@@ -745019,18 +745038,19 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "Ireland",
-    "inventoryStatus": "sold",
+    "inventoryStatus": "available",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "OUT OF STOCK",
+    "rawListStatus": "",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "OUT OF STOCK",
+      "rawListStatus": "",
       "rawDetailStatus": "available",
       "reasons": [
-        "Explicit OUT OF STOCK observed in progressive list scan."
+        "Explicit OUT OF STOCK observed in progressive list scan.",
+        "Product reappeared in progressive list scan."
       ]
     },
     "imageUrl": "https://assets.smokingpipes.com/images/products/002-029-113595.5215.jpg",
@@ -752112,18 +752132,20 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "Ireland",
-    "inventoryStatus": "available",
+    "inventoryStatus": "sold",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "",
+    "rawListStatus": "OUT OF STOCK",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryWarnings": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "",
+      "rawListStatus": "OUT OF STOCK",
       "rawDetailStatus": "available",
-      "reasons": [],
+      "reasons": [
+        "Explicit OUT OF STOCK observed in progressive list scan."
+      ],
       "warnings": [],
       "soldEvidence": [],
       "availableEvidence": [
@@ -755027,18 +755049,20 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "Ireland",
-    "inventoryStatus": "available",
+    "inventoryStatus": "sold",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "",
+    "rawListStatus": "OUT OF STOCK",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryWarnings": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "",
+      "rawListStatus": "OUT OF STOCK",
       "rawDetailStatus": "available",
-      "reasons": [],
+      "reasons": [
+        "Explicit OUT OF STOCK observed in progressive list scan."
+      ],
       "warnings": [],
       "soldEvidence": [
         "weak/global-text-match"
@@ -756418,15 +756442,15 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "Ireland",
-    "inventoryStatus": "available",
+    "inventoryStatus": "sold",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "",
+    "rawListStatus": "OUT OF STOCK",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "",
+      "rawListStatus": "OUT OF STOCK",
       "rawDetailStatus": "available",
       "reasons": [
         "Explicit OUT OF STOCK observed in progressive list scan.",
@@ -903323,17 +903347,19 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "Germany",
-    "inventoryStatus": "available",
-    "inventoryConfidence": "full-list-present",
+    "inventoryStatus": "sold",
+    "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "",
+    "rawListStatus": "OUT OF STOCK",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "",
+      "rawListStatus": "OUT OF STOCK",
       "rawDetailStatus": "available",
-      "reasons": []
+      "reasons": [
+        "Explicit OUT OF STOCK observed in progressive list scan."
+      ]
     },
     "imageUrl": "https://c647068.ssl.cf2.rackcdn.com/products/002-457-11518.1207.jpg",
     "mainImageUrl": "https://c647068.ssl.cf2.rackcdn.com/products/002-457-11518.1207.jpg",
@@ -2124092,6 +2124118,222 @@
   {
     "schemaVersion": 2,
     "entityType": "offer",
+    "id": "smokingpipes-738404",
+    "source": "smokingpipes",
+    "sourceSite": "Smokingpipes",
+    "sourceProductId": "738404",
+    "productCode": "888-366-0345",
+    "sourceUrl": "https://www.smokingpipes.com/pipes/new/Genod/moreinfo.cfm?product_id=738404",
+    "sourceListUrl": "",
+    "listPage": null,
+    "listPosition": null,
+    "conditionType": "new",
+    "rawBrand": "Genod",
+    "brandMapped": true,
+    "sourceScopedBrandMappingApplied": false,
+    "sourceScopedBrandMappingClassification": "",
+    "brand": "Genod",
+    "canonicalBrand": "Genod",
+    "canonicalBrandSlug": "genod",
+    "canonicalBrandZh": "",
+    "canonicalBrandCountry": "",
+    "brandReviewStatus": "confirmed",
+    "brandIndexEligible": true,
+    "listingEligible": true,
+    "filterEligible": true,
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": ""
+    },
+    "brandReviewNotes": [
+      "Brand country is not confirmed by local brand library; product country values are kept only in evidence.",
+      "Canonical brand is currently the cleaned source value; human review needed before merging aliases.",
+      "Chinese display name is not confirmed by local brand library."
+    ],
+    "rawTitle": "Smooth Army Paneled Apple (307) Tobacco Pipe",
+    "fullTitle": "Smooth Army Paneled Apple (307) Tobacco Pipe",
+    "displayNameEn": "Smooth Army Paneled Apple (307) Tobacco Pipe",
+    "displayNameZh": null,
+    "displayNameZhStatus": "not-generated",
+    "rawShape": "Panel",
+    "shapeMapped": true,
+    "shape": "Panel",
+    "canonicalShape": "Panel",
+    "canonicalShapeSlug": "panel",
+    "canonicalShapeZh": "",
+    "shapeZhName": "",
+    "bendType": "unknown",
+    "shapeReviewStatus": "confirmed",
+    "rawFinish": "Smooth",
+    "finishMapped": true,
+    "finish": "Smooth",
+    "canonicalFinish": "Smooth",
+    "canonicalFinishSlug": "smooth",
+    "canonicalFinishZh": "光面",
+    "finishReviewStatus": "confirmed",
+    "rawMaterial": "Briar",
+    "materialMapped": true,
+    "material": "Briar",
+    "canonicalMaterial": "Briar",
+    "canonicalMaterialSlug": "briar",
+    "canonicalMaterialZh": "石楠木",
+    "materialReviewStatus": "confirmed",
+    "rawStemMaterial": "Vulcanite",
+    "stemMaterialMapped": true,
+    "stemMaterial": "Vulcanite",
+    "canonicalStemMaterial": "Vulcanite",
+    "canonicalStemMaterialSlug": "vulcanite",
+    "canonicalStemMaterialZh": "硫化橡胶",
+    "stemMaterialReviewStatus": "confirmed",
+    "rawFilter": "None",
+    "canonicalFilter": "none",
+    "filterSizeMm": null,
+    "filterReviewStatus": "confirmed",
+    "price": {
+      "current": {
+        "rawText": "$157.50",
+        "currency": "USD",
+        "amount": 157.5,
+        "parseStatus": "parsed"
+      },
+      "original": {
+        "rawText": "",
+        "currency": "USD",
+        "amount": null,
+        "parseStatus": "empty"
+      },
+      "msrp": {
+        "rawText": "$175.00",
+        "currency": "USD",
+        "amount": 175,
+        "parseStatus": "parsed"
+      },
+      "listPrice": {
+        "rawText": "$157.50",
+        "currency": "USD",
+        "amount": 157.5,
+        "parseStatus": "parsed"
+      },
+      "rawDiscountText": "",
+      "rawRmbText": "",
+      "calculationStatus": "not-calculated",
+      "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
+    },
+    "rawCountry": "France",
+    "inventoryStatus": "available",
+    "inventoryConfidence": "high",
+    "includedInActiveListRange": true,
+    "rawListStatus": "",
+    "rawDetailStatus": "available",
+    "inventoryReviewReasons": [],
+    "inventoryWarnings": [],
+    "inventoryEvidence": {
+      "includedInActiveListRange": true,
+      "rawListStatus": "",
+      "rawDetailStatus": "available",
+      "reasons": [],
+      "warnings": [],
+      "soldEvidence": [
+        "weak/global-text-match"
+      ],
+      "availableEvidence": [
+        "detail-price-present",
+        "add-to-cart-present",
+        "quantity-input-present",
+        "cart-form-present",
+        "current-list-available"
+      ],
+      "rawStatusSource": "available-evidence-overrides-weak-global-sold-text"
+    },
+    "imageUrl": "https://c647068.ssl.cf2.rackcdn.com/products/002-628-3345.9680.jpg",
+    "mainImageUrl": "https://c647068.ssl.cf2.rackcdn.com/products/002-628-3345.9680.jpg",
+    "detailImageUrl": "https://c647068.ssl.cf2.rackcdn.com/products/002-628-3345.9680.jpg",
+    "galleryImages": [
+      "https://c647068.ssl.cf2.rackcdn.com/products/002-628-3345.9680.jpg",
+      "https://c647068.ssl.cf2.rackcdn.com/products/002-628-3345_1.1004.jpg"
+    ],
+    "galleryCount": 2,
+    "listImageUrl": "https://c647068.ssl.cf2.rackcdn.com/products/002-628-3345.9680.jpg",
+    "usedListImageFallback": false,
+    "imageSourceStrategy": "detail-main-gallery",
+    "mainImageIncludedInGallery": true,
+    "rawGalleryCount": 2,
+    "lengthText": "5.09 in./129.29 mm.",
+    "weightText": "1.38 oz./39.01 g.",
+    "heightText": "",
+    "chamberDepthText": "1.06 in./26.92 mm.",
+    "chamberDiameterText": "0.71 in./18.03 mm.",
+    "outsideDiameterText": "1.52 in./38.61 mm.",
+    "measurements": {
+      "lengthMm": 129.29,
+      "weightGrams": 39.01,
+      "heightMm": null,
+      "chamberDepthMm": 26.92,
+      "chamberDiameterMm": 18.03,
+      "outsideDiameterMm": 38.61
+    },
+    "rawModel": "307",
+    "rawSeries": "Army Paneled Tobacco Pipe",
+    "rawShapeNumber": "307",
+    "canonicalModelKey": "genod__model-307__series-army-paneled-tobacco-pipe__shape-panel",
+    "canonicalModelKeyComponents": [
+      "genod",
+      "model-307",
+      "series-army-paneled-tobacco-pipe",
+      "shape-panel"
+    ],
+    "canonicalModelKeyConfidence": "high",
+    "modelEntityId": null,
+    "specsText": [
+      "Length: 5.09 in./129.29 mm.",
+      "Weight: 1.38 oz./39.01 g.",
+      "Chamber Depth: 1.06 in./26.92 mm.",
+      "Chamber Diameter: 0.71 in./18.03 mm.",
+      "Outside Diameter: 1.52 in./38.61 mm.",
+      "Stem Material: Vulcanite",
+      "Filter: None",
+      "Shape: Panel",
+      "Finish: Smooth",
+      "Material: Briar",
+      "Country: France"
+    ],
+    "description": "",
+    "sourceSpecific": {
+      "smokingpipes": {
+        "rawStatus": "available",
+        "rawStatusSource": "available-evidence-overrides-weak-global-sold-text",
+        "statusEvidence": {
+          "status": "available",
+          "rawStatusSource": "available-evidence-overrides-weak-global-sold-text",
+          "soldEvidence": [
+            "weak/global-text-match"
+          ],
+          "availableEvidence": [
+            "detail-price-present",
+            "add-to-cart-present",
+            "quantity-input-present",
+            "cart-form-present",
+            "current-list-available"
+          ],
+          "warning": "sold status has available evidence; treating sold signal as weak."
+        },
+        "verificationBlocked": false,
+        "excludedSimilarImageCount": 23,
+        "updatedAt": "",
+        "rawMsrp": "$175.00",
+        "rawPrice": "$157.50",
+        "rawOriginalPrice": "",
+        "listRawText": ""
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "entityType": "offer",
     "id": "smokingpipes-738406",
     "source": "smokingpipes",
     "sourceSite": "Smokingpipes",
@@ -2776917,6 +2777159,223 @@
   {
     "schemaVersion": 2,
     "entityType": "offer",
+    "id": "smokingpipes-747230",
+    "source": "smokingpipes",
+    "sourceSite": "Smokingpipes",
+    "sourceProductId": "747230",
+    "productCode": "888-366-0345",
+    "sourceUrl": "https://www.smokingpipes.com/pipes/new/AKB/moreinfo.cfm?product_id=747230",
+    "sourceListUrl": "",
+    "listPage": null,
+    "listPosition": null,
+    "conditionType": "new",
+    "rawBrand": "AKB",
+    "brandMapped": true,
+    "sourceScopedBrandMappingApplied": false,
+    "sourceScopedBrandMappingClassification": "",
+    "brand": "AKB",
+    "canonicalBrand": "AKB",
+    "canonicalBrandSlug": "akb",
+    "canonicalBrandZh": "",
+    "canonicalBrandCountry": "",
+    "brandReviewStatus": "confirmed",
+    "brandIndexEligible": true,
+    "listingEligible": true,
+    "filterEligible": true,
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": ""
+    },
+    "brandReviewNotes": [
+      "Brand country is not confirmed by local brand library; product country values are kept only in evidence.",
+      "Chinese display name is not confirmed by local brand library.",
+      "High-frequency brand mapping passed round 2 closure review."
+    ],
+    "rawTitle": "Carved Bearded Man Smoking a Pipe (with Case) Tobacco Pipe",
+    "fullTitle": "Carved Bearded Man Smoking a Pipe (with Case) Tobacco Pipe",
+    "displayNameEn": "Carved Bearded Man Smoking a Pipe (with Case) Tobacco Pipe",
+    "displayNameZh": null,
+    "displayNameZhStatus": "not-generated",
+    "rawShape": "Figural",
+    "shapeMapped": true,
+    "shape": "Figural",
+    "canonicalShape": "Figural",
+    "canonicalShapeSlug": "figural",
+    "canonicalShapeZh": "",
+    "shapeZhName": "",
+    "bendType": "mixed",
+    "shapeReviewStatus": "confirmed",
+    "rawFinish": "Carved",
+    "finishMapped": true,
+    "finish": "Carved",
+    "canonicalFinish": "Carved",
+    "canonicalFinishSlug": "carved",
+    "canonicalFinishZh": "雕刻",
+    "finishReviewStatus": "confirmed",
+    "rawMaterial": "Meerschaum",
+    "materialMapped": true,
+    "material": "Meerschaum",
+    "canonicalMaterial": "Meerschaum",
+    "canonicalMaterialSlug": "meerschaum",
+    "canonicalMaterialZh": "海泡石",
+    "materialReviewStatus": "confirmed",
+    "rawStemMaterial": "Acrylic",
+    "stemMaterialMapped": true,
+    "stemMaterial": "Acrylic",
+    "canonicalStemMaterial": "Acrylic",
+    "canonicalStemMaterialSlug": "acrylic",
+    "canonicalStemMaterialZh": "亚克力",
+    "stemMaterialReviewStatus": "confirmed",
+    "rawFilter": "None",
+    "canonicalFilter": "none",
+    "filterSizeMm": null,
+    "filterReviewStatus": "confirmed",
+    "price": {
+      "current": {
+        "rawText": "$300.00",
+        "currency": "USD",
+        "amount": 300,
+        "parseStatus": "parsed"
+      },
+      "original": {
+        "rawText": "",
+        "currency": "USD",
+        "amount": null,
+        "parseStatus": "empty"
+      },
+      "msrp": {
+        "rawText": "",
+        "currency": "USD",
+        "amount": null,
+        "parseStatus": "empty"
+      },
+      "listPrice": {
+        "rawText": "$300.00",
+        "currency": "USD",
+        "amount": 300,
+        "parseStatus": "parsed"
+      },
+      "rawDiscountText": "",
+      "rawRmbText": "",
+      "calculationStatus": "not-calculated",
+      "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
+    },
+    "rawCountry": "Turkey",
+    "inventoryStatus": "available",
+    "inventoryConfidence": "high",
+    "includedInActiveListRange": true,
+    "rawListStatus": "",
+    "rawDetailStatus": "available",
+    "inventoryReviewReasons": [],
+    "inventoryWarnings": [],
+    "inventoryEvidence": {
+      "includedInActiveListRange": true,
+      "rawListStatus": "",
+      "rawDetailStatus": "available",
+      "reasons": [],
+      "warnings": [],
+      "soldEvidence": [
+        "weak/global-text-match"
+      ],
+      "availableEvidence": [
+        "detail-price-present",
+        "add-to-cart-present",
+        "quantity-input-present",
+        "cart-form-present",
+        "current-list-available"
+      ],
+      "rawStatusSource": "available-evidence-overrides-weak-global-sold-text"
+    },
+    "imageUrl": "https://c647068.ssl.cf2.rackcdn.com/products/002-574-13828.6108.jpg",
+    "mainImageUrl": "https://c647068.ssl.cf2.rackcdn.com/products/002-574-13828.6108.jpg",
+    "detailImageUrl": "https://c647068.ssl.cf2.rackcdn.com/products/002-574-13828.6108.jpg",
+    "galleryImages": [
+      "https://c647068.ssl.cf2.rackcdn.com/products/002-574-13828.6108.jpg",
+      "https://c647068.ssl.cf2.rackcdn.com/products/002-574-13828_1.2001.jpg",
+      "https://c647068.ssl.cf2.rackcdn.com/products/002-574-13828_2.5300.jpg",
+      "https://c647068.ssl.cf2.rackcdn.com/products/002-574-13828_3.3727.jpg"
+    ],
+    "galleryCount": 4,
+    "listImageUrl": "https://c647068.ssl.cf2.rackcdn.com/products/002-574-13828.6108.jpg",
+    "usedListImageFallback": false,
+    "imageSourceStrategy": "detail-main-gallery",
+    "mainImageIncludedInGallery": true,
+    "rawGalleryCount": 4,
+    "lengthText": "6.25 in./158.75 mm.",
+    "weightText": "2.66 oz./75.30 g.",
+    "heightText": "",
+    "chamberDepthText": "1.17 in./29.72 mm.",
+    "chamberDiameterText": "0.70 in./17.78 mm.",
+    "outsideDiameterText": "1.70 in./43.18 mm.",
+    "measurements": {
+      "lengthMm": 158.75,
+      "weightGrams": 75.3,
+      "heightMm": null,
+      "chamberDepthMm": 29.72,
+      "chamberDiameterMm": 17.78,
+      "outsideDiameterMm": 43.18
+    },
+    "rawModel": "",
+    "rawSeries": "Bearded Man Smoking a Pipe",
+    "rawShapeNumber": "",
+    "canonicalModelKey": "akb__series-bearded-man-smoking-a-pipe__shape-figural",
+    "canonicalModelKeyComponents": [
+      "akb",
+      "series-bearded-man-smoking-a-pipe",
+      "shape-figural"
+    ],
+    "canonicalModelKeyConfidence": "medium",
+    "modelEntityId": null,
+    "specsText": [
+      "Length: 6.25 in./158.75 mm.",
+      "Weight: 2.66 oz./75.30 g.",
+      "Chamber Depth: 1.17 in./29.72 mm.",
+      "Chamber Diameter: 0.70 in./17.78 mm.",
+      "Outside Diameter: 1.70 in./43.18 mm.",
+      "Stem Material: Acrylic",
+      "Filter: None",
+      "Shape: Figural",
+      "Finish: Carved",
+      "Material: Meerschaum",
+      "Country: Turkey"
+    ],
+    "description": "",
+    "sourceSpecific": {
+      "smokingpipes": {
+        "rawStatus": "available",
+        "rawStatusSource": "available-evidence-overrides-weak-global-sold-text",
+        "statusEvidence": {
+          "status": "available",
+          "rawStatusSource": "available-evidence-overrides-weak-global-sold-text",
+          "soldEvidence": [
+            "weak/global-text-match"
+          ],
+          "availableEvidence": [
+            "detail-price-present",
+            "add-to-cart-present",
+            "quantity-input-present",
+            "cart-form-present",
+            "current-list-available"
+          ],
+          "warning": "sold status has available evidence; treating sold signal as weak."
+        },
+        "verificationBlocked": false,
+        "excludedSimilarImageCount": 23,
+        "updatedAt": "",
+        "rawMsrp": "",
+        "rawPrice": "$300.00",
+        "rawOriginalPrice": "",
+        "listRawText": ""
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "entityType": "offer",
     "id": "smokingpipes-747231",
     "source": "smokingpipes",
     "sourceSite": "Smokingpipes",
@@ -2822667,18 +2823126,20 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "Germany",
-    "inventoryStatus": "available",
+    "inventoryStatus": "sold",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "",
+    "rawListStatus": "OUT OF STOCK",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryWarnings": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "",
+      "rawListStatus": "OUT OF STOCK",
       "rawDetailStatus": "available",
-      "reasons": [],
+      "reasons": [
+        "Explicit OUT OF STOCK observed in progressive list scan."
+      ],
       "warnings": [],
       "soldEvidence": [],
       "availableEvidence": [
@@ -2853678,9 +2854139,9 @@
     "filterReviewStatus": "confirmed",
     "price": {
       "current": {
-        "rawText": "$125",
+        "rawText": "$220.50",
         "currency": "USD",
-        "amount": 125,
+        "amount": 220.5,
         "parseStatus": "parsed"
       },
       "original": {
@@ -2890116,18 +2890577,20 @@
       "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
     },
     "rawCountry": "Denmark",
-    "inventoryStatus": "available",
+    "inventoryStatus": "sold",
     "inventoryConfidence": "high",
     "includedInActiveListRange": true,
-    "rawListStatus": "",
+    "rawListStatus": "OUT OF STOCK",
     "rawDetailStatus": "available",
     "inventoryReviewReasons": [],
     "inventoryWarnings": [],
     "inventoryEvidence": {
       "includedInActiveListRange": true,
-      "rawListStatus": "",
+      "rawListStatus": "OUT OF STOCK",
       "rawDetailStatus": "available",
-      "reasons": [],
+      "reasons": [
+        "Explicit OUT OF STOCK observed in progressive list scan."
+      ],
       "warnings": [],
       "soldEvidence": [],
       "availableEvidence": [
@@ -2932161,6 +2932624,224 @@
         "updatedAt": "",
         "rawMsrp": "",
         "rawPrice": "$400.00",
+        "rawOriginalPrice": "",
+        "listRawText": ""
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "entityType": "offer",
+    "id": "smokingpipes-750912",
+    "source": "smokingpipes",
+    "sourceSite": "Smokingpipes",
+    "sourceProductId": "750912",
+    "productCode": "888-366-0345",
+    "sourceUrl": "https://www.smokingpipes.com/pipes/new/G-Penzo/moreinfo.cfm?product_id=750912",
+    "sourceListUrl": "",
+    "listPage": null,
+    "listPosition": null,
+    "conditionType": "new",
+    "rawBrand": "G Penzo",
+    "brandMapped": true,
+    "sourceScopedBrandMappingApplied": false,
+    "sourceScopedBrandMappingClassification": "",
+    "brand": "G Penzo",
+    "canonicalBrand": "G Penzo",
+    "canonicalBrandSlug": "g-penzo",
+    "canonicalBrandZh": "",
+    "canonicalBrandCountry": "",
+    "brandReviewStatus": "confirmed",
+    "brandIndexEligible": true,
+    "listingEligible": true,
+    "filterEligible": true,
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": ""
+    },
+    "brandReviewNotes": [
+      "Brand country is not confirmed by local brand library; product country values are kept only in evidence.",
+      "Canonical brand is currently the cleaned source value; human review needed before merging aliases.",
+      "Chinese display name is not confirmed by local brand library."
+    ],
+    "rawTitle": "Smooth Bent Egg with Tagua Nut (A) (2026) Tobacco Pipe",
+    "fullTitle": "Smooth Bent Egg with Tagua Nut (A) (2026) Tobacco Pipe",
+    "displayNameEn": "Smooth Bent Egg with Tagua Nut (A) (2026) Tobacco Pipe",
+    "displayNameZh": null,
+    "displayNameZhStatus": "not-generated",
+    "rawShape": "Bent Egg",
+    "shapeMapped": true,
+    "shape": "Bent Egg",
+    "canonicalShape": "Bent Egg",
+    "canonicalShapeSlug": "bent-egg",
+    "canonicalShapeZh": "弯式蛋形斗",
+    "shapeZhName": "弯式蛋形斗",
+    "bendType": "bent",
+    "shapeReviewStatus": "confirmed",
+    "rawFinish": "Smooth",
+    "finishMapped": true,
+    "finish": "Smooth",
+    "canonicalFinish": "Smooth",
+    "canonicalFinishSlug": "smooth",
+    "canonicalFinishZh": "光面",
+    "finishReviewStatus": "confirmed",
+    "rawMaterial": "Briar",
+    "materialMapped": true,
+    "material": "Briar",
+    "canonicalMaterial": "Briar",
+    "canonicalMaterialSlug": "briar",
+    "canonicalMaterialZh": "石楠木",
+    "materialReviewStatus": "confirmed",
+    "rawStemMaterial": "Vulcanite",
+    "stemMaterialMapped": true,
+    "stemMaterial": "Vulcanite",
+    "canonicalStemMaterial": "Vulcanite",
+    "canonicalStemMaterialSlug": "vulcanite",
+    "canonicalStemMaterialZh": "硫化橡胶",
+    "stemMaterialReviewStatus": "confirmed",
+    "rawFilter": "None",
+    "canonicalFilter": "none",
+    "filterSizeMm": null,
+    "filterReviewStatus": "confirmed",
+    "price": {
+      "current": {
+        "rawText": "$525.00",
+        "currency": "USD",
+        "amount": 525,
+        "parseStatus": "parsed"
+      },
+      "original": {
+        "rawText": "",
+        "currency": "USD",
+        "amount": null,
+        "parseStatus": "empty"
+      },
+      "msrp": {
+        "rawText": "",
+        "currency": "USD",
+        "amount": null,
+        "parseStatus": "empty"
+      },
+      "listPrice": {
+        "rawText": "$525.00",
+        "currency": "USD",
+        "amount": 525,
+        "parseStatus": "parsed"
+      },
+      "rawDiscountText": "",
+      "rawRmbText": "",
+      "calculationStatus": "not-calculated",
+      "calculationNotes": "V2 sample keeps source USD/MSRP/RMB text only; it does not calculate RMB reference price."
+    },
+    "rawCountry": "Ireland",
+    "inventoryStatus": "available",
+    "inventoryConfidence": "high",
+    "includedInActiveListRange": true,
+    "rawListStatus": "",
+    "rawDetailStatus": "available",
+    "inventoryReviewReasons": [],
+    "inventoryWarnings": [],
+    "inventoryEvidence": {
+      "includedInActiveListRange": true,
+      "rawListStatus": "",
+      "rawDetailStatus": "available",
+      "reasons": [],
+      "warnings": [],
+      "soldEvidence": [
+        "weak/global-text-match"
+      ],
+      "availableEvidence": [
+        "detail-price-present",
+        "add-to-cart-present",
+        "quantity-input-present",
+        "cart-form-present",
+        "current-list-available"
+      ],
+      "rawStatusSource": "available-evidence-overrides-weak-global-sold-text"
+    },
+    "imageUrl": "https://c647068.ssl.cf2.rackcdn.com/products/002-782-0132.1650.jpg",
+    "mainImageUrl": "https://c647068.ssl.cf2.rackcdn.com/products/002-782-0132.1650.jpg",
+    "detailImageUrl": "https://c647068.ssl.cf2.rackcdn.com/products/002-782-0132.1650.jpg",
+    "galleryImages": [
+      "https://c647068.ssl.cf2.rackcdn.com/products/002-782-0132.1650.jpg",
+      "https://c647068.ssl.cf2.rackcdn.com/products/002-782-0132_1.6708.jpg",
+      "https://c647068.ssl.cf2.rackcdn.com/products/002-782-0132_2.4958.jpg",
+      "https://c647068.ssl.cf2.rackcdn.com/products/002-782-0132_3.9163.jpg"
+    ],
+    "galleryCount": 4,
+    "listImageUrl": "https://c647068.ssl.cf2.rackcdn.com/products/002-782-0132.1650.jpg",
+    "usedListImageFallback": false,
+    "imageSourceStrategy": "detail-main-gallery",
+    "mainImageIncludedInGallery": true,
+    "rawGalleryCount": 4,
+    "lengthText": "4.98 in./126.49 mm.",
+    "weightText": "1.41 oz./39.92 g.",
+    "heightText": "",
+    "chamberDepthText": "1.39 in./35.31 mm.",
+    "chamberDiameterText": "0.71 in./18.03 mm.",
+    "outsideDiameterText": "1.57 in./39.88 mm.",
+    "measurements": {
+      "lengthMm": 126.49,
+      "weightGrams": 39.92,
+      "heightMm": null,
+      "chamberDepthMm": 35.31,
+      "chamberDiameterMm": 18.03,
+      "outsideDiameterMm": 39.88
+    },
+    "rawModel": "2026",
+    "rawSeries": "with Tagua Nut Tobacco Pipe",
+    "rawShapeNumber": "2026",
+    "canonicalModelKey": "g-penzo__model-2026__series-with-tagua-nut-tobacco-pipe__shape-bent-egg",
+    "canonicalModelKeyComponents": [
+      "g-penzo",
+      "model-2026",
+      "series-with-tagua-nut-tobacco-pipe",
+      "shape-bent-egg"
+    ],
+    "canonicalModelKeyConfidence": "high",
+    "modelEntityId": null,
+    "specsText": [
+      "Length: 4.98 in./126.49 mm.",
+      "Weight: 1.41 oz./39.92 g.",
+      "Chamber Depth: 1.39 in./35.31 mm.",
+      "Chamber Diameter: 0.71 in./18.03 mm.",
+      "Outside Diameter: 1.57 in./39.88 mm.",
+      "Stem Material: Vulcanite",
+      "Filter: None",
+      "Shape: Bent Egg",
+      "Finish: Smooth",
+      "Material: Briar",
+      "Country: Ireland"
+    ],
+    "description": "",
+    "sourceSpecific": {
+      "smokingpipes": {
+        "rawStatus": "available",
+        "rawStatusSource": "available-evidence-overrides-weak-global-sold-text",
+        "statusEvidence": {
+          "status": "available",
+          "rawStatusSource": "available-evidence-overrides-weak-global-sold-text",
+          "soldEvidence": [
+            "weak/global-text-match"
+          ],
+          "availableEvidence": [
+            "detail-price-present",
+            "add-to-cart-present",
+            "quantity-input-present",
+            "cart-form-present",
+            "current-list-available"
+          ],
+          "warning": "sold status has available evidence; treating sold signal as weak."
+        },
+        "verificationBlocked": false,
+        "excludedSimilarImageCount": 23,
+        "updatedAt": "",
+        "rawMsrp": "",
+        "rawPrice": "$525.00",
         "rawOriginalPrice": "",
         "listRawText": ""
       }

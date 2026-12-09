@@ -403889,12 +403889,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Smokingpipes sold reference remains eligible for the public index."
+      "publiclySellable": true,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
     },
     "price": {
       "currency": "USD",
@@ -403957,11 +403957,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes sold reference remains eligible for the public index."
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
     }
   },
   {
@@ -427855,12 +427855,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -427923,11 +427923,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -427977,12 +427977,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -428045,11 +428045,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -537275,12 +537275,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -537344,11 +537344,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -541966,12 +541966,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -542035,11 +542035,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -545540,12 +545540,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -545612,11 +545612,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -547774,12 +547774,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -547845,11 +547845,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -550873,12 +550873,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -550943,11 +550943,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -607112,12 +607112,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Smokingpipes sold reference remains eligible for the public index."
+      "publiclySellable": true,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
     },
     "price": {
       "currency": "USD",
@@ -607179,11 +607179,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes sold reference remains eligible for the public index."
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
     }
   },
   {
@@ -608707,12 +608707,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Smokingpipes sold reference remains eligible for the public index."
+      "publiclySellable": true,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
     },
     "price": {
       "currency": "USD",
@@ -608776,11 +608776,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes sold reference remains eligible for the public index."
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
     }
   },
   {
@@ -609690,12 +609690,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Smokingpipes sold reference remains eligible for the public index."
+      "publiclySellable": true,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
     },
     "price": {
       "currency": "USD",
@@ -609759,11 +609759,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes sold reference remains eligible for the public index."
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
     }
   },
   {
@@ -609813,7 +609813,7 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "high",
       "listingEligible": false,
       "publicIndexEligible": false,
@@ -610059,12 +610059,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Smokingpipes sold reference remains eligible for the public index."
+      "publiclySellable": true,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
     },
     "price": {
       "currency": "USD",
@@ -610128,11 +610128,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes sold reference remains eligible for the public index."
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
     }
   },
   {
@@ -611042,12 +611042,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Smokingpipes sold reference remains eligible for the public index."
+      "publiclySellable": true,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
     },
     "price": {
       "currency": "USD",
@@ -611111,11 +611111,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes sold reference remains eligible for the public index."
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
     }
   },
   {
@@ -611410,12 +611410,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Smokingpipes sold reference remains eligible for the public index."
+      "publiclySellable": true,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
     },
     "price": {
       "currency": "USD",
@@ -611479,11 +611479,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes sold reference remains eligible for the public index."
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
     }
   },
   {
@@ -613498,12 +613498,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Smokingpipes sold reference remains eligible for the public index."
+      "publiclySellable": true,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
     },
     "price": {
       "currency": "USD",
@@ -613567,11 +613567,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes sold reference remains eligible for the public index."
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
     }
   },
   {
@@ -644021,12 +644021,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -644089,11 +644089,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -646466,12 +646466,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -646534,11 +646534,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -740658,12 +740658,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -740728,11 +740728,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -757835,12 +757835,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "full-list-present",
+      "status": "sold",
+      "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -757904,11 +757904,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -855851,12 +855851,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "full-list-present",
+      "status": "sold",
+      "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -855920,11 +855920,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -856097,7 +856097,7 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "high",
       "listingEligible": false,
       "publicIndexEligible": false,
@@ -864948,12 +864948,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "full-list-present",
+      "status": "sold",
+      "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -865017,11 +865017,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -867896,12 +867896,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Smokingpipes sold reference remains eligible for the public index."
+      "publiclySellable": true,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
     },
     "price": {
       "currency": "USD",
@@ -867965,11 +867965,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes sold reference remains eligible for the public index."
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
     }
   },
   {
@@ -872316,12 +872316,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -872385,11 +872385,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -874160,12 +874160,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -874229,11 +874229,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -875021,12 +875021,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -875090,11 +875090,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -966898,12 +966898,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "full-list-present",
+      "status": "sold",
+      "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -966970,11 +966970,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -1704921,6 +1704921,129 @@
     }
   },
   {
+    "id": "smokingpipes-738404",
+    "source": "smokingpipes",
+    "sourceProductId": "738404",
+    "sourceUrl": "https://www.smokingpipes.com/pipes/new/Genod/moreinfo.cfm?product_id=738404",
+    "entityType": "offer",
+    "displayName": "Smooth Army Paneled Apple (307) Tobacco Pipe",
+    "displayNameEn": "Smooth Army Paneled Apple (307) Tobacco Pipe",
+    "displayNameZh": null,
+    "rawTitle": "Smooth Army Paneled Apple (307) Tobacco Pipe",
+    "brand": {
+      "rawName": "Genod",
+      "canonicalName": "Genod",
+      "slug": "genod",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Panel",
+      "shapeSlug": "panel",
+      "shapeZhName": null,
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "new",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "high",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 157.5,
+      "rawText": "$157.50",
+      "msrpAmount": 175,
+      "msrpRawText": "$175.00",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://c647068.ssl.cf2.rackcdn.com/products/002-628-3345.9680.jpg",
+      "gallery": [
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-628-3345.9680.jpg",
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-628-3345_1.1004.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 129.29,
+      "heightMm": null,
+      "weightGrams": 39.01,
+      "chamberDepthMm": 26.92,
+      "chamberDiameterMm": 18.03,
+      "outsideDiameterMm": 38.61
+    },
+    "model": {
+      "canonicalModelKey": "genod__model-307__series-army-paneled-tobacco-pipe__shape-panel",
+      "confidence": "high"
+    },
+    "search": {
+      "brand": "Genod",
+      "title": "Smooth Army Paneled Apple (307) Tobacco Pipe",
+      "keywords": [
+        "888-366-0345",
+        "Panel",
+        "Smooth",
+        "Briar",
+        "Vulcanite",
+        "None",
+        "France",
+        "光面",
+        "石楠木",
+        "硫化橡胶"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [
+        "estimatedCny",
+        "estimatedCnyValue",
+        "status",
+        "updatedAt",
+        "audience",
+        "comment",
+        "detail"
+      ],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
+    }
+  },
+  {
     "id": "smokingpipes-738406",
     "source": "smokingpipes",
     "sourceProductId": "738406",
@@ -2088729,6 +2088852,131 @@
     }
   },
   {
+    "id": "smokingpipes-747230",
+    "source": "smokingpipes",
+    "sourceProductId": "747230",
+    "sourceUrl": "https://www.smokingpipes.com/pipes/new/AKB/moreinfo.cfm?product_id=747230",
+    "entityType": "offer",
+    "displayName": "Carved Bearded Man Smoking a Pipe (with Case) Tobacco Pipe",
+    "displayNameEn": "Carved Bearded Man Smoking a Pipe (with Case) Tobacco Pipe",
+    "displayNameZh": null,
+    "rawTitle": "Carved Bearded Man Smoking a Pipe (with Case) Tobacco Pipe",
+    "brand": {
+      "rawName": "AKB",
+      "canonicalName": "AKB",
+      "slug": "akb",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Figural",
+      "shapeSlug": "figural",
+      "shapeZhName": null,
+      "finish": "Carved",
+      "finishSlug": "carved",
+      "finishZhName": "雕刻",
+      "bowlMaterial": "Meerschaum",
+      "bowlMaterialSlug": "meerschaum",
+      "bowlMaterialZhName": "海泡石",
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "new",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "high",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 300,
+      "rawText": "$300.00",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://c647068.ssl.cf2.rackcdn.com/products/002-574-13828.6108.jpg",
+      "gallery": [
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-574-13828.6108.jpg",
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-574-13828_1.2001.jpg",
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-574-13828_2.5300.jpg",
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-574-13828_3.3727.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 158.75,
+      "heightMm": null,
+      "weightGrams": 75.3,
+      "chamberDepthMm": 29.72,
+      "chamberDiameterMm": 17.78,
+      "outsideDiameterMm": 43.18
+    },
+    "model": {
+      "canonicalModelKey": "akb__series-bearded-man-smoking-a-pipe__shape-figural",
+      "confidence": "medium"
+    },
+    "search": {
+      "brand": "AKB",
+      "title": "Carved Bearded Man Smoking a Pipe (with Case) Tobacco Pipe",
+      "keywords": [
+        "888-366-0345",
+        "Figural",
+        "Carved",
+        "Meerschaum",
+        "Acrylic",
+        "None",
+        "Turkey",
+        "雕刻",
+        "海泡石",
+        "亚克力"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [
+        "estimatedCny",
+        "estimatedCnyValue",
+        "status",
+        "updatedAt",
+        "audience",
+        "comment",
+        "detail"
+      ],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
+    }
+  },
+  {
     "id": "smokingpipes-747231",
     "source": "smokingpipes",
     "sourceProductId": "747231",
@@ -2115463,12 +2115711,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -2115535,11 +2115783,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -2133633,8 +2133881,8 @@
     },
     "price": {
       "currency": "USD",
-      "amount": 125,
-      "rawText": "$125",
+      "amount": 220.5,
+      "rawText": "$220.50",
       "msrpAmount": null,
       "msrpRawText": null,
       "siteDisplayAmount": null,
@@ -2154987,12 +2155235,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -2155055,11 +2155303,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -2179569,6 +2179817,132 @@
         "番茄斗",
         "喷砂",
         "沼泽木",
+        "硫化橡胶"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [
+        "estimatedCny",
+        "estimatedCnyValue",
+        "status",
+        "updatedAt",
+        "audience",
+        "comment",
+        "detail"
+      ],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
+    }
+  },
+  {
+    "id": "smokingpipes-750912",
+    "source": "smokingpipes",
+    "sourceProductId": "750912",
+    "sourceUrl": "https://www.smokingpipes.com/pipes/new/G-Penzo/moreinfo.cfm?product_id=750912",
+    "entityType": "offer",
+    "displayName": "Smooth Bent Egg with Tagua Nut (A) (2026) Tobacco Pipe",
+    "displayNameEn": "Smooth Bent Egg with Tagua Nut (A) (2026) Tobacco Pipe",
+    "displayNameZh": null,
+    "rawTitle": "Smooth Bent Egg with Tagua Nut (A) (2026) Tobacco Pipe",
+    "brand": {
+      "rawName": "G Penzo",
+      "canonicalName": "G Penzo",
+      "slug": "g-penzo",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Bent Egg",
+      "shapeSlug": "bent-egg",
+      "shapeZhName": "弯式蛋形斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "new",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "high",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 525,
+      "rawText": "$525.00",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://c647068.ssl.cf2.rackcdn.com/products/002-782-0132.1650.jpg",
+      "gallery": [
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-782-0132.1650.jpg",
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-782-0132_1.6708.jpg",
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-782-0132_2.4958.jpg",
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-782-0132_3.9163.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 126.49,
+      "heightMm": null,
+      "weightGrams": 39.92,
+      "chamberDepthMm": 35.31,
+      "chamberDiameterMm": 18.03,
+      "outsideDiameterMm": 39.88
+    },
+    "model": {
+      "canonicalModelKey": "g-penzo__model-2026__series-with-tagua-nut-tobacco-pipe__shape-bent-egg",
+      "confidence": "high"
+    },
+    "search": {
+      "brand": "G Penzo",
+      "title": "Smooth Bent Egg with Tagua Nut (A) (2026) Tobacco Pipe",
+      "keywords": [
+        "888-366-0345",
+        "Bent Egg",
+        "Smooth",
+        "Briar",
+        "Vulcanite",
+        "None",
+        "Ireland",
+        "弯式蛋形斗",
+        "光面",
+        "石楠木",
         "硫化橡胶"
       ]
     },
