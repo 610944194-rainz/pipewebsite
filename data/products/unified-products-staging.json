@@ -405326,12 +405326,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -405394,11 +405394,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -466526,12 +466526,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -466595,11 +466595,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -544510,12 +544510,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "full-list-present",
+      "status": "sold",
+      "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -544579,11 +544579,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -553665,12 +553665,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "high",
-      "listingEligible": true,
-      "publicIndexEligible": true,
+      "listingEligible": false,
+      "publicIndexEligible": false,
       "publiclySellable": false,
-      "reason": "Smokingpipes sold reference remains eligible for the public index."
+      "reason": "Smokingpipes product is explicitly excluded from public listing."
     },
     "price": {
       "currency": "USD",
@@ -553731,14 +553731,14 @@
       "adapterWarnings": []
     },
     "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
+      "status": "excluded",
+      "listingEligible": false,
+      "publicIndexEligible": false,
       "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes sold reference remains eligible for the public index."
+      "reason": "Smokingpipes product is explicitly excluded from public listing."
     }
   },
   {
@@ -564192,12 +564192,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -564262,11 +564262,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -581645,12 +581645,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "full-list-present",
+      "status": "sold",
+      "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -581715,11 +581715,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -598479,12 +598479,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -598551,11 +598551,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -648996,12 +648996,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -649064,11 +649064,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -651807,12 +651807,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -651875,11 +651875,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -675810,12 +675810,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -675878,11 +675878,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -744941,12 +744941,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -745011,11 +745011,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -874737,12 +874737,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "high",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "publiclySellable": false,
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     },
     "price": {
       "currency": "USD",
@@ -874806,11 +874806,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Smokingpipes product passed the shared public-readiness rule."
+      "reason": "Smokingpipes sold reference remains eligible for the public index."
     }
   },
   {
@@ -1617093,6 +1617093,131 @@
     }
   },
   {
+    "id": "smokingpipes-736720",
+    "source": "smokingpipes",
+    "sourceProductId": "736720",
+    "sourceUrl": "https://www.smokingpipes.com/pipes/new/peterson/moreinfo.cfm?product_id=736720",
+    "entityType": "offer",
+    "displayName": "Premier System Revival Smooth (CP) (356) P-Lip Tobacco Pipe",
+    "displayNameEn": "Premier System Revival Smooth (CP) (356) P-Lip Tobacco Pipe",
+    "displayNameZh": null,
+    "rawTitle": "Premier System Revival Smooth (CP) (356) P-Lip Tobacco Pipe",
+    "brand": {
+      "rawName": "Peterson",
+      "canonicalName": "Peterson",
+      "slug": "peterson",
+      "zhName": "彼得森",
+      "country": "Ireland",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Oom Paul",
+      "shapeSlug": "oom-paul",
+      "shapeZhName": null,
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "new",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "high",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 252,
+      "rawText": "$252.00",
+      "msrpAmount": 315,
+      "msrpRawText": "$315.00",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://c647068.ssl.cf2.rackcdn.com/products/002-029-147003.3212.jpg",
+      "gallery": [
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-029-147003.3212.jpg",
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-029-147003_1.5330.jpg",
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-029-147003_2.6471.jpg",
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-029-147003_3.6107.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 133.86,
+      "heightMm": null,
+      "weightGrams": 65.2,
+      "chamberDepthMm": 49.02,
+      "chamberDiameterMm": 19.56,
+      "outsideDiameterMm": 31.75
+    },
+    "model": {
+      "canonicalModelKey": "peterson__model-356__series-premier-system-revival-p-lip-tobacco__shape-oom-paul",
+      "confidence": "high"
+    },
+    "search": {
+      "brand": "Peterson",
+      "title": "Premier System Revival Smooth (CP) (356) P-Lip Tobacco Pipe",
+      "keywords": [
+        "888-366-0345",
+        "Oom Paul",
+        "Smooth",
+        "Briar",
+        "Vulcanite",
+        "None",
+        "Ireland",
+        "光面",
+        "石楠木",
+        "硫化橡胶"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [
+        "estimatedCny",
+        "estimatedCnyValue",
+        "status",
+        "updatedAt",
+        "audience",
+        "comment",
+        "detail"
+      ],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
+    }
+  },
+  {
     "id": "smokingpipes-736725",
     "source": "smokingpipes",
     "sourceProductId": "736725",
@@ -1617432,6 +1617557,129 @@
         "Briar",
         "Vulcanite",
         "None",
+        "喷砂",
+        "石楠木",
+        "硫化橡胶"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [
+        "estimatedCny",
+        "estimatedCnyValue",
+        "status",
+        "updatedAt",
+        "audience",
+        "comment",
+        "detail"
+      ],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
+    }
+  },
+  {
+    "id": "smokingpipes-736747",
+    "source": "smokingpipes",
+    "sourceProductId": "736747",
+    "sourceUrl": "https://www.smokingpipes.com/pipes/new/peterson/moreinfo.cfm?product_id=736747",
+    "entityType": "offer",
+    "displayName": "Premier System Revival Sandblasted (CP) (356) P-Lip Tobacco Pipe",
+    "displayNameEn": "Premier System Revival Sandblasted (CP) (356) P-Lip Tobacco Pipe",
+    "displayNameZh": null,
+    "rawTitle": "Premier System Revival Sandblasted (CP) (356) P-Lip Tobacco Pipe",
+    "brand": {
+      "rawName": "Peterson",
+      "canonicalName": "Peterson",
+      "slug": "peterson",
+      "zhName": "彼得森",
+      "country": "Ireland",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Oom Paul",
+      "shapeSlug": "oom-paul",
+      "shapeZhName": null,
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "new",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "high",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 192,
+      "rawText": "$192.00",
+      "msrpAmount": 240,
+      "msrpRawText": "$240.00",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://c647068.ssl.cf2.rackcdn.com/products/002-029-147022.6556.jpg",
+      "gallery": [
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-029-147022.6556.jpg",
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-029-147022_1.9495.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 134.37,
+      "heightMm": null,
+      "weightGrams": 53.86,
+      "chamberDepthMm": 49.02,
+      "chamberDiameterMm": 19.56,
+      "outsideDiameterMm": 31.75
+    },
+    "model": {
+      "canonicalModelKey": "peterson__model-356__series-premier-system-revival-sandblasted-p-lip__shape-oom-paul",
+      "confidence": "high"
+    },
+    "search": {
+      "brand": "Peterson",
+      "title": "Premier System Revival Sandblasted (CP) (356) P-Lip Tobacco Pipe",
+      "keywords": [
+        "888-366-0345",
+        "Oom Paul",
+        "Sandblast",
+        "Briar",
+        "Vulcanite",
+        "None",
+        "Ireland",
         "喷砂",
         "石楠木",
         "硫化橡胶"
@@ -1619902,6 +1620150,129 @@
     }
   },
   {
+    "id": "smokingpipes-736778",
+    "source": "smokingpipes",
+    "sourceProductId": "736778",
+    "sourceUrl": "https://www.smokingpipes.com/pipes/new/peterson/moreinfo.cfm?product_id=736778",
+    "entityType": "offer",
+    "displayName": "Premier System Revival Sandblasted (CP) (356) P-Lip Tobacco Pipe",
+    "displayNameEn": "Premier System Revival Sandblasted (CP) (356) P-Lip Tobacco Pipe",
+    "displayNameZh": null,
+    "rawTitle": "Premier System Revival Sandblasted (CP) (356) P-Lip Tobacco Pipe",
+    "brand": {
+      "rawName": "Peterson",
+      "canonicalName": "Peterson",
+      "slug": "peterson",
+      "zhName": "彼得森",
+      "country": "Ireland",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Oom Paul",
+      "shapeSlug": "oom-paul",
+      "shapeZhName": null,
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "new",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "high",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 192,
+      "rawText": "$192.00",
+      "msrpAmount": 240,
+      "msrpRawText": "$240.00",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://c647068.ssl.cf2.rackcdn.com/products/002-029-147053.1609.jpg",
+      "gallery": [
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-029-147053.1609.jpg",
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-029-147053_1.3672.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 133.86,
+      "heightMm": null,
+      "weightGrams": 53.86,
+      "chamberDepthMm": 49.02,
+      "chamberDiameterMm": 19.56,
+      "outsideDiameterMm": 31.75
+    },
+    "model": {
+      "canonicalModelKey": "peterson__model-356__series-premier-system-revival-sandblasted-p-lip__shape-oom-paul",
+      "confidence": "high"
+    },
+    "search": {
+      "brand": "Peterson",
+      "title": "Premier System Revival Sandblasted (CP) (356) P-Lip Tobacco Pipe",
+      "keywords": [
+        "888-366-0345",
+        "Oom Paul",
+        "Sandblast",
+        "Briar",
+        "Vulcanite",
+        "None",
+        "Ireland",
+        "喷砂",
+        "石楠木",
+        "硫化橡胶"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [
+        "estimatedCny",
+        "estimatedCnyValue",
+        "status",
+        "updatedAt",
+        "audience",
+        "comment",
+        "detail"
+      ],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
+    }
+  },
+  {
     "id": "smokingpipes-736780",
     "source": "smokingpipes",
     "sourceProductId": "736780",
@@ -1622190,6 +1622561,131 @@
         "Briar",
         "Vulcanite",
         "None",
+        "喷砂",
+        "石楠木",
+        "硫化橡胶"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [
+        "estimatedCny",
+        "estimatedCnyValue",
+        "status",
+        "updatedAt",
+        "audience",
+        "comment",
+        "detail"
+      ],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
+    }
+  },
+  {
+    "id": "smokingpipes-736818",
+    "source": "smokingpipes",
+    "sourceProductId": "736818",
+    "sourceUrl": "https://www.smokingpipes.com/pipes/new/peterson/moreinfo.cfm?product_id=736818",
+    "entityType": "offer",
+    "displayName": "Premier System Revival Rua (CP) (356) P-Lip Tobacco Pipe",
+    "displayNameEn": "Premier System Revival Rua (CP) (356) P-Lip Tobacco Pipe",
+    "displayNameZh": null,
+    "rawTitle": "Premier System Revival Rua (CP) (356) P-Lip Tobacco Pipe",
+    "brand": {
+      "rawName": "Peterson",
+      "canonicalName": "Peterson",
+      "slug": "peterson",
+      "zhName": "彼得森",
+      "country": "Ireland",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Oom Paul",
+      "shapeSlug": "oom-paul",
+      "shapeZhName": null,
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "new",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "high",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 280,
+      "rawText": "$280.00",
+      "msrpAmount": 350,
+      "msrpRawText": "$350.00",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://c647068.ssl.cf2.rackcdn.com/products/002-029-147093.6067.jpg",
+      "gallery": [
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-029-147093.6067.jpg",
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-029-147093_1.9147.jpg",
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-029-147093_2.1893.jpg",
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-029-147093_3.1425.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 134.11,
+      "heightMm": null,
+      "weightGrams": 62.37,
+      "chamberDepthMm": 48.77,
+      "chamberDiameterMm": 19.56,
+      "outsideDiameterMm": 31.75
+    },
+    "model": {
+      "canonicalModelKey": "peterson__model-356__series-premier-system-revival-rua-p-lip__shape-oom-paul",
+      "confidence": "high"
+    },
+    "search": {
+      "brand": "Peterson",
+      "title": "Premier System Revival Rua (CP) (356) P-Lip Tobacco Pipe",
+      "keywords": [
+        "888-366-0345",
+        "Oom Paul",
+        "Sandblast",
+        "Briar",
+        "Vulcanite",
+        "None",
+        "Ireland",
         "喷砂",
         "石楠木",
         "硫化橡胶"
@@ -1971154,6 +1971650,254 @@
     }
   },
   {
+    "id": "smokingpipes-743836",
+    "source": "smokingpipes",
+    "sourceProductId": "743836",
+    "sourceUrl": "https://www.smokingpipes.com/pipes/new/peterson/moreinfo.cfm?product_id=743836",
+    "entityType": "offer",
+    "displayName": "Halloween 2026 Rusticated (338) Fishtail Tobacco Pipe",
+    "displayNameEn": "Halloween 2026 Rusticated (338) Fishtail Tobacco Pipe",
+    "displayNameZh": null,
+    "rawTitle": "Halloween 2026 Rusticated (338) Fishtail Tobacco Pipe",
+    "brand": {
+      "rawName": "Peterson",
+      "canonicalName": "Peterson",
+      "slug": "peterson",
+      "zhName": "彼得森",
+      "country": "Ireland",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Bent Billiard",
+      "shapeSlug": "bent-billiard",
+      "shapeZhName": "弯式撞球斗",
+      "finish": "Rusticated",
+      "finishSlug": "rusticated",
+      "finishZhName": "锈刻",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "new",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "high",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 132,
+      "rawText": "$132.00",
+      "msrpAmount": 165,
+      "msrpRawText": "$165.00",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://c647068.ssl.cf2.rackcdn.com/products/002-029-148948.6585.jpg",
+      "gallery": [
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-029-148948.6585.jpg",
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-029-148948_1.1569.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 137.16,
+      "heightMm": null,
+      "weightGrams": 36.85,
+      "chamberDepthMm": 37.08,
+      "chamberDiameterMm": 18.03,
+      "outsideDiameterMm": 29.21
+    },
+    "model": {
+      "canonicalModelKey": "peterson__model-338__series-halloween-2026-fishtail-tobacco-pipe__shape-bent-billiard",
+      "confidence": "high"
+    },
+    "search": {
+      "brand": "Peterson",
+      "title": "Halloween 2026 Rusticated (338) Fishtail Tobacco Pipe",
+      "keywords": [
+        "888-366-0345",
+        "Bent Billiard",
+        "Rusticated",
+        "Briar",
+        "Acrylic",
+        "None",
+        "Ireland",
+        "弯式撞球斗",
+        "锈刻",
+        "石楠木",
+        "亚克力"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [
+        "estimatedCny",
+        "estimatedCnyValue",
+        "status",
+        "updatedAt",
+        "audience",
+        "comment",
+        "detail"
+      ],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
+    }
+  },
+  {
+    "id": "smokingpipes-743843",
+    "source": "smokingpipes",
+    "sourceProductId": "743843",
+    "sourceUrl": "https://www.smokingpipes.com/pipes/new/peterson/moreinfo.cfm?product_id=743843",
+    "entityType": "offer",
+    "displayName": "Halloween 2026 Rusticated (338) Fishtail Tobacco Pipe",
+    "displayNameEn": "Halloween 2026 Rusticated (338) Fishtail Tobacco Pipe",
+    "displayNameZh": null,
+    "rawTitle": "Halloween 2026 Rusticated (338) Fishtail Tobacco Pipe",
+    "brand": {
+      "rawName": "Peterson",
+      "canonicalName": "Peterson",
+      "slug": "peterson",
+      "zhName": "彼得森",
+      "country": "Ireland",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Bent Billiard",
+      "shapeSlug": "bent-billiard",
+      "shapeZhName": "弯式撞球斗",
+      "finish": "Rusticated",
+      "finishSlug": "rusticated",
+      "finishZhName": "锈刻",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "new",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "high",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 132,
+      "rawText": "$132.00",
+      "msrpAmount": 165,
+      "msrpRawText": "$165.00",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://c647068.ssl.cf2.rackcdn.com/products/002-029-148955.4319.jpg",
+      "gallery": [
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-029-148955.4319.jpg",
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-029-148955_1.5411.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 137.41,
+      "heightMm": null,
+      "weightGrams": 36.85,
+      "chamberDepthMm": 37.08,
+      "chamberDiameterMm": 18.03,
+      "outsideDiameterMm": 28.96
+    },
+    "model": {
+      "canonicalModelKey": "peterson__model-338__series-halloween-2026-fishtail-tobacco-pipe__shape-bent-billiard",
+      "confidence": "high"
+    },
+    "search": {
+      "brand": "Peterson",
+      "title": "Halloween 2026 Rusticated (338) Fishtail Tobacco Pipe",
+      "keywords": [
+        "888-366-0345",
+        "Bent Billiard",
+        "Rusticated",
+        "Briar",
+        "Acrylic",
+        "None",
+        "Ireland",
+        "弯式撞球斗",
+        "锈刻",
+        "石楠木",
+        "亚克力"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [
+        "estimatedCny",
+        "estimatedCnyValue",
+        "status",
+        "updatedAt",
+        "audience",
+        "comment",
+        "detail"
+      ],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
+    }
+  },
+  {
     "id": "smokingpipes-743848",
     "source": "smokingpipes",
     "sourceProductId": "743848",
@@ -2141333,6 +2142077,130 @@
         "None",
         "Ireland",
         "弯式都柏林斗",
+        "喷砂",
+        "石楠木",
+        "亚克力"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [
+        "estimatedCny",
+        "estimatedCnyValue",
+        "status",
+        "updatedAt",
+        "audience",
+        "comment",
+        "detail"
+      ],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
+    }
+  },
+  {
+    "id": "smokingpipes-749337",
+    "source": "smokingpipes",
+    "sourceProductId": "749337",
+    "sourceUrl": "https://www.smokingpipes.com/pipes/new/peterson/moreinfo.cfm?product_id=749337",
+    "entityType": "offer",
+    "displayName": "Dracula Sandblasted (230) Fishtail Tobacco Pipe",
+    "displayNameEn": "Dracula Sandblasted (230) Fishtail Tobacco Pipe",
+    "displayNameZh": null,
+    "rawTitle": "Dracula Sandblasted (230) Fishtail Tobacco Pipe",
+    "brand": {
+      "rawName": "Peterson",
+      "canonicalName": "Peterson",
+      "slug": "peterson",
+      "zhName": "彼得森",
+      "country": "Ireland",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Bent Billiard",
+      "shapeSlug": "bent-billiard",
+      "shapeZhName": "弯式撞球斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "new",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "high",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Smokingpipes product passed the shared public-readiness rule."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 148,
+      "rawText": "$148.00",
+      "msrpAmount": 185,
+      "msrpRawText": "$185.00",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://c647068.ssl.cf2.rackcdn.com/products/002-029-150343.4468.jpg",
+      "gallery": [
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-029-150343.4468.jpg",
+        "https://c647068.ssl.cf2.rackcdn.com/products/002-029-150343_1.8134.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 128.52,
+      "heightMm": null,
+      "weightGrams": 36.85,
+      "chamberDepthMm": 29.97,
+      "chamberDiameterMm": 17.78,
+      "outsideDiameterMm": 33.02
+    },
+    "model": {
+      "canonicalModelKey": "peterson__model-230__series-dracula-sandblasted-fishtail-tobacco-pipe__shape-bent-billiard",
+      "confidence": "high"
+    },
+    "search": {
+      "brand": "Peterson",
+      "title": "Dracula Sandblasted (230) Fishtail Tobacco Pipe",
+      "keywords": [
+        "888-366-0345",
+        "Bent Billiard",
+        "Sandblast",
+        "Briar",
+        "Acrylic",
+        "None",
+        "Ireland",
+        "弯式撞球斗",
         "喷砂",
         "石楠木",
         "亚克力"
