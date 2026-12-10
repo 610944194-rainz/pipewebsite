@@ -15496,10 +15496,10 @@
     "sourceProductId": "7285",
     "sourceUrl": "https://www.danishpipeshop.com/en/products/bbb-chelsea-607-rhodesian-i7285",
     "entityType": "offer",
-    "displayName": "BBB, Chelsea 607, Rhodesian",
-    "displayNameEn": "BBB, Chelsea 607, Rhodesian",
+    "displayName": "BBB, Chelsea 607/670, Rhodesian",
+    "displayNameEn": "BBB, Chelsea 607/670, Rhodesian",
     "displayNameZh": null,
-    "rawTitle": "BBB, Chelsea 607, Rhodesian",
+    "rawTitle": "BBB, Chelsea 607/670, Rhodesian",
     "brand": {
       "rawName": "BBB Pipes",
       "canonicalName": "BBB Pipes",
@@ -15577,7 +15577,7 @@
     },
     "search": {
       "brand": "BBB Pipes",
-      "title": "BBB, Chelsea 607, Rhodesian",
+      "title": "BBB, Chelsea 607/670, Rhodesian",
       "keywords": [
         "Chelsea 607",
         "全新未使用",
@@ -15614,10 +15614,10 @@
     "sourceProductId": "7286",
     "sourceUrl": "https://www.danishpipeshop.com/en/products/bbb-arsenal-607-rhodesian-i7286",
     "entityType": "offer",
-    "displayName": "BBB, Arsenal 607, Rhodesian",
-    "displayNameEn": "BBB, Arsenal 607, Rhodesian",
+    "displayName": "BBB, Arsenal 607/670, Rhodesian",
+    "displayNameEn": "BBB, Arsenal 607/670, Rhodesian",
     "displayNameZh": null,
-    "rawTitle": "BBB, Arsenal 607, Rhodesian",
+    "rawTitle": "BBB, Arsenal 607/670, Rhodesian",
     "brand": {
       "rawName": "BBB Pipes",
       "canonicalName": "BBB Pipes",
@@ -15695,7 +15695,7 @@
     },
     "search": {
       "brand": "BBB Pipes",
-      "title": "BBB, Arsenal 607, Rhodesian",
+      "title": "BBB, Arsenal 607/670, Rhodesian",
       "keywords": [
         "Arsenal MBP",
         "全新未使用",
@@ -19715,12 +19715,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -19781,11 +19781,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -24012,12 +24012,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -24078,11 +24078,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -128182,12 +128182,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -128248,11 +128248,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -228964,12 +228964,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -229033,11 +229033,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -230212,12 +230212,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -230283,11 +230283,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -322025,12 +322025,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -322090,11 +322090,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -382347,6 +382347,127 @@
     }
   },
   {
+    "id": "danish-63616433353914",
+    "source": "danish",
+    "sourceProductId": "63616433353914",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/eltang-basic-pipe-smooth-poker-olive-wood-4",
+    "entityType": "offer",
+    "displayName": "Eltang Basic Pipe, Smooth Poker, Olive wood",
+    "displayNameEn": "Eltang Basic Pipe, Smooth Poker, Olive wood",
+    "displayNameZh": null,
+    "rawTitle": "Eltang Basic Pipe, Smooth Poker, Olive wood",
+    "brand": {
+      "rawName": "Eltang Basic Pipes",
+      "canonicalName": "Eltang Basic Pipes",
+      "slug": "eltang-basic-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Poker",
+      "shapeSlug": "poker",
+      "shapeZhName": "扑克斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": "Morta",
+      "bowlMaterialSlug": "morta",
+      "bowlMaterialZhName": "沼泽木",
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 156.25,
+      "rawText": "USD 156.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1141,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C080013-e54d242e-1dfe-4b6d-ae08-e09acef3e9f9.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C080013-e54d242e-1dfe-4b6d-ae08-e09acef3e9f9.JPG",
+        "https://dps-media.aperi.io/_C080014-fd3173a0-5302-4338-87ff-cf17d732c908.JPG",
+        "https://dps-media.aperi.io/_C080015-ceed18f6-51e2-41e1-ac52-a4fce533cf68.JPG",
+        "https://dps-media.aperi.io/_C080016-f8194fc3-6f59-4130-ab53-23c8c935da03.JPG",
+        "https://dps-media.aperi.io/Basci_bag-ce954615-b289-44ef-9ccd-ebb5db5ad1e4.jpg",
+        "https://dps-media.aperi.io/Basic-Lid-Tam-98058716-4e5b-47fa-bd8d-0363f3e647df.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 132,
+      "heightMm": 53,
+      "weightGrams": 26,
+      "chamberDepthMm": 40,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 29
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Eltang Basic Pipes",
+      "title": "Eltang Basic Pipe, Smooth Poker, Olive wood",
+      "keywords": [
+        "eb699",
+        "全新未使用",
+        "Poker",
+        "扑克斗",
+        "Smooth",
+        "光面",
+        "Morta",
+        "沼泽木",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Eltang Basic Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-64242781471293",
     "source": "danish",
     "sourceProductId": "64242781471293",
@@ -383896,6 +384017,125 @@
         "硫化橡胶",
         "可购买",
         "Tom Eltang"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-78299816892802",
+    "source": "danish",
+    "sourceProductId": "78299816892802",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-classic-3-poker-sitter-9-mm",
+    "entityType": "offer",
+    "displayName": "Neerup, Classic 3, Poker Sitter, 9 mm.",
+    "displayNameEn": "Neerup, Classic 3, Poker Sitter, 9 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Classic 3, Poker Sitter, 9 mm.",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Poker",
+      "shapeSlug": "poker",
+      "shapeZhName": "扑克斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 193.75,
+      "rawText": "USD 193.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1414,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C070025-501ed47c-0d8e-40a6-a616-fa95b240260c.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C070025-501ed47c-0d8e-40a6-a616-fa95b240260c.JPG",
+        "https://dps-media.aperi.io/_C070026-0fe9c022-cfc5-4b5b-8d91-e1846f08f610.JPG",
+        "https://dps-media.aperi.io/_C070027-b9a18ccf-e850-4348-83d0-66bfd0885023.JPG",
+        "https://dps-media.aperi.io/_C070028-c3b360ee-3714-4902-9767-54b187f1fc7f.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 151,
+      "heightMm": 63,
+      "weightGrams": 89,
+      "chamberDepthMm": 45,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 45
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Classic 3, Poker Sitter, 9 mm.",
+      "keywords": [
+        "n3869",
+        "全新未使用",
+        "Poker",
+        "扑克斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
       ]
     },
     "integration": {
@@ -385964,6 +386204,127 @@
     }
   },
   {
+    "id": "danish-111141218652846",
+    "source": "danish",
+    "sourceProductId": "111141218652846",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/eltang-basic-pipe-smooth-poker-olive-wood-5",
+    "entityType": "offer",
+    "displayName": "Eltang Basic Pipe, Smooth Poker, Olive wood",
+    "displayNameEn": "Eltang Basic Pipe, Smooth Poker, Olive wood",
+    "displayNameZh": null,
+    "rawTitle": "Eltang Basic Pipe, Smooth Poker, Olive wood",
+    "brand": {
+      "rawName": "Eltang Basic Pipes",
+      "canonicalName": "Eltang Basic Pipes",
+      "slug": "eltang-basic-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Poker",
+      "shapeSlug": "poker",
+      "shapeZhName": "扑克斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": "Morta",
+      "bowlMaterialSlug": "morta",
+      "bowlMaterialZhName": "沼泽木",
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 156.25,
+      "rawText": "USD 156.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1141,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C080017-6387bc9a-4ec3-4406-9701-89d5b98aa9db.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C080017-6387bc9a-4ec3-4406-9701-89d5b98aa9db.JPG",
+        "https://dps-media.aperi.io/_C080018-841c7b8f-c230-4c5f-b31c-5a6ebf031c0e.JPG",
+        "https://dps-media.aperi.io/_C080019-71a59dfe-8fea-4c22-adfe-26d38a2cabad.JPG",
+        "https://dps-media.aperi.io/_C080020-59dbc0d8-21cb-40e5-a4ba-540c843450d3.JPG",
+        "https://dps-media.aperi.io/Basci_bag-48290ec5-69c8-4ec4-93fe-0b08249bcb16.jpg",
+        "https://dps-media.aperi.io/Basic-Lid-Tam-2c2ec2f1-7b7a-45ab-9c56-9ad03b0c6b72.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 133,
+      "heightMm": 52,
+      "weightGrams": 25,
+      "chamberDepthMm": 39,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 28
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Eltang Basic Pipes",
+      "title": "Eltang Basic Pipe, Smooth Poker, Olive wood",
+      "keywords": [
+        "eb700",
+        "全新未使用",
+        "Poker",
+        "扑克斗",
+        "Smooth",
+        "光面",
+        "Morta",
+        "沼泽木",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Eltang Basic Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-111316103827723",
     "source": "danish",
     "sourceProductId": "111316103827723",
@@ -386067,6 +386428,125 @@
         "亚克力",
         "可购买",
         "Anne Julie"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-116913289447093",
+    "source": "danish",
+    "sourceProductId": "116913289447093",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-classic-3-poker",
+    "entityType": "offer",
+    "displayName": "Neerup, Classic 3, Poker",
+    "displayNameEn": "Neerup, Classic 3, Poker",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Classic 3, Poker",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Poker",
+      "shapeSlug": "poker",
+      "shapeZhName": "扑克斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 193.75,
+      "rawText": "USD 193.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1414,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C070037-f185dbf8-6fd4-4352-b697-f5a8252b493c.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C070037-f185dbf8-6fd4-4352-b697-f5a8252b493c.JPG",
+        "https://dps-media.aperi.io/_C070038-cfd2406b-eef5-49b4-a605-c1f5e5c459d9.JPG",
+        "https://dps-media.aperi.io/_C070039-0101f58c-2c45-4800-bc90-88f551bd2c52.JPG",
+        "https://dps-media.aperi.io/_C070040-faf98dfa-301d-42f5-8a69-51b875d1e488.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 154,
+      "heightMm": 61,
+      "weightGrams": 96,
+      "chamberDepthMm": 45,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 45
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Classic 3, Poker",
+      "keywords": [
+        "n3872",
+        "全新未使用",
+        "Poker",
+        "扑克斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
       ]
     },
     "integration": {
@@ -387652,6 +388132,125 @@
     }
   },
   {
+    "id": "danish-137342855340859",
+    "source": "danish",
+    "sourceProductId": "137342855340859",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-structure-2-canted-egg-9-mm",
+    "entityType": "offer",
+    "displayName": "Neerup, Structure 2, Canted Egg, 9 mm.",
+    "displayNameEn": "Neerup, Structure 2, Canted Egg, 9 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Structure 2, Canted Egg, 9 mm.",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Bent Egg",
+      "shapeSlug": "bent-egg",
+      "shapeZhName": "弯式蛋形斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 168.75,
+      "rawText": "USD 168.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1232,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C070045-c9656012-cb62-4e02-91be-d71de07c7d9a.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C070045-c9656012-cb62-4e02-91be-d71de07c7d9a.JPG",
+        "https://dps-media.aperi.io/_C070046-25935ae8-220f-4735-903c-aafd8b0f6bea.JPG",
+        "https://dps-media.aperi.io/_C070047-d31389b6-7b58-4b45-b574-17d1aa1baf6b.JPG",
+        "https://dps-media.aperi.io/_C070048-ddc42666-25d8-4847-a4b9-fb5097343659.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 135,
+      "heightMm": 55,
+      "weightGrams": 64,
+      "chamberDepthMm": 41,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 48
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Structure 2, Canted Egg, 9 mm.",
+      "keywords": [
+        "n3874",
+        "全新未使用",
+        "Bent Egg",
+        "弯式蛋形斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-137547992995518",
     "source": "danish",
     "sourceProductId": "137547992995518",
@@ -387992,6 +388591,125 @@
         "亚克力",
         "可购买",
         "Savinelli"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-144516230781743",
+    "source": "danish",
+    "sourceProductId": "144516230781743",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-structure-3-bent-bulldog-4",
+    "entityType": "offer",
+    "displayName": "Neerup, Structure 3, Bent Bulldog",
+    "displayNameEn": "Neerup, Structure 3, Bent Bulldog",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Structure 3, Bent Bulldog",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Bulldog",
+      "shapeSlug": "bulldog",
+      "shapeZhName": "斗牛犬斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 193.75,
+      "rawText": "USD 193.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1414,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C070021-bde00639-92ab-42a2-a297-223539be08b6.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C070021-bde00639-92ab-42a2-a297-223539be08b6.JPG",
+        "https://dps-media.aperi.io/_C070022-2ab87a04-fe34-4b4f-8415-bf030bfa730d.JPG",
+        "https://dps-media.aperi.io/_C070023-2b72a5a8-94fe-4eee-9b3e-ab941ff54773.JPG",
+        "https://dps-media.aperi.io/_C070024-c710d1c1-1749-4a94-901a-d58c4027de64.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 141,
+      "heightMm": 49,
+      "weightGrams": 66,
+      "chamberDepthMm": 37,
+      "chamberDiameterMm": 20,
+      "outsideDiameterMm": 51
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Structure 3, Bent Bulldog",
+      "keywords": [
+        "n3868",
+        "全新未使用",
+        "Bulldog",
+        "斗牛犬斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
       ]
     },
     "integration": {
@@ -389680,6 +390398,128 @@
         "硫化橡胶",
         "可购买",
         "Tom Eltang"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-177824055677888",
+    "source": "danish",
+    "sourceProductId": "177824055677888",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/tao-the-tao-bulldog-w-silver-2",
+    "entityType": "offer",
+    "displayName": "Tao, The Tao Bulldog w. silver",
+    "displayNameEn": "Tao, The Tao Bulldog w. silver",
+    "displayNameZh": null,
+    "rawTitle": "Tao, The Tao Bulldog w. silver",
+    "brand": {
+      "rawName": "Tao",
+      "canonicalName": "Tao",
+      "slug": "tao",
+      "zhName": "陶",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Bulldog",
+      "shapeSlug": "bulldog",
+      "shapeZhName": "斗牛犬斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Cumberland",
+      "stemMaterialSlug": "cumberland",
+      "stemMaterialZhName": "坎伯兰",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 7250,
+      "rawText": "USD 7250.00",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 52925,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C080072-cc7b572b-f8ea-4294-8584-bf572c031773.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C080072-cc7b572b-f8ea-4294-8584-bf572c031773.JPG",
+        "https://dps-media.aperi.io/_C080073-5e262b7f-dd32-405e-9e49-156d9e7099cb.JPG",
+        "https://dps-media.aperi.io/_C080074-0588826c-7af3-405a-b5ee-6be30ccdb865.JPG",
+        "https://dps-media.aperi.io/_C080075-08d65159-9b9a-488e-9128-58b686808584.JPG",
+        "https://dps-media.aperi.io/_C080076-b7343dbb-dc1b-4f02-a2f5-24ee15695ab5.JPG",
+        "https://dps-media.aperi.io/_C080077-0d06331f-84dc-4d58-85cc-8d1da2915a53.JPG",
+        "https://dps-media.aperi.io/_C080078-000b9380-4f98-46d9-a51b-b1c4d8844ec2.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 125,
+      "heightMm": 47,
+      "weightGrams": 66,
+      "chamberDepthMm": 35,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 47
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Tao",
+      "title": "Tao, The Tao Bulldog w. silver",
+      "keywords": [
+        "tao257",
+        "全新未使用",
+        "Bulldog",
+        "斗牛犬斗",
+        "Smooth",
+        "光面",
+        "Cumberland",
+        "坎伯兰",
+        "可购买",
+        "Tao"
       ]
     },
     "integration": {
@@ -392231,6 +393071,125 @@
     }
   },
   {
+    "id": "danish-213041993323086",
+    "source": "danish",
+    "sourceProductId": "213041993323086",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-classic-3-poker-sitter-9-mm-3",
+    "entityType": "offer",
+    "displayName": "Neerup, Classic 3, Poker Sitter, 9 mm.",
+    "displayNameEn": "Neerup, Classic 3, Poker Sitter, 9 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Classic 3, Poker Sitter, 9 mm.",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Poker",
+      "shapeSlug": "poker",
+      "shapeZhName": "扑克斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 193.75,
+      "rawText": "USD 193.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1414,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C070041-d6819790-46b1-4f56-8fe9-5a0de991cc6a.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C070041-d6819790-46b1-4f56-8fe9-5a0de991cc6a.JPG",
+        "https://dps-media.aperi.io/_C070042-c9af5d67-fba5-427a-be99-d832a9efafd6.JPG",
+        "https://dps-media.aperi.io/_C070043-3d07c107-a327-4607-b0b5-ceeebfd70449.JPG",
+        "https://dps-media.aperi.io/_C070044-4dbb12dd-45bc-4ead-a9a0-3b4607bba748.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 145,
+      "heightMm": 64,
+      "weightGrams": 84,
+      "chamberDepthMm": 45,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 43
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Classic 3, Poker Sitter, 9 mm.",
+      "keywords": [
+        "n3873",
+        "全新未使用",
+        "Poker",
+        "扑克斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-214445405710489",
     "source": "danish",
     "sourceProductId": "214445405710489",
@@ -392584,6 +393543,125 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-220127147931696",
+    "source": "danish",
+    "sourceProductId": "220127147931696",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-classic-3-poker-sitter-9-mm-2",
+    "entityType": "offer",
+    "displayName": "Neerup, Classic 3, Poker Sitter, 9 mm.",
+    "displayNameEn": "Neerup, Classic 3, Poker Sitter, 9 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Classic 3, Poker Sitter, 9 mm.",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Poker",
+      "shapeSlug": "poker",
+      "shapeZhName": "扑克斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 193.75,
+      "rawText": "USD 193.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1414,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C070029-8c3f02d9-5ee0-434a-b626-564e518ea2a0.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C070029-8c3f02d9-5ee0-434a-b626-564e518ea2a0.JPG",
+        "https://dps-media.aperi.io/_C070030-03fb02da-6830-4676-bf57-303aca914712.JPG",
+        "https://dps-media.aperi.io/_C070031-df5d79fb-8f69-45ed-bde2-2c96e637571a.JPG",
+        "https://dps-media.aperi.io/_C070032-301adeda-7d8e-4906-a99b-63e6df9805c0.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 155,
+      "heightMm": 62,
+      "weightGrams": 82,
+      "chamberDepthMm": 44,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 45
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Classic 3, Poker Sitter, 9 mm.",
+      "keywords": [
+        "n3870",
+        "全新未使用",
+        "Poker",
+        "扑克斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -393187,6 +394265,125 @@
     }
   },
   {
+    "id": "danish-238329558083189",
+    "source": "danish",
+    "sourceProductId": "238329558083189",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-classic-3-poker-sitter",
+    "entityType": "offer",
+    "displayName": "Neerup, Classic 3, Poker Sitter",
+    "displayNameEn": "Neerup, Classic 3, Poker Sitter",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Classic 3, Poker Sitter",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Poker",
+      "shapeSlug": "poker",
+      "shapeZhName": "扑克斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 193.75,
+      "rawText": "USD 193.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1414,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C070033-9e9d7f6e-f455-4440-ab96-106278103927.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C070033-9e9d7f6e-f455-4440-ab96-106278103927.JPG",
+        "https://dps-media.aperi.io/_C070034-03656a3f-6ed4-4da8-a7da-1f7bfe7666a2.JPG",
+        "https://dps-media.aperi.io/_C070035-d0ba2dc8-2008-4b95-ac29-8e08806993a9.JPG",
+        "https://dps-media.aperi.io/_C070036-9e5a59ba-fb3d-4314-be64-0d42b8ef0d43.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 149,
+      "heightMm": 62,
+      "weightGrams": 82,
+      "chamberDepthMm": 44,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 44
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Classic 3, Poker Sitter",
+      "keywords": [
+        "n3871",
+        "全新未使用",
+        "Poker",
+        "扑克斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-240056222700855",
     "source": "danish",
     "sourceProductId": "240056222700855",
@@ -393304,6 +394501,127 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-240259150521756",
+    "source": "danish",
+    "sourceProductId": "240259150521756",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/tao-rhodesian-sitter-w-amber-ring",
+    "entityType": "offer",
+    "displayName": "Tao, Rhodesian Sitter w. amber ring",
+    "displayNameEn": "Tao, Rhodesian Sitter w. amber ring",
+    "displayNameZh": null,
+    "rawTitle": "Tao, Rhodesian Sitter w. amber ring",
+    "brand": {
+      "rawName": "Tao",
+      "canonicalName": "Tao",
+      "slug": "tao",
+      "zhName": "陶",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Rhodesian",
+      "shapeSlug": "rhodesian",
+      "shapeZhName": "牛头斗",
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Cumberland",
+      "stemMaterialSlug": "cumberland",
+      "stemMaterialZhName": "坎伯兰",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 6250,
+      "rawText": "USD 6250.00",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 45625,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C080080-c83baaa9-6c12-4d3e-9388-3ab199e0ad7f.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C080080-c83baaa9-6c12-4d3e-9388-3ab199e0ad7f.JPG",
+        "https://dps-media.aperi.io/_C080081-c793bc20-f45d-4d7c-b5e4-b8d231f905c2.JPG",
+        "https://dps-media.aperi.io/_C080082-587b9a49-4f0c-4a74-90ca-42a3fdad50e2.JPG",
+        "https://dps-media.aperi.io/_C080083-15438a45-3199-4623-b98a-6fc94ad2c476.JPG",
+        "https://dps-media.aperi.io/_C080084-b2f21eb5-28c2-4025-92ff-58f485e18465.JPG",
+        "https://dps-media.aperi.io/_C080085-7c5c9858-7d08-4ab7-a8ad-d3d41288a401.JPG",
+        "https://dps-media.aperi.io/_C080086-aa72e492-44b0-48cd-850c-5324859f7b7b.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 116,
+      "heightMm": 40,
+      "weightGrams": 60,
+      "chamberDepthMm": 33,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 47
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Tao",
+      "title": "Tao, Rhodesian Sitter w. amber ring",
+      "keywords": [
+        "tao258",
+        "全新未使用",
+        "Rhodesian",
+        "牛头斗",
+        "Cumberland",
+        "坎伯兰",
+        "可购买",
+        "Tao"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "finish:null",
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -395283,12 +396601,12 @@
       "canonical": "estate"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -395350,11 +396668,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -396322,6 +397640,125 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-270979123431444",
+    "source": "danish",
+    "sourceProductId": "270979123431444",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-structure-3-bent-bulldog-9-mm-2",
+    "entityType": "offer",
+    "displayName": "Neerup, Structure 3, Bent Bulldog, 9 mm.",
+    "displayNameEn": "Neerup, Structure 3, Bent Bulldog, 9 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Structure 3, Bent Bulldog, 9 mm.",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Bulldog",
+      "shapeSlug": "bulldog",
+      "shapeZhName": "斗牛犬斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 193.75,
+      "rawText": "USD 193.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1414,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C070017-7248b312-4d1d-4578-9abf-9c67089e95a4.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C070017-7248b312-4d1d-4578-9abf-9c67089e95a4.JPG",
+        "https://dps-media.aperi.io/_C070018-2a8b96cf-528a-47e8-a781-abbf1594ad3e.JPG",
+        "https://dps-media.aperi.io/_C070019-2a2cee89-eb06-4667-906f-fa00bfa0b910.JPG",
+        "https://dps-media.aperi.io/_C070020-8f2a4b77-8dec-46d1-a98f-b1ce51b998fe.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 137,
+      "heightMm": 49,
+      "weightGrams": 79,
+      "chamberDepthMm": 38,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 52
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Structure 3, Bent Bulldog, 9 mm.",
+      "keywords": [
+        "n3867",
+        "全新未使用",
+        "Bulldog",
+        "斗牛犬斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
     }
   },
   {
