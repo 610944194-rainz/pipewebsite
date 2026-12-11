@@ -7422,12 +7422,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -7490,11 +7490,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -24968,12 +24968,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -25034,11 +25034,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -56064,12 +56064,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -56132,11 +56132,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -75878,12 +75878,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -75945,11 +75945,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -97636,12 +97636,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -97704,11 +97704,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -130480,12 +130480,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -130548,11 +130548,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -216219,12 +216219,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -216290,11 +216290,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -220117,12 +220117,12 @@
       "canonical": "estate"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -220183,11 +220183,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -307837,12 +307837,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
     },
     "price": {
       "currency": "USD",
@@ -307904,11 +307904,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -307958,12 +307958,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
     },
     "price": {
       "currency": "USD",
@@ -308025,11 +308025,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -354476,12 +354476,12 @@
       "canonical": "estate"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -354543,11 +354543,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -378861,6 +378861,128 @@
     }
   },
   {
+    "id": "danish-8687713842841",
+    "source": "danish",
+    "sourceProductId": "8687713842841",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/benni-joergensen-bent-brandy",
+    "entityType": "offer",
+    "displayName": "Benni Jørgensen, Bent Brandy",
+    "displayNameEn": "Benni Jørgensen, Bent Brandy",
+    "displayNameZh": null,
+    "rawTitle": "Benni Jørgensen, Bent Brandy",
+    "brand": {
+      "rawName": "Benni Jørgensen",
+      "canonicalName": "Benni Jørgensen",
+      "slug": "benni-jorgensen",
+      "zhName": "本尼·约根森",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Brandy",
+      "shapeSlug": "brandy",
+      "shapeZhName": "白兰地斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 1437.5,
+      "rawText": "USD 1437.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 10494,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C100023-277de3e7-5c8d-4d32-8195-eca12faa1aba.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C100023-277de3e7-5c8d-4d32-8195-eca12faa1aba.JPG",
+        "https://dps-media.aperi.io/_C100024-219a946b-f09c-4878-a625-c0eedb0012ae.JPG",
+        "https://dps-media.aperi.io/_C100025-6c4844ca-d363-4395-b78c-0bb9acf6e018.JPG",
+        "https://dps-media.aperi.io/_C100026-09d1fc5b-c338-44e2-a1fb-509e80249f8e.JPG",
+        "https://dps-media.aperi.io/_C100027-81cadcdb-4c57-425d-8d52-aa94b2e6b811.JPG",
+        "https://dps-media.aperi.io/_C100028-e2b2d6b0-8297-4f2d-a7ab-7ba236a5d339.JPG",
+        "https://dps-media.aperi.io/benni_bag-8bcfcac1-7395-437d-9ce4-c28f0648b945.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 137,
+      "heightMm": 45,
+      "weightGrams": 69,
+      "chamberDepthMm": 36,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 51
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Benni Jørgensen",
+      "title": "Benni Jørgensen, Bent Brandy",
+      "keywords": [
+        "benni109",
+        "全新未使用",
+        "Brandy",
+        "白兰地斗",
+        "Sandblast",
+        "喷砂",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Benni Jørgensen"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-10015409177791",
     "source": "danish",
     "sourceProductId": "10015409177791",
@@ -380350,12 +380472,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -380417,11 +380539,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -383120,12 +383242,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -383187,11 +383309,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -384035,6 +384157,128 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-78015574577299",
+    "source": "danish",
+    "sourceProductId": "78015574577299",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/benni-joergensen-bent-brandy-4",
+    "entityType": "offer",
+    "displayName": "Benni Jørgensen, Bent Brandy",
+    "displayNameEn": "Benni Jørgensen, Bent Brandy",
+    "displayNameZh": null,
+    "rawTitle": "Benni Jørgensen, Bent Brandy",
+    "brand": {
+      "rawName": "Benni Jørgensen",
+      "canonicalName": "Benni Jørgensen",
+      "slug": "benni-jorgensen",
+      "zhName": "本尼·约根森",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Brandy",
+      "shapeSlug": "brandy",
+      "shapeZhName": "白兰地斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "sold",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 1937.5,
+      "rawText": "USD 1937.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 14144,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C100048-88eccd5a-de0c-4e46-9ee7-04b26e9f3d19.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C100048-88eccd5a-de0c-4e46-9ee7-04b26e9f3d19.JPG",
+        "https://dps-media.aperi.io/_C100049-3221e342-4d64-4e4b-b3dd-e30a0aed9353.JPG",
+        "https://dps-media.aperi.io/_C100050-a111f95e-18ee-49b6-95ab-12b93c68daa7.JPG",
+        "https://dps-media.aperi.io/_C100051-22a1fc8b-37ea-46c0-bfcc-c25394e72762.JPG",
+        "https://dps-media.aperi.io/_C100052-c469baba-c47b-4470-892c-87158a381176.JPG",
+        "https://dps-media.aperi.io/_C100053-ef844bde-ba51-4293-ac87-d048e36f6441.JPG",
+        "https://dps-media.aperi.io/benni_bag-b7c6f02b-be1d-49e0-82f4-28badba4184b.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 138,
+      "heightMm": 49,
+      "weightGrams": 85,
+      "chamberDepthMm": 35,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 53
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Benni Jørgensen",
+      "title": "Benni Jørgensen, Bent Brandy",
+      "keywords": [
+        "benni113",
+        "全新未使用",
+        "Brandy",
+        "白兰地斗",
+        "Smooth",
+        "光面",
+        "Vulcanite",
+        "硫化橡胶",
+        "已售",
+        "Benni Jørgensen"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -386449,6 +386693,129 @@
     }
   },
   {
+    "id": "danish-112889282076266",
+    "source": "danish",
+    "sourceProductId": "112889282076266",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/benni-joergensen-bent-brandy-swan",
+    "entityType": "offer",
+    "displayName": "Benni Jørgensen, Bent Brandy, SWAN",
+    "displayNameEn": "Benni Jørgensen, Bent Brandy, SWAN",
+    "displayNameZh": null,
+    "rawTitle": "Benni Jørgensen, Bent Brandy, SWAN",
+    "brand": {
+      "rawName": "Benni Jørgensen",
+      "canonicalName": "Benni Jørgensen",
+      "slug": "benni-jorgensen",
+      "zhName": "本尼·约根森",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Brandy",
+      "shapeSlug": "brandy",
+      "shapeZhName": "白兰地斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "sold",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 1625,
+      "rawText": "USD 1625.00",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 11863,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C100035-c8e9365c-6e63-4b8e-9f28-e19b18d6036f.jpg",
+      "gallery": [
+        "https://dps-media.aperi.io/_C100035-c8e9365c-6e63-4b8e-9f28-e19b18d6036f.jpg",
+        "https://dps-media.aperi.io/_C100036-f92d67da-e67b-47bd-8b5c-2c08dc10f5f4.JPG",
+        "https://dps-media.aperi.io/_C100037-2c08b121-fab5-4f6e-9916-21093f66be1a.jpg",
+        "https://dps-media.aperi.io/_C100038-c6f646da-ce1c-490b-837a-999597a48ae9.jpg",
+        "https://dps-media.aperi.io/_C100039-e1287610-2a8f-4520-b854-d83675fcd8ae.jpg",
+        "https://dps-media.aperi.io/_C100040-7c845f0f-c1cf-4e44-ac28-8f89c6c2020d.jpg",
+        "https://dps-media.aperi.io/_C100041-5aa14367-d692-4fd0-8ebc-0cda6bc0df3e.jpg",
+        "https://dps-media.aperi.io/benni_bag-836eba08-8f63-4537-8d4b-bf13a203580f.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 133,
+      "heightMm": 48,
+      "weightGrams": 79,
+      "chamberDepthMm": 37,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 51
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Benni Jørgensen",
+      "title": "Benni Jørgensen, Bent Brandy, SWAN",
+      "keywords": [
+        "benni111",
+        "全新未使用",
+        "Brandy",
+        "白兰地斗",
+        "Sandblast",
+        "喷砂",
+        "Vulcanite",
+        "硫化橡胶",
+        "已售",
+        "Benni Jørgensen"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
     "id": "danish-116913289447093",
     "source": "danish",
     "sourceProductId": "116913289447093",
@@ -388710,6 +389077,128 @@
         "亚克力",
         "可购买",
         "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-146062566829211",
+    "source": "danish",
+    "sourceProductId": "146062566829211",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/benni-joergensen-bent-brandy-2",
+    "entityType": "offer",
+    "displayName": "Benni Jørgensen, Bent Brandy",
+    "displayNameEn": "Benni Jørgensen, Bent Brandy",
+    "displayNameZh": null,
+    "rawTitle": "Benni Jørgensen, Bent Brandy",
+    "brand": {
+      "rawName": "Benni Jørgensen",
+      "canonicalName": "Benni Jørgensen",
+      "slug": "benni-jorgensen",
+      "zhName": "本尼·约根森",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Brandy",
+      "shapeSlug": "brandy",
+      "shapeZhName": "白兰地斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 1437.5,
+      "rawText": "USD 1437.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 10494,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C100029-baa75371-391c-4ef8-9802-76b5b84d8d3b.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C100029-baa75371-391c-4ef8-9802-76b5b84d8d3b.JPG",
+        "https://dps-media.aperi.io/_C100030-5d2b4099-6095-4d69-91cf-903a4f0f97ca.JPG",
+        "https://dps-media.aperi.io/_C100031-d2fc1075-27a1-4cef-ac31-771f5e9f9eb3.JPG",
+        "https://dps-media.aperi.io/_C100032-5b5f1455-ead3-47fb-ba2c-94b42fc1173f.JPG",
+        "https://dps-media.aperi.io/_C100033-d885a53c-92dd-4457-aa4c-5f5d25731231.JPG",
+        "https://dps-media.aperi.io/_C100034-b9daba2c-d149-45d2-b34b-b569f11b1d7d.JPG",
+        "https://dps-media.aperi.io/benni_bag-3fd735c8-1f95-4586-8fc0-37ca0e1e4b5d.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 129,
+      "heightMm": 47,
+      "weightGrams": 53,
+      "chamberDepthMm": 40,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 43
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Benni Jørgensen",
+      "title": "Benni Jørgensen, Bent Brandy",
+      "keywords": [
+        "benni110",
+        "全新未使用",
+        "Brandy",
+        "白兰地斗",
+        "Sandblast",
+        "喷砂",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Benni Jørgensen"
       ]
     },
     "integration": {
@@ -391383,6 +391872,250 @@
     }
   },
   {
+    "id": "danish-184891577238557",
+    "source": "danish",
+    "sourceProductId": "184891577238557",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/benni-joergensen-bent-brandy-6",
+    "entityType": "offer",
+    "displayName": "Benni Jørgensen, Bent Brandy",
+    "displayNameEn": "Benni Jørgensen, Bent Brandy",
+    "displayNameZh": null,
+    "rawTitle": "Benni Jørgensen, Bent Brandy",
+    "brand": {
+      "rawName": "Benni Jørgensen",
+      "canonicalName": "Benni Jørgensen",
+      "slug": "benni-jorgensen",
+      "zhName": "本尼·约根森",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Brandy",
+      "shapeSlug": "brandy",
+      "shapeZhName": "白兰地斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 2437.5,
+      "rawText": "USD 2437.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 17794,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C100060-3cde1eca-97a2-4316-bd8d-4e6617bfe5f7.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C100060-3cde1eca-97a2-4316-bd8d-4e6617bfe5f7.JPG",
+        "https://dps-media.aperi.io/_C100061-d3928683-7897-47ac-b4b1-478ceba2fc4d.JPG",
+        "https://dps-media.aperi.io/_C100062-30dc518a-c011-44c2-9174-8cf02a345cc7.JPG",
+        "https://dps-media.aperi.io/_C100063-349e4b1e-4a34-4674-a22b-eedb4f46b9a1.JPG",
+        "https://dps-media.aperi.io/_C100064-5f820289-b0e5-4b95-8af9-417a2dbb8803.JPG",
+        "https://dps-media.aperi.io/_C100065-330892f7-9f67-4fd6-8ad3-fc8838b39802.JPG",
+        "https://dps-media.aperi.io/benni_bag-6fd70a04-896d-4ed6-aed3-d0e947c6ef48.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 133,
+      "heightMm": 46,
+      "weightGrams": 68,
+      "chamberDepthMm": 33,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 48
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Benni Jørgensen",
+      "title": "Benni Jørgensen, Bent Brandy",
+      "keywords": [
+        "benni115",
+        "全新未使用",
+        "Brandy",
+        "白兰地斗",
+        "Smooth",
+        "光面",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Benni Jørgensen"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-188965574691433",
+    "source": "danish",
+    "sourceProductId": "188965574691433",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/benni-joergensen-bent-brandy-3",
+    "entityType": "offer",
+    "displayName": "Benni Jørgensen, Bent Brandy",
+    "displayNameEn": "Benni Jørgensen, Bent Brandy",
+    "displayNameZh": null,
+    "rawTitle": "Benni Jørgensen, Bent Brandy",
+    "brand": {
+      "rawName": "Benni Jørgensen",
+      "canonicalName": "Benni Jørgensen",
+      "slug": "benni-jorgensen",
+      "zhName": "本尼·约根森",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Brandy",
+      "shapeSlug": "brandy",
+      "shapeZhName": "白兰地斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 1687.5,
+      "rawText": "USD 1687.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 12319,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C100042-947df10e-fba6-49d9-a897-222151f10092.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C100042-947df10e-fba6-49d9-a897-222151f10092.JPG",
+        "https://dps-media.aperi.io/_C100043-aa94a4d0-e726-481e-999b-3bde683dd49a.JPG",
+        "https://dps-media.aperi.io/_C100044-8bf7d408-8607-44ee-b73c-62eb874ad495.JPG",
+        "https://dps-media.aperi.io/_C100045-c1ec2441-650c-4001-a5be-7ae7c41209bc.JPG",
+        "https://dps-media.aperi.io/_C100046-d4f7ba25-7704-43a3-b042-00d2dca6d76d.JPG",
+        "https://dps-media.aperi.io/_C100047-390af998-6522-4bdf-83f2-bf1023391795.JPG",
+        "https://dps-media.aperi.io/benni_bag-4e1b3042-683d-4490-9fe2-a0bed015e68f.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 132,
+      "heightMm": 51,
+      "weightGrams": 68,
+      "chamberDepthMm": 37,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 46
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Benni Jørgensen",
+      "title": "Benni Jørgensen, Bent Brandy",
+      "keywords": [
+        "benni112",
+        "全新未使用",
+        "Brandy",
+        "白兰地斗",
+        "Smooth",
+        "光面",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Benni Jørgensen"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-189002842593979",
     "source": "danish",
     "sourceProductId": "189002842593979",
@@ -391549,12 +392282,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -391616,11 +392349,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -391848,6 +392581,126 @@
       "legacyMissingFields": [],
       "adapterWarnings": [
         "finish:null",
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-195113066105276",
+    "source": "danish",
+    "sourceProductId": "195113066105276",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-structure-4-bent-bulldog",
+    "entityType": "offer",
+    "displayName": "Neerup, Structure 4, Bent Bulldog",
+    "displayNameEn": "Neerup, Structure 4, Bent Bulldog",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Structure 4, Bent Bulldog",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Bulldog",
+      "shapeSlug": "bulldog",
+      "shapeZhName": "斗牛犬斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 221.87,
+      "rawText": "USD 221.87",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1620,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C100002-df069233-cf35-409b-9ee3-bdae20c70496.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C100002-df069233-cf35-409b-9ee3-bdae20c70496.JPG",
+        "https://dps-media.aperi.io/_C100003-f983d8ec-98a7-4ab8-9b57-0884b345997c.JPG",
+        "https://dps-media.aperi.io/_C100004-838febee-5189-42f2-ba35-094d3b74fdf4.JPG",
+        "https://dps-media.aperi.io/_C100005-18945929-2d9f-45ff-9710-c1046e00a948.JPG",
+        "https://dps-media.aperi.io/_C100006-7acf3057-fc55-40b1-8bcd-b68fc48d87ad.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 142,
+      "heightMm": 50,
+      "weightGrams": 73,
+      "chamberDepthMm": 38,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 52
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Structure 4, Bent Bulldog",
+      "keywords": [
+        "n3875",
+        "全新未使用",
+        "Bulldog",
+        "斗牛犬斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
         "bowlMaterial:null"
       ]
     },
@@ -396313,6 +397166,128 @@
     }
   },
   {
+    "id": "danish-252983570858672",
+    "source": "danish",
+    "sourceProductId": "252983570858672",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/benni-joergensen-bent-brandy-5",
+    "entityType": "offer",
+    "displayName": "Benni Jørgensen, Bent Brandy",
+    "displayNameEn": "Benni Jørgensen, Bent Brandy",
+    "displayNameZh": null,
+    "rawTitle": "Benni Jørgensen, Bent Brandy",
+    "brand": {
+      "rawName": "Benni Jørgensen",
+      "canonicalName": "Benni Jørgensen",
+      "slug": "benni-jorgensen",
+      "zhName": "本尼·约根森",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Brandy",
+      "shapeSlug": "brandy",
+      "shapeZhName": "白兰地斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 2187.5,
+      "rawText": "USD 2187.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 15969,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C100054-3960a472-2c8e-4a28-8ff9-68f0319ded7f.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C100054-3960a472-2c8e-4a28-8ff9-68f0319ded7f.JPG",
+        "https://dps-media.aperi.io/_C100055-2ba2565c-0363-47e8-afa5-0c8717b9645b.JPG",
+        "https://dps-media.aperi.io/_C100056-507678e9-0bfb-4796-804a-472257ef34e8.JPG",
+        "https://dps-media.aperi.io/_C100057-a723daa9-4d14-4024-a90b-f6d59dcb0d2b.JPG",
+        "https://dps-media.aperi.io/_C100058-5f8cfbfe-6e14-49b8-9092-ea73e07e17be.JPG",
+        "https://dps-media.aperi.io/_C100059-52c8c91b-b0b1-4ed3-b24e-090636479fb9.JPG",
+        "https://dps-media.aperi.io/benni_bag-6e22e542-a7af-44e6-838a-a8fda3b53bc5.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 129,
+      "heightMm": 40,
+      "weightGrams": 60,
+      "chamberDepthMm": 35,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 44
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Benni Jørgensen",
+      "title": "Benni Jørgensen, Bent Brandy",
+      "keywords": [
+        "benni114",
+        "全新未使用",
+        "Brandy",
+        "白兰地斗",
+        "Smooth",
+        "光面",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Benni Jørgensen"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-253711940109521",
     "source": "danish",
     "sourceProductId": "253711940109521",
@@ -397085,12 +398060,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -397151,11 +398126,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -397324,12 +398299,12 @@
       "canonical": "estate"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -397392,11 +398367,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
