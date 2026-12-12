@@ -2226178,122 +2226178,6 @@
     }
   },
   {
-    "id": "gqtobaccos-13882",
-    "source": "gqtobaccos",
-    "sourceProductId": "13882",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/missouri-meerschaum-washington-rob-roy-straight/",
-    "entityType": "offer",
-    "displayName": "Missouri Meerschaum - Washington Rob Roy (Straight)",
-    "displayNameEn": "Missouri Meerschaum - Washington Rob Roy (Straight)",
-    "displayNameZh": null,
-    "rawTitle": "Missouri Meerschaum - Washington Rob Roy (Straight)",
-    "brand": {
-      "rawName": "MM Corn Cobs",
-      "canonicalName": "MM Corn Cobs",
-      "slug": "mm-corn-cobs",
-      "zhName": null,
-      "country": null,
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": "Rob Roy",
-      "shapeSlug": "rob-roy",
-      "shapeZhName": null,
-      "finish": "Smooth",
-      "finishSlug": "smooth",
-      "finishZhName": "光面",
-      "bowlMaterial": "Corn Cob",
-      "bowlMaterialSlug": "corn-cob",
-      "bowlMaterialZhName": "玉米芯",
-      "stemMaterial": "Tapered with Fishtail (Plastic)",
-      "stemMaterialSlug": "tapered-with-fishtail-plastic",
-      "stemMaterialZhName": null,
-      "filter": "None",
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": true,
-        "finish": true,
-        "bowlMaterial": true,
-        "stemMaterial": true,
-        "filter": true
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 9.99,
-      "rawText": "GBP 9.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/13882/67242/IMG_4829__89255__04634__03830.1728566889.JPG?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/13882/67242/IMG_4829__89255__04634__03830.1728566889.JPG?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/13882/67242/IMG_4829__89255__04634__03830.1728566889.JPG?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/13882/67243/IMG_4830__84724__22589__33424.1728566889.JPG?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/13882/67244/IMG_4831__75978__02134__83651.1728566889.JPG?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/13882/67245/IMG_4832__08668__82915__64812.1728566889.JPG?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 152,
-      "heightMm": 44,
-      "weightGrams": 41,
-      "chamberDepthMm": 32,
-      "chamberDiameterMm": 19,
-      "outsideDiameterMm": 39
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "MM Corn Cobs",
-      "title": "Missouri Meerschaum - Washington Rob Roy (Straight)",
-      "keywords": [
-        "The Washington series brings the classic Legend shapes finished in the clear lacquer found on higher graded corn cobs. The Rob Roy shape features a wider and more rounded bowl, which tapers off towards the base, resulting in an almost strawberry or acorn to the bowl. The corn cob is filled with plaster and sprayed with a clear lacquer and given a putty base. Fitted with a black 6mm (Medico) filter stem. Uses the 6mm Medico filter and can be smoked without (more common than with) Corn cobs have a slightly bad reputation, they are seen as the disposable pipe. A cheap alternative to briar and therefore inferior too, but thats not fair at all. The Missouri Meerschaum pipes are made by hand, using specifically bread corn. The porous husk allows for a dryer smoke, absorbing the moisture and like Clay & Meerschaum smokes very cool. Unlike Briar and other wooden pipes, a carbon cake is not required. The first few smokes have a sweet, nutty taste but after that the pipe holds no background flavours and always gives a pure taste to the tobacco. Many blenders (our self's included) use Missouri Meerschaum Corn Cob pipes to sample blends, for the neutral taste. Read our Interview with Bob \"Knightdor\" Carter (MM Corn Cob Advocate) Pipe Details Pipe Material : Corn Cob Shape : Rob Roy Finish : Smooth Colour : Natural Mouthpiece : Tapered with Fishtail (Plastic) Filter : None Dimensions Pipe Length : 152mm Pipe Height : 44mm Pipe Width : 39mm Chamber Width : 19mm Chamber Depth : 32mm Weight : 41grams *All Missouri Meerschaum Pipes are made by hand and differ in size slightly and weight.",
-        "Corn Cob",
-        "Rob Roy",
-        "Smooth",
-        "Tapered with Fishtail (Plastic)",
-        "None"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
     "id": "gqtobaccos-13883",
     "source": "gqtobaccos",
     "sourceProductId": "13883",
@@ -2226919,11 +2226803,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2226982,7 +2226866,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2235266,11 +2235150,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2235324,7 +2235208,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2243777,8 +2243661,8 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": false,
       "publicIndexEligible": false,
       "publiclySellable": false,
@@ -2245277,118 +2245161,6 @@
       "listingEligible": true,
       "publicIndexEligible": true,
       "publiclySellable": true,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
-    "id": "gqtobaccos-25827",
-    "source": "gqtobaccos",
-    "sourceProductId": "25827",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/northern-briars-bruyere-regal-gr4-rhodesian-pipe/",
-    "entityType": "offer",
-    "displayName": "Northern Briars - Bruyere Regal (Gr4) - Rhodesian Pipe",
-    "displayNameEn": "Northern Briars - Bruyere Regal (Gr4) - Rhodesian Pipe",
-    "displayNameZh": null,
-    "rawTitle": "Northern Briars - Bruyere Regal (Gr4) - Rhodesian Pipe",
-    "brand": {
-      "rawName": "Northern Briars",
-      "canonicalName": "Northern Briars",
-      "slug": "northern-briars",
-      "zhName": null,
-      "country": null,
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": null,
-      "shapeSlug": null,
-      "shapeZhName": null,
-      "finish": null,
-      "finishSlug": null,
-      "finishZhName": null,
-      "bowlMaterial": "Briar",
-      "bowlMaterialSlug": "briar",
-      "bowlMaterialZhName": "石楠木",
-      "stemMaterial": "Vuclanite (Fishtail)",
-      "stemMaterialSlug": "vuclanite-fishtail",
-      "stemMaterialZhName": null,
-      "filter": "None",
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": false,
-        "finish": false,
-        "bowlMaterial": true,
-        "stemMaterial": true,
-        "filter": true
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 172.99,
-      "rawText": "GBP 172.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25827/91405/sjdghousdgsg__26846.1792158063.jpg?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25827/91405/sjdghousdgsg__26846.1792158063.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/25827/91405/sjdghousdgsg__26846.1792158063.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25827/91404/ibjdgoireg__22399.1792158063.jpg?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 150,
-      "heightMm": 41,
-      "weightGrams": 70,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": 20,
-      "outsideDiameterMm": 49
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "Northern Briars",
-      "title": "Northern Briars - Bruyere Regal (Gr4) - Rhodesian Pipe",
-      "keywords": [
-        "Every Northern Briar's pipe is made by hand on a 70 foot traditional British narrow boat. Originally these boats transported Coal, Lumber and other materials / products around the UK. Now converted with a very small work shop, Ian works and lives on board. Ever pipe Ian creates is based in the grain, shape and size of the briar, giving each pipe its own unique quality. Ian is a third generation pipe maker and been involved in pipe making since he was young boy. Like all family business, Ian started off polishing and worked his way up, over the years he was taught silversmithing from his grandfather and stem production by his father. Before his father stopped making pipes, Ian's main role was repairs and stem manufacture. Now Northern Briar's are one of the biggest selling Artisan pips produced in the UK, with many going around the world. With his history and attention to detail Northern Briar pipes offer the smoker the chance to own a piece of classic English manufacture, without the production line attitude found with the remaining UK factories. Ever pipe is made form Mediterranean briar and using German rods for Vulcanite & acrylic stems. This pipes comes in a leather pipe bag and gilted/maroon box. Due to the nature of these pipe, we only have the model shown/described on this page, once its gone, its gone. Pipe Details Pipe Material : Briar Colour : Brown Mouthpiece : Vuclanite (Fishtail) Filter : None Dimensions Pipe Length : 150mm Bowl Height : 41 mm Pipe Width :49 mm Chamber Width : 20mm Pipe Weight : 70 grams",
-        "Briar",
-        "Vuclanite (Fishtail)",
-        "None"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
