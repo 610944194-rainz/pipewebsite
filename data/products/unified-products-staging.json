@@ -72707,12 +72707,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -72775,11 +72775,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -133020,12 +133020,12 @@
       "canonical": "estate"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -133088,11 +133088,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -146821,12 +146821,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
     },
     "price": {
       "currency": "USD",
@@ -146889,11 +146889,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -146943,12 +146943,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -147011,11 +147011,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -277258,12 +277258,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
     },
     "price": {
       "currency": "USD",
@@ -277325,11 +277325,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -332241,12 +332241,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -332309,11 +332309,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -348858,12 +348858,12 @@
       "canonical": "estate"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -348923,11 +348923,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -380062,6 +380062,127 @@
     }
   },
   {
+    "id": "danish-22806503971689",
+    "source": "danish",
+    "sourceProductId": "22806503971689",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/castello-castello-petit-billard-kk",
+    "entityType": "offer",
+    "displayName": "Castello, Castello, Petit Billard, KK",
+    "displayNameEn": "Castello, Castello, Petit Billard, KK",
+    "displayNameZh": null,
+    "rawTitle": "Castello, Castello, Petit Billard, KK",
+    "brand": {
+      "rawName": "Castello Pipes",
+      "canonicalName": "Castello Pipes",
+      "slug": "castello-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 531.25,
+      "rawText": "USD 531.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 3878,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C120139-3f4605c5-59b9-44c8-8955-b24ea084629f.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C120139-3f4605c5-59b9-44c8-8955-b24ea084629f.JPG",
+        "https://dps-media.aperi.io/_C120140-0b488315-9581-4e99-968a-3b5d3a70846c.JPG",
+        "https://dps-media.aperi.io/_C120141-0764db67-9c2a-4d53-8a0c-3b86fa3b855c.JPG",
+        "https://dps-media.aperi.io/_C120142-54b29394-497f-43d3-a440-24cb77263b4c.JPG",
+        "https://dps-media.aperi.io/_C120143-14c9046f-6a7f-434b-807f-28c0d02828f4.JPG",
+        "https://dps-media.aperi.io/_C120144-8ef59aae-1e0f-47aa-9be3-51ac0144a88b.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 127,
+      "heightMm": 39,
+      "weightGrams": 24,
+      "chamberDepthMm": 30,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 29.8
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Castello Pipes",
+      "title": "Castello, Castello, Petit Billard, KK",
+      "keywords": [
+        "cas1180",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Castello Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-22860805748452",
     "source": "danish",
     "sourceProductId": "22860805748452",
@@ -381987,6 +382108,127 @@
     }
   },
   {
+    "id": "danish-46006471490873",
+    "source": "danish",
+    "sourceProductId": "46006471490873",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/castello-collection-half-bent-apple-w-ring-kk",
+    "entityType": "offer",
+    "displayName": "Castello, Collection, Half Bent Apple w. ring, KK",
+    "displayNameEn": "Castello, Collection, Half Bent Apple w. ring, KK",
+    "displayNameZh": null,
+    "rawTitle": "Castello, Collection, Half Bent Apple w. ring, KK",
+    "brand": {
+      "rawName": "Castello Pipes",
+      "canonicalName": "Castello Pipes",
+      "slug": "castello-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Apple",
+      "shapeSlug": "apple",
+      "shapeZhName": "苹果斗",
+      "finish": "Rusticated",
+      "finishSlug": "rusticated",
+      "finishZhName": "锈刻",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 800,
+      "rawText": "USD 800.00",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 5840,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C120121-e828dceb-b993-4b61-9284-711a5a03b08d.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C120121-e828dceb-b993-4b61-9284-711a5a03b08d.JPG",
+        "https://dps-media.aperi.io/_C120122-c9f681f5-59fe-48d5-ba84-78b4cb31cdd3.JPG",
+        "https://dps-media.aperi.io/_C120123-cc3173b4-edaa-41fc-80f9-ddabe2e70f29.JPG",
+        "https://dps-media.aperi.io/_C120124-99f6dbe3-0666-46c2-b01a-6da5b031c126.JPG",
+        "https://dps-media.aperi.io/_C120125-196ff723-cbe8-4541-9e2a-5c963ba76ccc.JPG",
+        "https://dps-media.aperi.io/_C120126-49830fec-f9f4-4b0f-a0ee-389d64b9e40a.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 138,
+      "heightMm": 44,
+      "weightGrams": 53,
+      "chamberDepthMm": 33,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 45
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Castello Pipes",
+      "title": "Castello, Collection, Half Bent Apple w. ring, KK",
+      "keywords": [
+        "cas1177",
+        "全新未使用",
+        "Apple",
+        "苹果斗",
+        "Rusticated",
+        "锈刻",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Castello Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-46751230409212",
     "source": "danish",
     "sourceProductId": "46751230409212",
@@ -383771,6 +384013,126 @@
         "亚克力",
         "可购买",
         "GBP Pipes, George Boyadjiev"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-65949806625811",
+    "source": "danish",
+    "sourceProductId": "65949806625811",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/castello-castello-opera-kk",
+    "entityType": "offer",
+    "displayName": "Castello, Castello, Opera, KK",
+    "displayNameEn": "Castello, Castello, Opera, KK",
+    "displayNameZh": null,
+    "rawTitle": "Castello, Castello, Opera, KK",
+    "brand": {
+      "rawName": "Castello Pipes",
+      "canonicalName": "Castello Pipes",
+      "slug": "castello-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Opera",
+      "shapeSlug": "opera",
+      "shapeZhName": null,
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 531.25,
+      "rawText": "USD 531.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 3878,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C120133-a6fda404-9acc-4842-98d1-d3d6413becff.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C120133-a6fda404-9acc-4842-98d1-d3d6413becff.JPG",
+        "https://dps-media.aperi.io/_C120134-7fbb2dd4-bc21-4741-bf7c-b42db50895b8.JPG",
+        "https://dps-media.aperi.io/_C120135-fe98e958-b86c-41b0-a1ee-81382204e58a.JPG",
+        "https://dps-media.aperi.io/_C120136-67030a79-1dca-48a2-8896-e9cf2af712c1.JPG",
+        "https://dps-media.aperi.io/_C120137-2f4a0931-8fa2-450a-8c8e-ea607c8b9220.JPG",
+        "https://dps-media.aperi.io/_C120138-97ae3c7f-0637-44d6-b3f9-d5e50fafc7d6.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 121,
+      "heightMm": 44,
+      "weightGrams": 41,
+      "chamberDepthMm": 33,
+      "chamberDiameterMm": 18.8,
+      "outsideDiameterMm": 35.6
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Castello Pipes",
+      "title": "Castello, Castello, Opera, KK",
+      "keywords": [
+        "cas1179",
+        "全新未使用",
+        "Opera",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Castello Pipes"
       ]
     },
     "integration": {
@@ -387648,6 +388010,127 @@
     }
   },
   {
+    "id": "danish-109774656767632",
+    "source": "danish",
+    "sourceProductId": "109774656767632",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/castello-castello-poker-sitter-4k",
+    "entityType": "offer",
+    "displayName": "Castello, Castello, Poker Sitter, 4K",
+    "displayNameEn": "Castello, Castello, Poker Sitter, 4K",
+    "displayNameZh": null,
+    "rawTitle": "Castello, Castello, Poker Sitter, 4K",
+    "brand": {
+      "rawName": "Castello Pipes",
+      "canonicalName": "Castello Pipes",
+      "slug": "castello-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Poker",
+      "shapeSlug": "poker",
+      "shapeZhName": "扑克斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 600,
+      "rawText": "USD 600.00",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 4380,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C120151-0317db59-b3ba-4b44-8449-bc95b3ed2b88.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C120151-0317db59-b3ba-4b44-8449-bc95b3ed2b88.JPG",
+        "https://dps-media.aperi.io/_C120152-97de6d0b-20c1-4fda-ae9b-eb37a05cb84d.JPG",
+        "https://dps-media.aperi.io/_C120153-e3d10aba-e8ae-4401-b1e4-96cd8361b25d.JPG",
+        "https://dps-media.aperi.io/_C120154-f37dd037-b6d9-4152-b52d-06684f71a0b3.JPG",
+        "https://dps-media.aperi.io/_C120155-9c87c2ac-fce6-4a5b-84e7-84e94609f020.JPG",
+        "https://dps-media.aperi.io/_C120156-a1ff627f-e785-4ebf-bfe4-257e3ff2877d.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 143,
+      "heightMm": 53,
+      "weightGrams": 47,
+      "chamberDepthMm": 39,
+      "chamberDiameterMm": 18.7,
+      "outsideDiameterMm": 36
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Castello Pipes",
+      "title": "Castello, Castello, Poker Sitter, 4K",
+      "keywords": [
+        "cas1182",
+        "全新未使用",
+        "Poker",
+        "扑克斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Castello Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-110025288564981",
     "source": "danish",
     "sourceProductId": "110025288564981",
@@ -387694,12 +388177,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -387760,11 +388243,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -391019,6 +391502,127 @@
     }
   },
   {
+    "id": "danish-145737618532303",
+    "source": "danish",
+    "sourceProductId": "145737618532303",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-structure-5-bent-bulldog",
+    "entityType": "offer",
+    "displayName": "Neerup, Structure 5, Bent Bulldog",
+    "displayNameEn": "Neerup, Structure 5, Bent Bulldog",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Structure 5, Bent Bulldog",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Bulldog",
+      "shapeSlug": "bulldog",
+      "shapeZhName": "斗牛犬斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 236.87,
+      "rawText": "USD 236.87",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1729,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C100007-403af72e-9525-4f86-9bcb-98158b0534d2.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C100007-403af72e-9525-4f86-9bcb-98158b0534d2.JPG",
+        "https://dps-media.aperi.io/_C100008-fcb8356f-ba3a-47d0-9a41-6d7104561a44.JPG",
+        "https://dps-media.aperi.io/_C100009-a48d1e3c-0a8f-43a5-9128-1579e5c954f4.JPG",
+        "https://dps-media.aperi.io/_C100010-1abb1bc8-edb2-4ae9-a563-40cc2fa88c85.JPG",
+        "https://dps-media.aperi.io/_C100011-631e4b3b-e7f1-450e-9658-fa4ea9205323.JPG",
+        "https://dps-media.aperi.io/_C100012-94335aa9-485b-476f-bc84-37936378b1df.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 138,
+      "heightMm": 48,
+      "weightGrams": 73,
+      "chamberDepthMm": 38,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 51
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Structure 5, Bent Bulldog",
+      "keywords": [
+        "n3876",
+        "全新未使用",
+        "Bulldog",
+        "斗牛犬斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-146062566829211",
     "source": "danish",
     "sourceProductId": "146062566829211",
@@ -393357,12 +393961,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -393425,11 +394029,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -394806,12 +395410,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -394873,11 +395477,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -397629,6 +398233,127 @@
       "adapterWarnings": [
         "bowlMaterial:null"
       ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-230207793366152",
+    "source": "danish",
+    "sourceProductId": "230207793366152",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/castello-castello-full-bent-apple-w-ring-4k",
+    "entityType": "offer",
+    "displayName": "Castello, Castello, Full Bent Apple w. ring, 4K",
+    "displayNameEn": "Castello, Castello, Full Bent Apple w. ring, 4K",
+    "displayNameZh": null,
+    "rawTitle": "Castello, Castello, Full Bent Apple w. ring, 4K",
+    "brand": {
+      "rawName": "Castello Pipes",
+      "canonicalName": "Castello Pipes",
+      "slug": "castello-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Apple",
+      "shapeSlug": "apple",
+      "shapeZhName": "苹果斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 712.5,
+      "rawText": "USD 712.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 5201,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C120115-d019e521-29ca-48f1-8472-1d20060dd5ce.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C120115-d019e521-29ca-48f1-8472-1d20060dd5ce.JPG",
+        "https://dps-media.aperi.io/_C120116-1ca81420-85b2-480c-8ed5-defb6e42e976.JPG",
+        "https://dps-media.aperi.io/_C120117-27bc6b77-27d5-4d3c-adfd-13eff765db7d.JPG",
+        "https://dps-media.aperi.io/_C120118-fbb20cd8-b9bc-4309-ad99-3b9caea8b16e.JPG",
+        "https://dps-media.aperi.io/_C120119-fe8b1137-86a2-4c67-847c-83e4c2578eae.JPG",
+        "https://dps-media.aperi.io/_C120120-68b2a7ae-ef8c-4a82-b8bc-6312a34a176f.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 110,
+      "heightMm": 39,
+      "weightGrams": 38,
+      "chamberDepthMm": 31,
+      "chamberDiameterMm": 17.4,
+      "outsideDiameterMm": 40
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Castello Pipes",
+      "title": "Castello, Castello, Full Bent Apple w. ring, 4K",
+      "keywords": [
+        "cas1176",
+        "全新未使用",
+        "Apple",
+        "苹果斗",
+        "Smooth",
+        "光面",
+        "Briar",
+        "石楠木",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Castello Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
     },
     "publication": {
       "status": "eligible",
@@ -401500,6 +402225,127 @@
     }
   },
   {
+    "id": "danish-266660533551155",
+    "source": "danish",
+    "sourceProductId": "266660533551155",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/castello-castello-canadian-style-w-raw-top-4k",
+    "entityType": "offer",
+    "displayName": "Castello, Castello, Canadian Style w. raw top, 4K",
+    "displayNameEn": "Castello, Castello, Canadian Style w. raw top, 4K",
+    "displayNameZh": null,
+    "rawTitle": "Castello, Castello, Canadian Style w. raw top, 4K",
+    "brand": {
+      "rawName": "Castello Pipes",
+      "canonicalName": "Castello Pipes",
+      "slug": "castello-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 600,
+      "rawText": "USD 600.00",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 4380,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C120145-b825f22e-1478-4d65-8604-ce8435c87657.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C120145-b825f22e-1478-4d65-8604-ce8435c87657.JPG",
+        "https://dps-media.aperi.io/_C120146-ebf890fe-c1ec-4176-b65a-3ebe40271bf6.JPG",
+        "https://dps-media.aperi.io/_C120147-01e67d02-f2a7-4f4e-b7bd-752860b24bd8.JPG",
+        "https://dps-media.aperi.io/_C120148-8a50e16a-de22-4e31-8324-7e98ff249c73.JPG",
+        "https://dps-media.aperi.io/_C120149-d8b5b06e-56f5-4598-8ab3-5a1c37fb7b30.JPG",
+        "https://dps-media.aperi.io/_C120150-a00cfbe2-891d-4442-9f65-5b7b954e5a3b.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 134,
+      "heightMm": 51,
+      "weightGrams": 61,
+      "chamberDepthMm": 44,
+      "chamberDiameterMm": 20.5,
+      "outsideDiameterMm": 41
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Castello Pipes",
+      "title": "Castello, Castello, Canadian Style w. raw top, 4K",
+      "keywords": [
+        "cas1181",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Smooth",
+        "光面",
+        "Briar",
+        "石楠木",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Castello Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-268222177012967",
     "source": "danish",
     "sourceProductId": "268222177012967",
@@ -402090,6 +402936,127 @@
       "adapterWarnings": [
         "bowlMaterial:null"
       ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-273188007218031",
+    "source": "danish",
+    "sourceProductId": "273188007218031",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/castello-castello-stubby-chubby-billard-4k",
+    "entityType": "offer",
+    "displayName": "Castello, Castello, Stubby Chubby Billard, KK",
+    "displayNameEn": "Castello, Castello, Stubby Chubby Billard, KK",
+    "displayNameZh": null,
+    "rawTitle": "Castello, Castello, Stubby Chubby Billard, KK",
+    "brand": {
+      "rawName": "Castello Pipes",
+      "canonicalName": "Castello Pipes",
+      "slug": "castello-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Apple",
+      "shapeSlug": "apple",
+      "shapeZhName": "苹果斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 531.25,
+      "rawText": "USD 531.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 3878,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C120127-742c6afa-08d1-496b-973e-b53c45c19b33.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C120127-742c6afa-08d1-496b-973e-b53c45c19b33.JPG",
+        "https://dps-media.aperi.io/_C120128-8ecf2f0a-0fec-4ad9-a764-c8d36529bd4d.JPG",
+        "https://dps-media.aperi.io/_C120129-c4f47607-acbd-4c0a-b4c1-2b8dc4457eb5.JPG",
+        "https://dps-media.aperi.io/_C120130-ef8ffed1-b6fd-4bbe-b46f-2afa485a8687.JPG",
+        "https://dps-media.aperi.io/_C120131-ff33d72e-e231-453e-96da-4038ad254a8f.JPG",
+        "https://dps-media.aperi.io/_C120132-6b895c15-73d6-436c-bb24-f704fdd24f8b.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 116,
+      "heightMm": 48,
+      "weightGrams": 56,
+      "chamberDepthMm": 37,
+      "chamberDiameterMm": 19.4,
+      "outsideDiameterMm": 41
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Castello Pipes",
+      "title": "Castello, Castello, Stubby Chubby Billard, KK",
+      "keywords": [
+        "cas1178",
+        "全新未使用",
+        "Apple",
+        "苹果斗",
+        "Smooth",
+        "光面",
+        "Briar",
+        "石楠木",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Castello Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
     },
     "publication": {
       "status": "eligible",
