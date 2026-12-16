@@ -2884,11 +2884,11 @@
     },
     "price": {
       "currency": "USD",
-      "amount": 86.87,
-      "rawText": "USD 86.87",
+      "amount": 93.75,
+      "rawText": "USD 93.75",
       "msrpAmount": null,
       "msrpRawText": null,
-      "siteDisplayAmount": 634,
+      "siteDisplayAmount": 684,
       "siteDisplayCurrency": "CNY",
       "siteDisplayReady": true
     },
@@ -3001,11 +3001,11 @@
     },
     "price": {
       "currency": "USD",
-      "amount": 86.87,
-      "rawText": "USD 86.87",
+      "amount": 93.75,
+      "rawText": "USD 93.75",
       "msrpAmount": null,
       "msrpRawText": null,
-      "siteDisplayAmount": 634,
+      "siteDisplayAmount": 684,
       "siteDisplayCurrency": "CNY",
       "siteDisplayReady": true
     },
@@ -7139,81 +7139,81 @@
     "id": "danish-2484",
     "source": "danish",
     "sourceProductId": "2484",
-    "sourceUrl": "https://www.danishpipeshop.com/d/-zh/Rattrays-Goblin-99-Bent-Apple-Light-9-mm-i2484.html",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/rattrays-goblin-99-bent-apple-light-9-mm-i2484",
     "entityType": "offer",
     "displayName": "Rattray's, Goblin 99, Bent Apple, Light, 9 mm.",
     "displayNameEn": "Rattray's, Goblin 99, Bent Apple, Light, 9 mm.",
     "displayNameZh": null,
     "rawTitle": "Rattray's, Goblin 99, Bent Apple, Light, 9 mm.",
     "brand": {
-      "rawName": "Rattray's",
-      "canonicalName": "Rattray's",
-      "slug": "rattrays",
-      "zhName": "拉特雷",
-      "country": "Scotland",
+      "rawName": "Rattray's Pipes",
+      "canonicalName": "Rattray's Pipes",
+      "slug": "rattray-s-pipes",
+      "zhName": null,
+      "country": null,
       "reviewStatus": "confirmed",
       "indexEligible": true
     },
     "classification": {
-      "shape": "Bent Apple",
-      "shapeSlug": "bent-apple",
-      "shapeZhName": "弯式苹果斗",
-      "finish": null,
-      "finishSlug": null,
-      "finishZhName": null,
+      "shape": "Apple",
+      "shapeSlug": "apple",
+      "shapeZhName": "苹果斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
       "bowlMaterial": null,
       "bowlMaterialSlug": null,
       "bowlMaterialZhName": null,
       "stemMaterial": "Acrylic",
       "stemMaterialSlug": "acrylic",
       "stemMaterialZhName": "亚克力",
-      "filter": null,
-      "filterSizeMm": null,
+      "filter": "9mm",
+      "filterSizeMm": 9,
       "eligibility": {
         "shape": true,
-        "finish": false,
+        "finish": true,
         "bowlMaterial": false,
         "stemMaterial": true,
-        "filter": false
+        "filter": true
       }
     },
     "condition": {
-      "raw": "新斗",
+      "raw": "全新未使用",
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
     },
     "price": {
       "currency": "USD",
-      "amount": 102.52,
-      "rawText": "$ 102,52",
+      "amount": 106.25,
+      "rawText": "USD 106.25",
       "msrpAmount": null,
       "msrpRawText": null,
-      "siteDisplayAmount": 748,
+      "siteDisplayAmount": 776,
       "siteDisplayCurrency": "CNY",
       "siteDisplayReady": true
     },
     "images": {
-      "main": "https://www.danishpipeshop.com/img/Rattrays-Goblin-99-Bent-Apple-Light-9-mm-The-Danish-Pipe-Shop-img-187665-w500-h345.jpg",
+      "main": "https://dps-media.aperi.io/_C150025-6b0665f7-daed-4fb2-b147-4fa7b4ebe52d.JPG",
       "gallery": [
-        "https://www.danishpipeshop.com/img/Rattrays-Goblin-99-Bent-Apple-Light-9-mm-The-Danish-Pipe-Shop-img-187665-w500-h345.jpg",
-        "https://www.danishpipeshop.com/img/Rattrays-Goblin-99-Bent-Apple-Light-9-mm-The-Danish-Pipe-Shop-img-187666-w500-h338.jpg",
-        "https://www.danishpipeshop.com/img/Rattrays-Goblin-99-Bent-Apple-Light-9-mm-The-Danish-Pipe-Shop-img-187667-w500-h215.jpg",
-        "https://www.danishpipeshop.com/img/Rattrays-Goblin-99-Bent-Apple-Light-9-mm-The-Danish-Pipe-Shop-img-187668-w500-h216.jpg"
+        "https://dps-media.aperi.io/_C150025-6b0665f7-daed-4fb2-b147-4fa7b4ebe52d.JPG",
+        "https://dps-media.aperi.io/_C150026-c8f10372-f017-43e2-9537-fa638b9d324a.JPG",
+        "https://dps-media.aperi.io/_C150027-023387a6-fd90-48d6-8dd7-e2792451a9ec.JPG",
+        "https://dps-media.aperi.io/_C150028-202d1c4a-66c6-4878-9e17-820e9cc37214.JPG"
       ]
     },
     "measurements": {
-      "lengthMm": 100,
+      "lengthMm": 109,
       "heightMm": 38,
-      "weightGrams": 37,
+      "weightGrams": 35,
       "chamberDepthMm": 27,
-      "chamberDiameterMm": 18,
+      "chamberDiameterMm": 17,
       "outsideDiameterMm": 38
     },
     "model": {
@@ -7221,25 +7221,26 @@
       "confidence": null
     },
     "search": {
-      "brand": "Rattray's",
+      "brand": "Rattray's Pipes",
       "title": "Rattray's, Goblin 99, Bent Apple, Light, 9 mm.",
       "keywords": [
         "12555",
-        "新斗",
-        "Bent Apple",
-        "弯式苹果斗",
+        "全新未使用",
+        "Apple",
+        "苹果斗",
+        "Smooth",
+        "光面",
         "unknown",
         "Acrylic",
         "亚克力",
         "可购买",
-        "Rattray's"
+        "Rattray's Pipes"
       ]
     },
     "integration": {
       "legacyPipeCompatible": true,
       "legacyMissingFields": [],
       "adapterWarnings": [
-        "finish:null",
         "bowlMaterial:null"
       ]
     },
@@ -7247,11 +7248,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -28324,12 +28325,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -28388,11 +28389,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -33212,12 +33213,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -33278,11 +33279,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -42351,12 +42352,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -42417,11 +42418,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -44635,20 +44636,20 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
-      "amount": 143.75,
-      "rawText": "USD 143.75",
+      "amount": 149.38,
+      "rawText": "USD 149.38",
       "msrpAmount": null,
       "msrpRawText": null,
-      "siteDisplayAmount": 1049,
+      "siteDisplayAmount": 1090,
       "siteDisplayCurrency": "CNY",
       "siteDisplayReady": true
     },
@@ -44701,11 +44702,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -44755,20 +44756,20 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
     },
     "price": {
       "currency": "USD",
-      "amount": 158.13,
-      "rawText": "USD 158.13",
+      "amount": 174.38,
+      "rawText": "USD 174.38",
       "msrpAmount": null,
       "msrpRawText": null,
-      "siteDisplayAmount": 1154,
+      "siteDisplayAmount": 1273,
       "siteDisplayCurrency": "CNY",
       "siteDisplayReady": true
     },
@@ -44821,11 +44822,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -44884,11 +44885,11 @@
     },
     "price": {
       "currency": "USD",
-      "amount": 158.13,
-      "rawText": "USD 158.13",
+      "amount": 174.38,
+      "rawText": "USD 174.38",
       "msrpAmount": null,
       "msrpRawText": null,
-      "siteDisplayAmount": 1154,
+      "siteDisplayAmount": 1273,
       "siteDisplayCurrency": "CNY",
       "siteDisplayReady": true
     },
@@ -45004,11 +45005,11 @@
     },
     "price": {
       "currency": "USD",
-      "amount": 143.75,
-      "rawText": "USD 143.75",
+      "amount": 149.38,
+      "rawText": "USD 149.38",
       "msrpAmount": null,
       "msrpRawText": null,
-      "siteDisplayAmount": 1049,
+      "siteDisplayAmount": 1090,
       "siteDisplayCurrency": "CNY",
       "siteDisplayReady": true
     },
@@ -45597,12 +45598,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -45663,11 +45664,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -67049,20 +67050,20 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
     },
     "price": {
       "currency": "USD",
-      "amount": 143.75,
-      "rawText": "USD 143.75",
+      "amount": 125,
+      "rawText": "USD 125.00",
       "msrpAmount": null,
       "msrpRawText": null,
-      "siteDisplayAmount": 1049,
+      "siteDisplayAmount": 913,
       "siteDisplayCurrency": "CNY",
       "siteDisplayReady": true
     },
@@ -67100,7 +67101,7 @@
         "unknown",
         "Acrylic",
         "亚克力",
-        "已售",
+        "可购买",
         "Savinelli"
       ]
     },
@@ -67115,11 +67116,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -69814,12 +69815,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -69880,11 +69881,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -80827,11 +80828,11 @@
     },
     "price": {
       "currency": "USD",
-      "amount": 209.38,
-      "rawText": "USD 209.38",
+      "amount": 224.38,
+      "rawText": "USD 224.38",
       "msrpAmount": null,
       "msrpRawText": null,
-      "siteDisplayAmount": 1528,
+      "siteDisplayAmount": 1638,
       "siteDisplayCurrency": "CNY",
       "siteDisplayReady": true
     },
@@ -80952,11 +80953,11 @@
     },
     "price": {
       "currency": "USD",
-      "amount": 209.38,
-      "rawText": "USD 209.38",
+      "amount": 224.38,
+      "rawText": "USD 224.38",
       "msrpAmount": null,
       "msrpRawText": null,
-      "siteDisplayAmount": 1528,
+      "siteDisplayAmount": 1638,
       "siteDisplayCurrency": "CNY",
       "siteDisplayReady": true
     },
@@ -107257,11 +107258,11 @@
     },
     "price": {
       "currency": "USD",
-      "amount": 156.25,
-      "rawText": "USD 156.25",
+      "amount": 174.38,
+      "rawText": "USD 174.38",
       "msrpAmount": null,
       "msrpRawText": null,
-      "siteDisplayAmount": 1141,
+      "siteDisplayAmount": 1273,
       "siteDisplayCurrency": "CNY",
       "siteDisplayReady": true
     },
@@ -109050,12 +109051,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -109116,11 +109117,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -112680,11 +112681,11 @@
     },
     "price": {
       "currency": "USD",
-      "amount": 156.25,
-      "rawText": "USD 156.25",
+      "amount": 174.38,
+      "rawText": "USD 174.38",
       "msrpAmount": null,
       "msrpRawText": null,
-      "siteDisplayAmount": 1141,
+      "siteDisplayAmount": 1273,
       "siteDisplayCurrency": "CNY",
       "siteDisplayReady": true
     },
@@ -139064,12 +139065,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -139130,11 +139131,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -140507,12 +140508,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -140573,11 +140574,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -182036,12 +182037,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -182102,11 +182103,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -195922,12 +195923,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -195987,11 +195988,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -207417,12 +207418,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -207483,11 +207484,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -271536,12 +271537,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -271601,11 +271602,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -273791,12 +273792,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -273857,11 +273858,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -333697,12 +333698,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -333762,11 +333763,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -378983,6 +378984,126 @@
     }
   },
   {
+    "id": "danish-9625871860627",
+    "source": "danish",
+    "sourceProductId": "9625871860627",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/castello-occhio-di-pernice-bent-dublin-kk",
+    "entityType": "offer",
+    "displayName": "Castello, Occhio Di, Pernice, Bent Dublin, KK",
+    "displayNameEn": "Castello, Occhio Di, Pernice, Bent Dublin, KK",
+    "displayNameZh": null,
+    "rawTitle": "Castello, Occhio Di, Pernice, Bent Dublin, KK",
+    "brand": {
+      "rawName": "Castello Pipes",
+      "canonicalName": "Castello Pipes",
+      "slug": "castello-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Dublin",
+      "shapeSlug": "dublin",
+      "shapeZhName": "都柏林斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 687.5,
+      "rawText": "USD 687.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 5019,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C120187-1440fb3b-eda2-43d3-92ca-7c92324b3c22.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C120187-1440fb3b-eda2-43d3-92ca-7c92324b3c22.JPG",
+        "https://dps-media.aperi.io/_C120188-5758a4ba-bd5a-4551-b18d-cf09d9235f27.JPG",
+        "https://dps-media.aperi.io/_C120189-8c4d64c1-5f3d-4447-b464-8149d94528e1.JPG",
+        "https://dps-media.aperi.io/_C120190-b5d524d8-d39c-4dc6-9185-e7225bab82c0.JPG",
+        "https://dps-media.aperi.io/_C120191-88e5de44-136f-45ca-8603-32f60e1d746a.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 135,
+      "heightMm": 55,
+      "weightGrams": 47,
+      "chamberDepthMm": 46,
+      "chamberDiameterMm": 20,
+      "outsideDiameterMm": 38
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Castello Pipes",
+      "title": "Castello, Occhio Di, Pernice, Bent Dublin, KK",
+      "keywords": [
+        "cas1188",
+        "全新未使用",
+        "Dublin",
+        "都柏林斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Castello Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-10015409177791",
     "source": "danish",
     "sourceProductId": "10015409177791",
@@ -379081,6 +379202,125 @@
         "亚克力",
         "可购买",
         "Stanwell Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-10436147601401",
+    "source": "danish",
+    "sourceProductId": "10436147601401",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-structure-2-canted-egg",
+    "entityType": "offer",
+    "displayName": "Neerup, Structure 2, Canted Egg",
+    "displayNameEn": "Neerup, Structure 2, Canted Egg",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Structure 2, Canted Egg",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Bent Egg",
+      "shapeSlug": "bent-egg",
+      "shapeZhName": "弯式蛋形斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 168.75,
+      "rawText": "USD 168.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1232,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C100024-5c4dab0d-6986-49ec-b4d2-0b7be9cd3a4b.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C100024-5c4dab0d-6986-49ec-b4d2-0b7be9cd3a4b.JPG",
+        "https://dps-media.aperi.io/_C100025-2bf392b9-c272-451a-830c-d80c531eeaf7.JPG",
+        "https://dps-media.aperi.io/_C100026-152842f1-27e1-45b9-b96d-263984cc9178.JPG",
+        "https://dps-media.aperi.io/_C100027-99969f58-157e-4d6e-b075-9071d079dd7b.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 135,
+      "heightMm": 53,
+      "weightGrams": 62,
+      "chamberDepthMm": 41,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 47
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Structure 2, Canted Egg",
+      "keywords": [
+        "n3883",
+        "全新未使用",
+        "Bent Egg",
+        "弯式蛋形斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
       ]
     },
     "integration": {
@@ -379761,11 +380001,11 @@
     },
     "price": {
       "currency": "USD",
-      "amount": 937.5,
-      "rawText": "USD 937.50",
+      "amount": 625,
+      "rawText": "USD 625.00",
       "msrpAmount": null,
       "msrpRawText": null,
-      "siteDisplayAmount": 6844,
+      "siteDisplayAmount": 4563,
       "siteDisplayCurrency": "CNY",
       "siteDisplayReady": true
     },
@@ -380904,6 +381144,127 @@
     }
   },
   {
+    "id": "danish-35082074642546",
+    "source": "danish",
+    "sourceProductId": "35082074642546",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/castello-collection-petit-billard-kk-2",
+    "entityType": "offer",
+    "displayName": "Castello, Collection, Petit Billard, KK",
+    "displayNameEn": "Castello, Collection, Petit Billard, KK",
+    "displayNameZh": null,
+    "rawTitle": "Castello, Collection, Petit Billard, KK",
+    "brand": {
+      "rawName": "Castello Pipes",
+      "canonicalName": "Castello Pipes",
+      "slug": "castello-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 687.5,
+      "rawText": "USD 687.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 5019,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C120203-40b777a0-26a9-4775-bad8-7e3ff0525c56.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C120203-40b777a0-26a9-4775-bad8-7e3ff0525c56.JPG",
+        "https://dps-media.aperi.io/_C120204-9cff6d24-abdc-4492-b42e-b08121f082d6.JPG",
+        "https://dps-media.aperi.io/_C120205-4266f343-faad-434c-9bce-27ef5437f59b.JPG",
+        "https://dps-media.aperi.io/_C120206-fe2ca797-24d2-4680-9bb7-be8f7304d224.JPG",
+        "https://dps-media.aperi.io/_C120207-3b1b8e15-bca9-4f84-9948-25295917cb03.JPG",
+        "https://dps-media.aperi.io/_C120208-cae739fb-9fcd-472a-b008-94cea028b99f.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 120,
+      "heightMm": 42,
+      "weightGrams": 24,
+      "chamberDepthMm": 33,
+      "chamberDiameterMm": 18.6,
+      "outsideDiameterMm": 32
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Castello Pipes",
+      "title": "Castello, Collection, Petit Billard, KK",
+      "keywords": [
+        "cas1191",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Castello Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-36554323357854",
     "source": "danish",
     "sourceProductId": "36554323357854",
@@ -381616,6 +381977,125 @@
       "legacyPipeCompatible": true,
       "legacyMissingFields": [],
       "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-42167849483450",
+    "source": "danish",
+    "sourceProductId": "42167849483450",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-classic-5-canted-pear-9-mm",
+    "entityType": "offer",
+    "displayName": "Neerup, Classic 5, Canted Pear, 9 mm.",
+    "displayNameEn": "Neerup, Classic 5, Canted Pear, 9 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Classic 5, Canted Pear, 9 mm.",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": false,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "sold",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 236.87,
+      "rawText": "USD 236.87",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1729,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C100001-58caf12b-6e45-4195-a48f-368ac36d2041.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C100001-58caf12b-6e45-4195-a48f-368ac36d2041.JPG",
+        "https://dps-media.aperi.io/_C100002-b4a97a8d-37d8-454e-b760-95228e401c91.JPG",
+        "https://dps-media.aperi.io/_C100003-17d5b3cb-539b-4063-821e-23f60801f94a.JPG",
+        "https://dps-media.aperi.io/_C100004-36da7546-a759-4bdc-af67-99882ca1d063.JPG",
+        "https://dps-media.aperi.io/_C100005-cbd0d579-e1e9-498d-aac2-ada6a8d374f0.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 138,
+      "heightMm": 57,
+      "weightGrams": 73,
+      "chamberDepthMm": 43,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 51
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Classic 5, Canted Pear, 9 mm.",
+      "keywords": [
+        "n3879",
+        "全新未使用",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "已售",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "shape:null",
         "bowlMaterial:null"
       ]
     },
@@ -385727,6 +386207,125 @@
     }
   },
   {
+    "id": "danish-75612823420848",
+    "source": "danish",
+    "sourceProductId": "75612823420848",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/rattray-s-goblin-100-bent-apple-light-brown-9-mm",
+    "entityType": "offer",
+    "displayName": "Rattray's, Goblin 100, Billard, Light Brown, 9 mm.",
+    "displayNameEn": "Rattray's, Goblin 100, Billard, Light Brown, 9 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Rattray's, Goblin 100, Billard, Light Brown, 9 mm.",
+    "brand": {
+      "rawName": "Rattray's Pipes",
+      "canonicalName": "Rattray's Pipes",
+      "slug": "rattray-s-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 106.25,
+      "rawText": "USD 106.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 776,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150029-05a2dd18-3459-4889-9267-14be7d8af953.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150029-05a2dd18-3459-4889-9267-14be7d8af953.JPG",
+        "https://dps-media.aperi.io/_C150030-7ddc1a7c-e0c4-4c18-a093-a89bc8e9f9dc.JPG",
+        "https://dps-media.aperi.io/_C150031-a015dc79-a739-4319-b72c-1d1e1711bb78.JPG",
+        "https://dps-media.aperi.io/_C150032-9eb51a7d-a9cc-412a-963e-04f2ff4bddb6.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 119,
+      "heightMm": 43,
+      "weightGrams": 34,
+      "chamberDepthMm": 30,
+      "chamberDiameterMm": 18,
+      "outsideDiameterMm": 34
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Rattray's Pipes",
+      "title": "Rattray's, Goblin 100, Billard, Light Brown, 9 mm.",
+      "keywords": [
+        "13586",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Rattray's Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-75809443709929",
     "source": "danish",
     "sourceProductId": "75809443709929",
@@ -386372,12 +386971,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
     },
     "price": {
       "currency": "USD",
@@ -386437,11 +387036,132 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-81321910723324",
+    "source": "danish",
+    "sourceProductId": "81321910723324",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-classic-5-slight-bent-pot-billard",
+    "entityType": "offer",
+    "displayName": "Neerup, Classic 5, Slight Bent Pot-Billard",
+    "displayNameEn": "Neerup, Classic 5, Slight Bent Pot-Billard",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Classic 5, Slight Bent Pot-Billard",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 236.87,
+      "rawText": "USD 236.87",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1729,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C100012-b20bc3e7-225f-4a78-9797-6b9d4d52c369.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C100012-b20bc3e7-225f-4a78-9797-6b9d4d52c369.JPG",
+        "https://dps-media.aperi.io/_C100013-af6875af-b141-4067-bbf5-498cfb59c566.JPG",
+        "https://dps-media.aperi.io/_C100014-69dad9b4-5c93-4b8c-8423-3ed6c62e2277.JPG",
+        "https://dps-media.aperi.io/_C100015-3ef83a1f-6a59-48e8-9481-eaf292ffda0b.JPG",
+        "https://dps-media.aperi.io/_C100016-634d6487-19f7-4050-b873-4459cb9505f7.JPG",
+        "https://dps-media.aperi.io/_C100017-40165218-75ae-411f-b922-a91967dbe7ef.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 138,
+      "heightMm": 51,
+      "weightGrams": 65,
+      "chamberDepthMm": 41,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 47
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Classic 5, Slight Bent Pot-Billard",
+      "keywords": [
+        "n3881",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -387044,6 +387764,125 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-89173817093447",
+    "source": "danish",
+    "sourceProductId": "89173817093447",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/castello-occhio-di-pernice-hungarian-kk",
+    "entityType": "offer",
+    "displayName": "Castello, Occhio Di, Pernice, Hungarian, KK",
+    "displayNameEn": "Castello, Occhio Di, Pernice, Hungarian, KK",
+    "displayNameZh": null,
+    "rawTitle": "Castello, Occhio Di, Pernice, Hungarian, KK",
+    "brand": {
+      "rawName": "Castello Pipes",
+      "canonicalName": "Castello Pipes",
+      "slug": "castello-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Oom Paul",
+      "shapeSlug": "oom-paul",
+      "shapeZhName": null,
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 687.5,
+      "rawText": "USD 687.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 5019,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C120198-15e1ca6d-ac10-4fa6-89b4-8615c167632f.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C120198-15e1ca6d-ac10-4fa6-89b4-8615c167632f.JPG",
+        "https://dps-media.aperi.io/_C120199-bdc0a169-f21c-44a1-8b1b-a0102fd15d6a.JPG",
+        "https://dps-media.aperi.io/_C120200-3be35659-d820-45cc-8d1b-a49f62545884.JPG",
+        "https://dps-media.aperi.io/_C120201-bc90fb4f-a440-4dab-946a-363a86e9c34f.JPG",
+        "https://dps-media.aperi.io/_C120202-75dd1aec-e624-4d78-9bb4-49b41ddc2ade.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 110,
+      "heightMm": 64,
+      "weightGrams": 78,
+      "chamberDepthMm": 53,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 39
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Castello Pipes",
+      "title": "Castello, Occhio Di, Pernice, Hungarian, KK",
+      "keywords": [
+        "cas1190",
+        "全新未使用",
+        "Oom Paul",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Castello Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -391268,6 +392107,127 @@
     }
   },
   {
+    "id": "danish-136275247994804",
+    "source": "danish",
+    "sourceProductId": "136275247994804",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/castello-occhio-di-pernice-half-bent-dublin-kk",
+    "entityType": "offer",
+    "displayName": "Castello, Occhio Di, Pernice, Half Bent Dublin, KK",
+    "displayNameEn": "Castello, Occhio Di, Pernice, Half Bent Dublin, KK",
+    "displayNameZh": null,
+    "rawTitle": "Castello, Occhio Di, Pernice, Half Bent Dublin, KK",
+    "brand": {
+      "rawName": "Castello Pipes",
+      "canonicalName": "Castello Pipes",
+      "slug": "castello-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Dublin",
+      "shapeSlug": "dublin",
+      "shapeZhName": "都柏林斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 687.5,
+      "rawText": "USD 687.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 5019,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C120192-c82e4989-6c4d-479d-b65e-a7da945ead0c.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C120192-c82e4989-6c4d-479d-b65e-a7da945ead0c.JPG",
+        "https://dps-media.aperi.io/_C120193-858bbee3-5f68-4cbd-aab6-3d3c9a313f40.JPG",
+        "https://dps-media.aperi.io/_C120194-1336098f-071c-4710-88e3-32dfbeb7e743.JPG",
+        "https://dps-media.aperi.io/_C120195-9944a2ee-9e2d-47d5-b165-b7ec3de867a9.JPG",
+        "https://dps-media.aperi.io/_C120196-649b51ee-886e-4326-b30a-0a8816a9735f.JPG",
+        "https://dps-media.aperi.io/_C120197-d1272d9f-7b4a-4d5c-8338-4bfb807c7755.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 132,
+      "heightMm": 48,
+      "weightGrams": 30,
+      "chamberDepthMm": 38,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 32
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Castello Pipes",
+      "title": "Castello, Occhio Di, Pernice, Half Bent Dublin, KK",
+      "keywords": [
+        "cas1189",
+        "全新未使用",
+        "Dublin",
+        "都柏林斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Castello Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-136559645512666",
     "source": "danish",
     "sourceProductId": "136559645512666",
@@ -392275,12 +393235,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -392342,11 +393302,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -393795,6 +394755,127 @@
     }
   },
   {
+    "id": "danish-167066502722044",
+    "source": "danish",
+    "sourceProductId": "167066502722044",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-classic-5-bent-rhodesian",
+    "entityType": "offer",
+    "displayName": "Neerup, Classic 5, Bent Rhodesian",
+    "displayNameEn": "Neerup, Classic 5, Bent Rhodesian",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Classic 5, Bent Rhodesian",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Rhodesian",
+      "shapeSlug": "rhodesian",
+      "shapeZhName": "牛头斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 236.87,
+      "rawText": "USD 236.87",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1729,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C100013-826edc91-77a8-4cd0-961f-5a2aadad937d.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C100013-826edc91-77a8-4cd0-961f-5a2aadad937d.JPG",
+        "https://dps-media.aperi.io/_C100014-b4cd0e7e-ed88-4fcc-8707-d564c216640e.JPG",
+        "https://dps-media.aperi.io/_C100015-65583e20-ff9a-4cd7-b5bd-a7a1e6d11f3f.JPG",
+        "https://dps-media.aperi.io/_C100016-ed913fb4-a1e5-4224-b659-6f454e6127b8.JPG",
+        "https://dps-media.aperi.io/_C100017-2f07cb7a-505c-457a-873c-0bc6cc7920be.JPG",
+        "https://dps-media.aperi.io/_C100018-9a7f8d0c-e3ae-4609-bd9a-0c5bf232738c.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 138,
+      "heightMm": 53,
+      "weightGrams": 75,
+      "chamberDepthMm": 43,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 52
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Classic 5, Bent Rhodesian",
+      "keywords": [
+        "n3877",
+        "全新未使用",
+        "Rhodesian",
+        "牛头斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-168015427251603",
     "source": "danish",
     "sourceProductId": "168015427251603",
@@ -394279,6 +395360,125 @@
     }
   },
   {
+    "id": "danish-171696828417117",
+    "source": "danish",
+    "sourceProductId": "171696828417117",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-structure-2-bent-round-dublin",
+    "entityType": "offer",
+    "displayName": "Neerup, Structure 2, Bent Round Dublin",
+    "displayNameEn": "Neerup, Structure 2, Bent Round Dublin",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Structure 2, Bent Round Dublin",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Dublin",
+      "shapeSlug": "dublin",
+      "shapeZhName": "都柏林斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 168.75,
+      "rawText": "USD 168.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1232,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C100038-7e4f5057-bbc2-40de-9191-0afa96d49ca8.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C100038-7e4f5057-bbc2-40de-9191-0afa96d49ca8.JPG",
+        "https://dps-media.aperi.io/_C100039-e3d6165a-a61d-4c55-b488-71da50390188.JPG",
+        "https://dps-media.aperi.io/_C100040-86d2ca3d-4b92-40aa-b470-135aa86ee849.JPG",
+        "https://dps-media.aperi.io/_C100041-3ddf5863-1c37-4552-b476-e42b35fb5392.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 135,
+      "heightMm": 45,
+      "weightGrams": 75,
+      "chamberDepthMm": 33,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 54
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Structure 2, Bent Round Dublin",
+      "keywords": [
+        "n3886",
+        "全新未使用",
+        "Dublin",
+        "都柏林斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-172444159276824",
     "source": "danish",
     "sourceProductId": "172444159276824",
@@ -394378,6 +395578,125 @@
         "硫化橡胶",
         "可购买",
         "Tom Eltang"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-174323423758990",
+    "source": "danish",
+    "sourceProductId": "174323423758990",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-structure-2-bent-pot",
+    "entityType": "offer",
+    "displayName": "Neerup, Structure 2, Bent Pot",
+    "displayNameEn": "Neerup, Structure 2, Bent Pot",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Structure 2, Bent Pot",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Dublin",
+      "shapeSlug": "dublin",
+      "shapeZhName": "都柏林斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 168.75,
+      "rawText": "USD 168.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1232,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C100046-0de74aa4-4df1-4c69-80e7-886eecf33ed5.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C100046-0de74aa4-4df1-4c69-80e7-886eecf33ed5.JPG",
+        "https://dps-media.aperi.io/_C100047-fc90711f-f7a4-4cb6-8473-a30c9331eb74.JPG",
+        "https://dps-media.aperi.io/_C100048-24da18b5-afb1-4e21-a294-dc48029b2a01.JPG",
+        "https://dps-media.aperi.io/_C100049-02920c33-743b-4887-8158-7196994b2825.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 132,
+      "heightMm": 45,
+      "weightGrams": 76,
+      "chamberDepthMm": 32,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 52
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Structure 2, Bent Pot",
+      "keywords": [
+        "n3888",
+        "全新未使用",
+        "Dublin",
+        "都柏林斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
       ]
     },
     "integration": {
@@ -395485,6 +396804,125 @@
     }
   },
   {
+    "id": "danish-188493195295695",
+    "source": "danish",
+    "sourceProductId": "188493195295695",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/rattray-s-goblin-99-bent-apple-sand-9-mm",
+    "entityType": "offer",
+    "displayName": "Rattray's, Goblin 99, Bent Apple, Sand, 9 mm.",
+    "displayNameEn": "Rattray's, Goblin 99, Bent Apple, Sand, 9 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Rattray's, Goblin 99, Bent Apple, Sand, 9 mm.",
+    "brand": {
+      "rawName": "Rattray's Pipes",
+      "canonicalName": "Rattray's Pipes",
+      "slug": "rattray-s-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Apple",
+      "shapeSlug": "apple",
+      "shapeZhName": "苹果斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 84.38,
+      "rawText": "USD 84.38",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 616,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150021-7e6ca8bb-d89f-421b-af8a-d7513c899635.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150021-7e6ca8bb-d89f-421b-af8a-d7513c899635.JPG",
+        "https://dps-media.aperi.io/_C150022-425361bf-8114-40f8-afc9-1fcf75a7ff9e.JPG",
+        "https://dps-media.aperi.io/_C150023-8e3f5a7b-f047-44aa-9dfb-d8f27386e0af.JPG",
+        "https://dps-media.aperi.io/_C150024-e0be5770-d46a-4b36-b5df-0edb7211762b.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 109,
+      "heightMm": 38,
+      "weightGrams": 35,
+      "chamberDepthMm": 28,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 37
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Rattray's Pipes",
+      "title": "Rattray's, Goblin 99, Bent Apple, Sand, 9 mm.",
+      "keywords": [
+        "12553",
+        "全新未使用",
+        "Apple",
+        "苹果斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Rattray's Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-188965574691433",
     "source": "danish",
     "sourceProductId": "188965574691433",
@@ -395724,6 +397162,125 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-191439954682481",
+    "source": "danish",
+    "sourceProductId": "191439954682481",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-classic-4-quarter-bent-pot-billard",
+    "entityType": "offer",
+    "displayName": "Neerup, Classic 4, Quarter Bent Pot-Billard",
+    "displayNameEn": "Neerup, Classic 4, Quarter Bent Pot-Billard",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Classic 4, Quarter Bent Pot-Billard",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 221.87,
+      "rawText": "USD 221.87",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1620,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C100019-b90f0c31-aedb-4199-b66c-aa89312889c1.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C100019-b90f0c31-aedb-4199-b66c-aa89312889c1.JPG",
+        "https://dps-media.aperi.io/_C100020-61c2376e-bf02-4f34-8829-b127d444183c.JPG",
+        "https://dps-media.aperi.io/_C100021-bc8837f9-45e6-4824-9cdb-fcd9514d27d4.JPG",
+        "https://dps-media.aperi.io/_C100022-62600533-999f-431b-91d5-f2b6cdcf9e03.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 137,
+      "heightMm": 52,
+      "weightGrams": 66,
+      "chamberDepthMm": 42,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 47
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Classic 4, Quarter Bent Pot-Billard",
+      "keywords": [
+        "n3878",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -396325,6 +397882,125 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-196524040486741",
+    "source": "danish",
+    "sourceProductId": "196524040486741",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/estate-dunhill-bruyere-1952-bent-billard-presmoked",
+    "entityType": "offer",
+    "displayName": "Estate Dunhill, Bruyere, 1952 Bent Billard, Presmoked",
+    "displayNameEn": "Estate Dunhill, Bruyere, 1952 Bent Billard, Presmoked",
+    "displayNameZh": null,
+    "rawTitle": "Estate Dunhill, Bruyere, 1952 Bent Billard, Presmoked",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": false,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "Estate 二手斗",
+      "canonical": "estate"
+    },
+    "inventory": {
+      "status": "sold",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 312.5,
+      "rawText": "USD 312.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 2281,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150045-03393ec4-44b6-4104-adf9-9d0c09608145.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150045-03393ec4-44b6-4104-adf9-9d0c09608145.JPG",
+        "https://dps-media.aperi.io/_C150046-12722d1c-8b04-4410-8b0b-06d38fd732f8.JPG",
+        "https://dps-media.aperi.io/_C150047-7572fbfa-76f5-43ec-a55e-d72e26c8d871.JPG",
+        "https://dps-media.aperi.io/_C150048-fea56f78-efe1-432e-a279-b5126258770b.JPG",
+        "https://dps-media.aperi.io/_C150049-6bdb2f35-c71b-4693-8795-aba3284b96be.JPG",
+        "https://dps-media.aperi.io/_C150050-d65b3fad-937c-48b2-a5ac-0025ecb0a110.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 142,
+      "heightMm": 46,
+      "weightGrams": 42,
+      "chamberDepthMm": 39,
+      "chamberDiameterMm": 18,
+      "outsideDiameterMm": 35
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Estate Dunhill, Bruyere, 1952 Bent Billard, Presmoked",
+      "keywords": [
+        "est15617",
+        "Estate 二手斗",
+        "Billiard",
+        "撞球斗",
+        "Smooth",
+        "光面",
+        "已售",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -398369,6 +400045,127 @@
     }
   },
   {
+    "id": "danish-226204778918462",
+    "source": "danish",
+    "sourceProductId": "226204778918462",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/castello-collection-italian-canadian-kkk",
+    "entityType": "offer",
+    "displayName": "Castello, Collection, Italian Canadian, KKK",
+    "displayNameEn": "Castello, Collection, Italian Canadian, KKK",
+    "displayNameZh": null,
+    "rawTitle": "Castello, Collection, Italian Canadian, KKK",
+    "brand": {
+      "rawName": "Castello Pipes",
+      "canonicalName": "Castello Pipes",
+      "slug": "castello-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Canadian",
+      "shapeSlug": "canadian",
+      "shapeZhName": "加拿大斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 731.25,
+      "rawText": "USD 731.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 5338,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C120209-8e45fb9b-5e29-43d2-8b9b-e8bae7b029da.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C120209-8e45fb9b-5e29-43d2-8b9b-e8bae7b029da.JPG",
+        "https://dps-media.aperi.io/_C120210-08ea8648-665e-42cb-bfc9-d7b8d36b26a9.JPG",
+        "https://dps-media.aperi.io/_C120211-c2f09de8-ca1d-4e80-9e9c-5199fd8686c6.JPG",
+        "https://dps-media.aperi.io/_C120212-4be7339b-3def-40ef-b065-0b0a24d922e2.JPG",
+        "https://dps-media.aperi.io/_C120213-77cdb489-fb38-475a-93bb-4d11e25c6d91.JPG",
+        "https://dps-media.aperi.io/_C120214-dae084c1-6afa-4ea0-8128-9e83155efcd1.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 146,
+      "heightMm": 52,
+      "weightGrams": 53,
+      "chamberDepthMm": 42,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 41
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Castello Pipes",
+      "title": "Castello, Collection, Italian Canadian, KKK",
+      "keywords": [
+        "cas1192",
+        "全新未使用",
+        "Canadian",
+        "加拿大斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Castello Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-228090431261611",
     "source": "danish",
     "sourceProductId": "228090431261611",
@@ -399211,6 +401008,126 @@
     }
   },
   {
+    "id": "danish-237669041047163",
+    "source": "danish",
+    "sourceProductId": "237669041047163",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-structure-2-canted-egg-2",
+    "entityType": "offer",
+    "displayName": "Neerup, Structure 2, Canted Egg",
+    "displayNameEn": "Neerup, Structure 2, Canted Egg",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Structure 2, Canted Egg",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Bent Egg",
+      "shapeSlug": "bent-egg",
+      "shapeZhName": "弯式蛋形斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 168.75,
+      "rawText": "USD 168.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1232,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C100028-d9628269-c50d-4450-83ba-7ba7c1c6a413.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C100028-d9628269-c50d-4450-83ba-7ba7c1c6a413.JPG",
+        "https://dps-media.aperi.io/_C100029-d2257966-a179-4a9a-b21f-43675138e0cb.JPG",
+        "https://dps-media.aperi.io/_C100030-88e40544-6c34-4589-9eb4-fa60c4271774.JPG",
+        "https://dps-media.aperi.io/_C100031-5bd48b1a-6fce-4ebb-8124-9f5c601f18ab.JPG",
+        "https://dps-media.aperi.io/_C100032-b8a9c344-d985-43b7-845f-eb8d50f09a73.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 138,
+      "heightMm": 53,
+      "weightGrams": 65,
+      "chamberDepthMm": 41,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 49
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Structure 2, Canted Egg",
+      "keywords": [
+        "n3884",
+        "全新未使用",
+        "Bent Egg",
+        "弯式蛋形斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-238329558083189",
     "source": "danish",
     "sourceProductId": "238329558083189",
@@ -399309,6 +401226,125 @@
         "亚克力",
         "可购买",
         "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-239062348393446",
+    "source": "danish",
+    "sourceProductId": "239062348393446",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/estate-dunhill-billard-presmoked",
+    "entityType": "offer",
+    "displayName": "Estate Dunhill, Billard, Presmoked",
+    "displayNameEn": "Estate Dunhill, Billard, Presmoked",
+    "displayNameZh": null,
+    "rawTitle": "Estate Dunhill, Billard, Presmoked",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": false,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "Estate 二手斗",
+      "canonical": "estate"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 250,
+      "rawText": "USD 250.00",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1825,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150033-5dca48c7-62bb-4bf3-9f23-129c37620555.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150033-5dca48c7-62bb-4bf3-9f23-129c37620555.JPG",
+        "https://dps-media.aperi.io/_C150034-56006310-e584-4ab9-b8e3-d9eeb8d15095.JPG",
+        "https://dps-media.aperi.io/_C150035-001379f4-9368-4ccf-b041-74ec84aaf00e.JPG",
+        "https://dps-media.aperi.io/_C150036-cbb52c06-f8ba-49a0-9342-b09cdf0a5ea3.JPG",
+        "https://dps-media.aperi.io/_C150037-05b20144-a9c1-4d5c-8f81-6414d21f0b63.JPG",
+        "https://dps-media.aperi.io/_C150038-354befd7-6410-4a09-9e66-ee15b37e08b9.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 138,
+      "heightMm": 40,
+      "weightGrams": 24,
+      "chamberDepthMm": 32,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 31
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Estate Dunhill, Billard, Presmoked",
+      "keywords": [
+        "est15615",
+        "Estate 二手斗",
+        "Billiard",
+        "撞球斗",
+        "Smooth",
+        "光面",
+        "可购买",
+        "Dunhill"
       ]
     },
     "integration": {
@@ -400416,6 +402452,244 @@
     }
   },
   {
+    "id": "danish-247288742377813",
+    "source": "danish",
+    "sourceProductId": "247288742377813",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-structure-2-canted-egg-3",
+    "entityType": "offer",
+    "displayName": "Neerup, Structure 2, Canted Egg",
+    "displayNameEn": "Neerup, Structure 2, Canted Egg",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Structure 2, Canted Egg",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Bent Egg",
+      "shapeSlug": "bent-egg",
+      "shapeZhName": "弯式蛋形斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 168.75,
+      "rawText": "USD 168.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1232,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C100034-a59eb941-aafc-41af-9051-e412129320ec.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C100034-a59eb941-aafc-41af-9051-e412129320ec.JPG",
+        "https://dps-media.aperi.io/_C100035-9b2753e8-d52d-4b88-82b7-33ee1178f8a4.JPG",
+        "https://dps-media.aperi.io/_C100036-8ee2a348-c9f8-4a11-821a-64931515e637.JPG",
+        "https://dps-media.aperi.io/_C100037-73ce3c12-2a20-4ac5-b151-ccaceaac295c.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 138,
+      "heightMm": 55,
+      "weightGrams": 66,
+      "chamberDepthMm": 41,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 49
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Structure 2, Canted Egg",
+      "keywords": [
+        "n3885",
+        "全新未使用",
+        "Bent Egg",
+        "弯式蛋形斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-247839600775149",
+    "source": "danish",
+    "sourceProductId": "247839600775149",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-structure-2-bent-round-dublin-2",
+    "entityType": "offer",
+    "displayName": "Neerup, Structure 2, Bent Round Dublin",
+    "displayNameEn": "Neerup, Structure 2, Bent Round Dublin",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Structure 2, Bent Round Dublin",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Dublin",
+      "shapeSlug": "dublin",
+      "shapeZhName": "都柏林斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 168.75,
+      "rawText": "USD 168.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1232,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C100042-7f3f78e5-2d26-4207-8448-380f95b1c94e.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C100042-7f3f78e5-2d26-4207-8448-380f95b1c94e.JPG",
+        "https://dps-media.aperi.io/_C100043-e34cc9ef-e422-44e9-89f3-352245b2166b.JPG",
+        "https://dps-media.aperi.io/_C100044-78c624f5-9653-4a4a-8795-84e1f317de03.JPG",
+        "https://dps-media.aperi.io/_C100045-91823fda-b9e4-41ec-b38d-af5741c51ce6.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 132,
+      "heightMm": 42,
+      "weightGrams": 72,
+      "chamberDepthMm": 32,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 54
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Structure 2, Bent Round Dublin",
+      "keywords": [
+        "n3887",
+        "全新未使用",
+        "Dublin",
+        "都柏林斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-248628829466033",
     "source": "danish",
     "sourceProductId": "248628829466033",
@@ -400773,6 +403047,127 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-251474173980773",
+    "source": "danish",
+    "sourceProductId": "251474173980773",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-classic-5-bent-squat-pot",
+    "entityType": "offer",
+    "displayName": "Neerup, Classic 5, Bent Squat Pot",
+    "displayNameEn": "Neerup, Classic 5, Bent Squat Pot",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Classic 5, Bent Squat Pot",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Pot",
+      "shapeSlug": "pot",
+      "shapeZhName": "罐式斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 236.87,
+      "rawText": "USD 236.87",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1729,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C100018-ddd06eb7-1aaf-40ea-b784-7f2b412b642c.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C100018-ddd06eb7-1aaf-40ea-b784-7f2b412b642c.JPG",
+        "https://dps-media.aperi.io/_C100019-a9236f03-83dd-4b14-91df-bbe18e7e35d1.JPG",
+        "https://dps-media.aperi.io/_C100020-0f78a8d2-c2e9-43ba-89eb-4827f1658dd5.JPG",
+        "https://dps-media.aperi.io/_C100021-febe7da9-3009-48a5-a673-83d3665fe723.JPG",
+        "https://dps-media.aperi.io/_C100022-434bfb95-7daa-4299-8ed3-51380cde782e.JPG",
+        "https://dps-media.aperi.io/_C100023-ffaf8851-058f-4460-ae9d-2ef04d181a92.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 132,
+      "heightMm": 44,
+      "weightGrams": 75,
+      "chamberDepthMm": 33,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 53
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Classic 5, Bent Squat Pot",
+      "keywords": [
+        "n3882",
+        "全新未使用",
+        "Pot",
+        "罐式斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -403433,6 +405828,127 @@
     }
   },
   {
+    "id": "danish-272556990551827",
+    "source": "danish",
+    "sourceProductId": "272556990551827",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-classic-4-q-b-tomato-9-mm",
+    "entityType": "offer",
+    "displayName": "Neerup, Classic 4, Q. B. Tomato, 9 mm.",
+    "displayNameEn": "Neerup, Classic 4, Q. B. Tomato, 9 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Classic 4, Q. B. Tomato, 9 mm.",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Tomato",
+      "shapeSlug": "tomato",
+      "shapeZhName": "番茄斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 221.87,
+      "rawText": "USD 221.87",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1620,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C100006-5b3f870d-52d9-4417-af97-6c315bce956b.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C100006-5b3f870d-52d9-4417-af97-6c315bce956b.JPG",
+        "https://dps-media.aperi.io/_C100007-cdefaf15-361f-41b0-8f5f-faad7b5e21c3.JPG",
+        "https://dps-media.aperi.io/_C100008-ae15f180-8a80-4a64-b4ca-e1eec2e4d6d3.JPG",
+        "https://dps-media.aperi.io/_C100009-8a227591-be68-4ca3-a746-4b420f0a3369.JPG",
+        "https://dps-media.aperi.io/_C100010-5815d98d-17fd-4e2b-8928-d4670f4baf2b.JPG",
+        "https://dps-media.aperi.io/_C100011-98f3b01c-6bdf-498f-913e-1448f37c8e06.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 139,
+      "heightMm": 50,
+      "weightGrams": 79,
+      "chamberDepthMm": 38,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 54
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Classic 4, Q. B. Tomato, 9 mm.",
+      "keywords": [
+        "n3880",
+        "全新未使用",
+        "Tomato",
+        "番茄斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-273188007218031",
     "source": "danish",
     "sourceProductId": "273188007218031",
@@ -403671,6 +406187,125 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-274745856781345",
+    "source": "danish",
+    "sourceProductId": "274745856781345",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/estate-dunhill-root-briar-1952-billard-presmoked",
+    "entityType": "offer",
+    "displayName": "Estate Dunhill, Root Briar, 1952 Billard, Presmoked",
+    "displayNameEn": "Estate Dunhill, Root Briar, 1952 Billard, Presmoked",
+    "displayNameZh": null,
+    "rawTitle": "Estate Dunhill, Root Briar, 1952 Billard, Presmoked",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": false,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "Estate 二手斗",
+      "canonical": "estate"
+    },
+    "inventory": {
+      "status": "sold",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 250,
+      "rawText": "USD 250.00",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1825,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150039-9cd03b0c-6c21-4bc2-bbb4-122cd5256fe5.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150039-9cd03b0c-6c21-4bc2-bbb4-122cd5256fe5.JPG",
+        "https://dps-media.aperi.io/_C150040-c269e1cb-2999-4426-bb2e-594a8ea4f882.JPG",
+        "https://dps-media.aperi.io/_C150041-c99ebe5c-a21e-4fc8-9b92-945233339cae.JPG",
+        "https://dps-media.aperi.io/_C150042-d19404bf-416b-4026-bc26-dc0eabff1342.JPG",
+        "https://dps-media.aperi.io/_C150043-fa4d4656-c6cf-4e93-88d9-bb7a99ade0c0.JPG",
+        "https://dps-media.aperi.io/_C150044-6f14d888-fda8-4724-adec-daf57124050e.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 128,
+      "heightMm": 34,
+      "weightGrams": 14,
+      "chamberDepthMm": 28,
+      "chamberDiameterMm": 15,
+      "outsideDiameterMm": 26
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Estate Dunhill, Root Briar, 1952 Billard, Presmoked",
+      "keywords": [
+        "est15616",
+        "Estate 二手斗",
+        "Billiard",
+        "撞球斗",
+        "Smooth",
+        "光面",
+        "Briar",
+        "石楠木",
+        "已售",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
