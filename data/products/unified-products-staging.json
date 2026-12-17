@@ -78052,12 +78052,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -78118,11 +78118,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -90513,12 +90513,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -90579,11 +90579,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -126376,12 +126376,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -126442,11 +126442,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -134588,11 +134588,11 @@
     },
     "price": {
       "currency": "USD",
-      "amount": 124.38,
-      "rawText": "USD 124.38",
+      "amount": 125,
+      "rawText": "USD 125.00",
       "msrpAmount": null,
       "msrpRawText": null,
-      "siteDisplayAmount": 908,
+      "siteDisplayAmount": 913,
       "siteDisplayCurrency": "CNY",
       "siteDisplayReady": true
     },
@@ -371617,12 +371617,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -371682,11 +371682,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -372450,12 +372450,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -372515,11 +372515,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -379826,6 +379826,132 @@
     }
   },
   {
+    "id": "danish-16844953916214",
+    "source": "danish",
+    "sourceProductId": "16844953916214",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/estate-stanwell-h-c-andersen-2005-jubilee-unsmoked",
+    "entityType": "offer",
+    "displayName": "Estate Stanwell, H.C Andersen, 2005 Jubilee, Unsmoked",
+    "displayNameEn": "Estate Stanwell, H.C Andersen, 2005 Jubilee, Unsmoked",
+    "displayNameZh": null,
+    "rawTitle": "Estate Stanwell, H.C Andersen, 2005 Jubilee, Unsmoked",
+    "brand": {
+      "rawName": "Stanwell Pipes",
+      "canonicalName": "Stanwell Pipes",
+      "slug": "stanwell-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Churchwarden",
+      "shapeSlug": "churchwarden",
+      "shapeZhName": "阅读斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "Estate 二手斗",
+      "canonical": "estate"
+    },
+    "inventory": {
+      "status": "sold",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 437.5,
+      "rawText": "USD 437.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 3194,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C160007-0a0978f4-07f8-46bb-9a2f-4dff31dd7a41.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C160007-0a0978f4-07f8-46bb-9a2f-4dff31dd7a41.JPG",
+        "https://dps-media.aperi.io/_C160008-195d0749-4777-46ea-8ecb-ba8b267cce8a.JPG",
+        "https://dps-media.aperi.io/_C160009-637ba8b1-e8fa-469b-a8bd-048aef6c2d96.JPG",
+        "https://dps-media.aperi.io/_C160010-2f159387-0c21-45fa-bd0a-08cd476ef2a4.JPG",
+        "https://dps-media.aperi.io/_C160011-32e11401-b221-4f3f-884b-225e4b0ef325.JPG",
+        "https://dps-media.aperi.io/_C160012-610a2df5-44ea-4116-a8f9-71644b3a2f32.JPG",
+        "https://dps-media.aperi.io/_C160013-33ecc841-54da-4344-a28f-a13dbb7bad3d.JPG",
+        "https://dps-media.aperi.io/_C160014-59840e7e-f485-4010-a88e-048fe06a9a8b.JPG",
+        "https://dps-media.aperi.io/_C160015-873123ad-21b9-4ee5-add3-63fae9060e9b.JPG",
+        "https://dps-media.aperi.io/_C160006-4ff15bc4-60bc-400f-a69c-2687a4dad933.JPG",
+        "https://dps-media.aperi.io/_C160016-57e134c3-50bf-48e4-af51-b3bee218dadf.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 150,
+      "heightMm": 53,
+      "weightGrams": 61,
+      "chamberDepthMm": 39,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 36
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Stanwell Pipes",
+      "title": "Estate Stanwell, H.C Andersen, 2005 Jubilee, Unsmoked",
+      "keywords": [
+        "est15618",
+        "Estate 二手斗",
+        "Churchwarden",
+        "阅读斗",
+        "Smooth",
+        "光面",
+        "Vulcanite",
+        "硫化橡胶",
+        "已售",
+        "Stanwell Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
     "id": "danish-18105675379804",
     "source": "danish",
     "sourceProductId": "18105675379804",
@@ -381024,6 +381150,126 @@
     }
   },
   {
+    "id": "danish-33611486114062",
+    "source": "danish",
+    "sourceProductId": "33611486114062",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-classic-5-slight-bent-tomato",
+    "entityType": "offer",
+    "displayName": "Neerup, Classic 5, Slight Bent Tomato",
+    "displayNameEn": "Neerup, Classic 5, Slight Bent Tomato",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Classic 5, Slight Bent Tomato",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Tomato",
+      "shapeSlug": "tomato",
+      "shapeZhName": "番茄斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 236.87,
+      "rawText": "USD 236.87",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1729,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150148-3ddfdf54-f680-490f-af19-33b39475478e.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150148-3ddfdf54-f680-490f-af19-33b39475478e.JPG",
+        "https://dps-media.aperi.io/_C150149-6cd68717-5577-429d-980f-90c7b8461daf.JPG",
+        "https://dps-media.aperi.io/_C150150-04220382-daa7-464a-9ded-4f9c917584cd.JPG",
+        "https://dps-media.aperi.io/_C150151-788e8758-def4-44c2-8488-040d6e1a0254.JPG",
+        "https://dps-media.aperi.io/_C150152-7e9ffc66-58f8-4311-869d-3af26d0dc0e0.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 134,
+      "heightMm": 47,
+      "weightGrams": 73,
+      "chamberDepthMm": 37,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 54
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Classic 5, Slight Bent Tomato",
+      "keywords": [
+        "n3895",
+        "全新未使用",
+        "Tomato",
+        "番茄斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-33688016604981",
     "source": "danish",
     "sourceProductId": "33688016604981",
@@ -381123,6 +381369,124 @@
         "亚克力",
         "可购买",
         "Castello Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-34912300375096",
+    "source": "danish",
+    "sourceProductId": "34912300375096",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/white-star-pipes-milano-853-robust-billard",
+    "entityType": "offer",
+    "displayName": "White Star Pipes, Milano 853, Robust Billard",
+    "displayNameEn": "White Star Pipes, Milano 853, Robust Billard",
+    "displayNameZh": null,
+    "rawTitle": "White Star Pipes, Milano 853, Robust Billard",
+    "brand": {
+      "rawName": "White Star",
+      "canonicalName": "White Star",
+      "slug": "white-star",
+      "zhName": "白星",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 53.13,
+      "rawText": "USD 53.13",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 388,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150017-99eb33b1-70bb-48d1-8b8d-7d5cd0670c10.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150017-99eb33b1-70bb-48d1-8b8d-7d5cd0670c10.JPG",
+        "https://dps-media.aperi.io/_C150018-7a457041-9cf2-46b0-8a5b-fbd55ab59101.JPG",
+        "https://dps-media.aperi.io/_C150019-d43d634c-a2f5-4ba9-83dd-e6e558b686f9.JPG",
+        "https://dps-media.aperi.io/_C150020-745fcaf8-eb7c-45e1-856e-1376ca65a824.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 151,
+      "heightMm": 48,
+      "weightGrams": 52,
+      "chamberDepthMm": 42,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 38
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "White Star",
+      "title": "White Star Pipes, Milano 853, Robust Billard",
+      "keywords": [
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "White Star"
       ]
     },
     "integration": {
@@ -381989,6 +382353,127 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-41706015293815",
+    "source": "danish",
+    "sourceProductId": "41706015293815",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/peder-jeppesen-ida-gr-6-bent-billard-9-mm",
+    "entityType": "offer",
+    "displayName": "Peder Jeppesen, Ida Gr. 6, Bent Billard, 9 mm.",
+    "displayNameEn": "Peder Jeppesen, Ida Gr. 6, Bent Billard, 9 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Peder Jeppesen, Ida Gr. 6, Bent Billard, 9 mm.",
+    "brand": {
+      "rawName": "Peder Jeppesen",
+      "canonicalName": "Peder Jeppesen",
+      "slug": "peder-jeppesen",
+      "zhName": "佩德·耶佩森",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Brandy",
+      "shapeSlug": "brandy",
+      "shapeZhName": "白兰地斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 450,
+      "rawText": "USD 450.00",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 3285,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150088-65ea876b-a594-4e56-83ed-d8f04c9dbb13.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150088-65ea876b-a594-4e56-83ed-d8f04c9dbb13.JPG",
+        "https://dps-media.aperi.io/_C150089-0a6760e0-5e64-470e-a3bf-1e657541f864.JPG",
+        "https://dps-media.aperi.io/_C150090-26cd6899-9d5e-497f-8cf2-b575b7c3a1cd.JPG",
+        "https://dps-media.aperi.io/_C150091-3d64539c-41fb-415c-b0b8-88eaf2f52848.JPG",
+        "https://dps-media.aperi.io/_C150092-fbde5518-4102-490e-a245-a23c981d1c92.JPG",
+        "https://dps-media.aperi.io/_C150093-19e2b526-e388-409e-a9b8-efe5f201312d.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 140,
+      "heightMm": 52,
+      "weightGrams": 108,
+      "chamberDepthMm": 43,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 50
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Peder Jeppesen",
+      "title": "Peder Jeppesen, Ida Gr. 6, Bent Billard, 9 mm.",
+      "keywords": [
+        "PJ2564",
+        "全新未使用",
+        "Brandy",
+        "白兰地斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Peder Jeppesen"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -384031,6 +384516,125 @@
     }
   },
   {
+    "id": "danish-53659349493236",
+    "source": "danish",
+    "sourceProductId": "53659349493236",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-classic-4-churchwarden",
+    "entityType": "offer",
+    "displayName": "Neerup, Classic 2, Churchwarden, 9 mm.",
+    "displayNameEn": "Neerup, Classic 2, Churchwarden, 9 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Classic 2, Churchwarden, 9 mm.",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Churchwarden",
+      "shapeSlug": "churchwarden",
+      "shapeZhName": "阅读斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 190.62,
+      "rawText": "USD 190.62",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1392,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150163-0c169593-465b-4dec-a595-a1938dbad9a7.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150163-0c169593-465b-4dec-a595-a1938dbad9a7.JPG",
+        "https://dps-media.aperi.io/_C150164-824686af-394c-4555-af35-5b797664f092.JPG",
+        "https://dps-media.aperi.io/_C150165-54e42b2f-9b20-450c-a80b-b61a3a9a40f5.JPG",
+        "https://dps-media.aperi.io/_C150166-fd3c3210-1701-4799-ba8d-dc8d588c9b54.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 265,
+      "heightMm": 52,
+      "weightGrams": 88,
+      "chamberDepthMm": 44,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 52
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Classic 2, Churchwarden, 9 mm.",
+      "keywords": [
+        "n3898",
+        "全新未使用",
+        "Churchwarden",
+        "阅读斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-54172739027948",
     "source": "danish",
     "sourceProductId": "54172739027948",
@@ -384250,6 +384854,125 @@
         "亚克力",
         "可购买",
         "Castello Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-59375745191957",
+    "source": "danish",
+    "sourceProductId": "59375745191957",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-classic-2-churchwarden-9-mm",
+    "entityType": "offer",
+    "displayName": "Neerup, Classic 2, Churchwarden, 9 mm.",
+    "displayNameEn": "Neerup, Classic 2, Churchwarden, 9 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Classic 2, Churchwarden, 9 mm.",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Churchwarden",
+      "shapeSlug": "churchwarden",
+      "shapeZhName": "阅读斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 190.62,
+      "rawText": "USD 190.62",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1392,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150167-1d714db5-150a-4cbc-9875-10a2f7fa27c4.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150167-1d714db5-150a-4cbc-9875-10a2f7fa27c4.JPG",
+        "https://dps-media.aperi.io/_C150168-bce3a92a-cbc2-41dc-b30e-da1bd2b59c79.JPG",
+        "https://dps-media.aperi.io/_C150169-5d6d2350-a238-4e8f-b9dd-ec66d504c640.JPG",
+        "https://dps-media.aperi.io/_C150170-d9756a56-2c09-4f7d-8979-233b554dc761.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 262,
+      "heightMm": 57,
+      "weightGrams": 78,
+      "chamberDepthMm": 43,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 44
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Classic 2, Churchwarden, 9 mm.",
+      "keywords": [
+        "n3899",
+        "全新未使用",
+        "Churchwarden",
+        "阅读斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
       ]
     },
     "integration": {
@@ -385601,6 +386324,127 @@
     }
   },
   {
+    "id": "danish-70016807315985",
+    "source": "danish",
+    "sourceProductId": "70016807315985",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/peder-jeppesen-ida-gr-4-bent-brandy-9-mm",
+    "entityType": "offer",
+    "displayName": "Peder Jeppesen, Ida Gr. 4, Bent Brandy, 9 mm.",
+    "displayNameEn": "Peder Jeppesen, Ida Gr. 4, Bent Brandy, 9 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Peder Jeppesen, Ida Gr. 4, Bent Brandy, 9 mm.",
+    "brand": {
+      "rawName": "Peder Jeppesen",
+      "canonicalName": "Peder Jeppesen",
+      "slug": "peder-jeppesen",
+      "zhName": "佩德·耶佩森",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Brandy",
+      "shapeSlug": "brandy",
+      "shapeZhName": "白兰地斗",
+      "finish": "Rusticated",
+      "finishSlug": "rusticated",
+      "finishZhName": "锈刻",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 318.75,
+      "rawText": "USD 318.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 2327,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150082-a5cf7246-75e1-45e6-bcd4-5f236f1ff946.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150082-a5cf7246-75e1-45e6-bcd4-5f236f1ff946.JPG",
+        "https://dps-media.aperi.io/_C150083-63623006-35cf-47b9-80cf-b93ce03f1071.JPG",
+        "https://dps-media.aperi.io/_C150084-b1880be7-2a97-4f0b-923f-99a8f1707f34.JPG",
+        "https://dps-media.aperi.io/_C150085-0ffd7b77-b8ba-4923-8892-1c86af3da087.JPG",
+        "https://dps-media.aperi.io/_C150086-7a2e92d3-5508-43e9-aeb9-60de2f9efe4f.JPG",
+        "https://dps-media.aperi.io/_C150087-09a2de16-df0d-4d8a-b1c5-8ae518fb6134.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 134,
+      "heightMm": 63,
+      "weightGrams": 124,
+      "chamberDepthMm": 47,
+      "chamberDiameterMm": 20,
+      "outsideDiameterMm": 50
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Peder Jeppesen",
+      "title": "Peder Jeppesen, Ida Gr. 4, Bent Brandy, 9 mm.",
+      "keywords": [
+        "PJ2563",
+        "全新未使用",
+        "Brandy",
+        "白兰地斗",
+        "Rusticated",
+        "锈刻",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Peder Jeppesen"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-70359154349434",
     "source": "danish",
     "sourceProductId": "70359154349434",
@@ -385720,6 +386564,127 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-70418748052084",
+    "source": "danish",
+    "sourceProductId": "70418748052084",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/peder-jeppesen-ida-gr-5-bent-brandy-9-mm",
+    "entityType": "offer",
+    "displayName": "Peder Jeppesen, Ida Gr. 5 Bent Brandy, 9 mm.",
+    "displayNameEn": "Peder Jeppesen, Ida Gr. 5 Bent Brandy, 9 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Peder Jeppesen, Ida Gr. 5 Bent Brandy, 9 mm.",
+    "brand": {
+      "rawName": "Peder Jeppesen",
+      "canonicalName": "Peder Jeppesen",
+      "slug": "peder-jeppesen",
+      "zhName": "佩德·耶佩森",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Brandy",
+      "shapeSlug": "brandy",
+      "shapeZhName": "白兰地斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 356.25,
+      "rawText": "USD 356.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 2601,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C160173-2cf8aec3-0af1-4699-8fc7-da4a4a354708.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C160173-2cf8aec3-0af1-4699-8fc7-da4a4a354708.JPG",
+        "https://dps-media.aperi.io/_C150107-9771cdcd-3a32-40e4-99df-b20bd12397da.JPG",
+        "https://dps-media.aperi.io/_C150108-5f1783c0-2200-4c2d-b9f0-61284131c4b0.JPG",
+        "https://dps-media.aperi.io/_C150109-b6fac79b-58e5-438d-9920-f803eff97592.JPG",
+        "https://dps-media.aperi.io/_C150110-caf7b4d3-922b-49ae-8898-09a0cb1c9acf.JPG",
+        "https://dps-media.aperi.io/_C150111-cce4d1a8-7695-4e5e-a171-5f579dc176a4.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 137,
+      "heightMm": 57,
+      "weightGrams": 107,
+      "chamberDepthMm": 45,
+      "chamberDiameterMm": 20,
+      "outsideDiameterMm": 53
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Peder Jeppesen",
+      "title": "Peder Jeppesen, Ida Gr. 5 Bent Brandy, 9 mm.",
+      "keywords": [
+        "PJ2567",
+        "全新未使用",
+        "Brandy",
+        "白兰地斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Peder Jeppesen"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -387767,6 +388732,364 @@
     }
   },
   {
+    "id": "danish-83746896144364",
+    "source": "danish",
+    "sourceProductId": "83746896144364",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/peder-jeppesen-ida-gr-3-bent-billard",
+    "entityType": "offer",
+    "displayName": "Peder Jeppesen, Ida Gr. 3, Bent Billard, 9 mm.",
+    "displayNameEn": "Peder Jeppesen, Ida Gr. 3, Bent Billard, 9 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Peder Jeppesen, Ida Gr. 3, Bent Billard, 9 mm.",
+    "brand": {
+      "rawName": "Peder Jeppesen",
+      "canonicalName": "Peder Jeppesen",
+      "slug": "peder-jeppesen",
+      "zhName": "佩德·耶佩森",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 300,
+      "rawText": "USD 300.00",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 2190,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150070-89d1f962-a25d-4459-9e80-a4692c7f571f.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150070-89d1f962-a25d-4459-9e80-a4692c7f571f.JPG",
+        "https://dps-media.aperi.io/_C150071-3a000ea6-7376-4776-8b8a-889067ba7fca.JPG",
+        "https://dps-media.aperi.io/_C150072-8bdbd655-7d76-4291-883c-4eb19d3ffe87.JPG",
+        "https://dps-media.aperi.io/_C150073-12295df0-df3d-4a93-b75d-16d556af96c7.JPG",
+        "https://dps-media.aperi.io/_C150074-212db117-ad6e-4e5a-becd-c2ae88789a56.JPG",
+        "https://dps-media.aperi.io/_C150075-a27aee36-48fb-4678-abba-9e2c17c6cb57.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 140,
+      "heightMm": 58,
+      "weightGrams": 98,
+      "chamberDepthMm": 41,
+      "chamberDiameterMm": 20,
+      "outsideDiameterMm": 52
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Peder Jeppesen",
+      "title": "Peder Jeppesen, Ida Gr. 3, Bent Billard, 9 mm.",
+      "keywords": [
+        "PJ2561",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Peder Jeppesen"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-85206186897354",
+    "source": "danish",
+    "sourceProductId": "85206186897354",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-classic-2-panelled-billard",
+    "entityType": "offer",
+    "displayName": "Neerup, Classic 2, Bent Panelled Brandy",
+    "displayNameEn": "Neerup, Classic 2, Bent Panelled Brandy",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Classic 2, Bent Panelled Brandy",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Brandy",
+      "shapeSlug": "brandy",
+      "shapeZhName": "白兰地斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 168.75,
+      "rawText": "USD 168.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1232,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150132-1ee0f7df-aef4-4107-9697-dc79e50f7f3a.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150132-1ee0f7df-aef4-4107-9697-dc79e50f7f3a.JPG",
+        "https://dps-media.aperi.io/_C150133-06d48af0-8fac-4c7e-bd79-c5c715752de0.JPG",
+        "https://dps-media.aperi.io/_C150134-d5838396-7456-4410-bc26-0dc62b2ade2f.JPG",
+        "https://dps-media.aperi.io/_C150135-dbd4d2c8-1b83-49e0-b0d5-11e312b3ce6b.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 154,
+      "heightMm": 57,
+      "weightGrams": 72,
+      "chamberDepthMm": 46,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 38
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Classic 2, Bent Panelled Brandy",
+      "keywords": [
+        "n3891",
+        "全新未使用",
+        "Brandy",
+        "白兰地斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-85351378847739",
+    "source": "danish",
+    "sourceProductId": "85351378847739",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/white-star-pipes-milano-623-full-bent-billard",
+    "entityType": "offer",
+    "displayName": "White Star Pipes, Milano 623, Full Bent Billard",
+    "displayNameEn": "White Star Pipes, Milano 623, Full Bent Billard",
+    "displayNameZh": null,
+    "rawTitle": "White Star Pipes, Milano 623, Full Bent Billard",
+    "brand": {
+      "rawName": "White Star",
+      "canonicalName": "White Star",
+      "slug": "white-star",
+      "zhName": "白星",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 53.13,
+      "rawText": "USD 53.13",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 388,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150005-2da5ad56-daa6-4121-8a56-63545f53a92a.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150005-2da5ad56-daa6-4121-8a56-63545f53a92a.JPG",
+        "https://dps-media.aperi.io/_C150006-b05f9eb3-adb6-4ab7-897c-8f7b30b17d2b.JPG",
+        "https://dps-media.aperi.io/_C150007-2505cdc4-c8a8-4985-8eee-0d41424b2a7b.JPG",
+        "https://dps-media.aperi.io/_C150008-3a2fe409-ded1-4171-a2cf-1307b764cbf8.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 133,
+      "heightMm": 46,
+      "weightGrams": 47,
+      "chamberDepthMm": 37,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 35
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "White Star",
+      "title": "White Star Pipes, Milano 623, Full Bent Billard",
+      "keywords": [
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "White Star"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-89173817093447",
     "source": "danish",
     "sourceProductId": "89173817093447",
@@ -388709,6 +390032,126 @@
         "硫化橡胶",
         "可购买",
         "GBP Pipes, George Boyadjiev"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-105110409197914",
+    "source": "danish",
+    "sourceProductId": "105110409197914",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-classic-5-slight-bent-tomato-2",
+    "entityType": "offer",
+    "displayName": "Neerup, Classic 5, Slight Bent Tomato",
+    "displayNameEn": "Neerup, Classic 5, Slight Bent Tomato",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Classic 5, Slight Bent Tomato",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Tomato",
+      "shapeSlug": "tomato",
+      "shapeZhName": "番茄斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 236.87,
+      "rawText": "USD 236.87",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1729,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150153-6c255840-c702-4917-8b94-8cf4ba0e0e76.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150153-6c255840-c702-4917-8b94-8cf4ba0e0e76.JPG",
+        "https://dps-media.aperi.io/_C150154-a225d364-385b-4845-ba28-a26a34ab9073.JPG",
+        "https://dps-media.aperi.io/_C150155-3308a30d-9f3b-4229-b416-fea7933104f4.JPG",
+        "https://dps-media.aperi.io/_C150156-e50f54db-6cd9-4b54-a8e4-61355affe552.JPG",
+        "https://dps-media.aperi.io/_C150157-1a700e2c-da60-4b4b-a707-763400467553.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 140,
+      "heightMm": 47,
+      "weightGrams": 79,
+      "chamberDepthMm": 37,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 55
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Classic 5, Slight Bent Tomato",
+      "keywords": [
+        "n3896",
+        "全新未使用",
+        "Tomato",
+        "番茄斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
       ]
     },
     "integration": {
@@ -390181,6 +391624,125 @@
     }
   },
   {
+    "id": "danish-119060265939669",
+    "source": "danish",
+    "sourceProductId": "119060265939669",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-classic-2-bent-pot",
+    "entityType": "offer",
+    "displayName": "Neerup, Classic 2, Bent Pot, 9 mm.",
+    "displayNameEn": "Neerup, Classic 2, Bent Pot, 9 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Classic 2, Bent Pot, 9 mm.",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Pot",
+      "shapeSlug": "pot",
+      "shapeZhName": "罐式斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 168.75,
+      "rawText": "USD 168.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1232,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150124-51562bf6-36e7-4181-bcb4-7000820e76fc.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150124-51562bf6-36e7-4181-bcb4-7000820e76fc.JPG",
+        "https://dps-media.aperi.io/_C150125-e8bc7948-717f-4f07-a561-1d71e00a07da.JPG",
+        "https://dps-media.aperi.io/_C150126-c561c558-6bcb-49bd-9515-5666ed6cb663.JPG",
+        "https://dps-media.aperi.io/_C150127-f8438cfc-7cc4-48b7-8f22-217725f2f242.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 139,
+      "heightMm": 42,
+      "weightGrams": 71,
+      "chamberDepthMm": 34,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 52
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Classic 2, Bent Pot, 9 mm.",
+      "keywords": [
+        "n3889",
+        "全新未使用",
+        "Pot",
+        "罐式斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-120741147868252",
     "source": "danish",
     "sourceProductId": "120741147868252",
@@ -391008,6 +392570,127 @@
       "legacyMissingFields": [],
       "adapterWarnings": [
         "shape:null",
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-126378404601381",
+    "source": "danish",
+    "sourceProductId": "126378404601381",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/peder-jeppesen-ida-gr-6-freehand-sitter",
+    "entityType": "offer",
+    "displayName": "Peder Jeppesen, Ida Gr. 6, Freehand Sitter",
+    "displayNameEn": "Peder Jeppesen, Ida Gr. 6, Freehand Sitter",
+    "displayNameZh": null,
+    "rawTitle": "Peder Jeppesen, Ida Gr. 6, Freehand Sitter",
+    "brand": {
+      "rawName": "Peder Jeppesen",
+      "canonicalName": "Peder Jeppesen",
+      "slug": "peder-jeppesen",
+      "zhName": "佩德·耶佩森",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Freehand",
+      "shapeSlug": "freehand",
+      "shapeZhName": "自由式斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 450,
+      "rawText": "USD 450.00",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 3285,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150094-53d8624a-7a16-4309-9478-65e9afdea137.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150094-53d8624a-7a16-4309-9478-65e9afdea137.JPG",
+        "https://dps-media.aperi.io/_C150095-9ede3521-bde8-4578-bc51-18fa34ee8ef7.JPG",
+        "https://dps-media.aperi.io/_C150096-5f23d3a5-4d5b-4d7c-8bde-6e73f6c603d7.JPG",
+        "https://dps-media.aperi.io/_C150097-4842c1c6-3bd3-45ee-b361-27cbac6d7283.JPG",
+        "https://dps-media.aperi.io/_C150098-2df4bf79-5981-4a03-b86c-a3abba18d337.JPG",
+        "https://dps-media.aperi.io/_C150099-0b594573-954b-4f55-8127-18744aa2f39c.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 150,
+      "heightMm": 49,
+      "weightGrams": 111,
+      "chamberDepthMm": 40,
+      "chamberDiameterMm": 20,
+      "outsideDiameterMm": 56
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Peder Jeppesen",
+      "title": "Peder Jeppesen, Ida Gr. 6, Freehand Sitter",
+      "keywords": [
+        "PJ2565",
+        "全新未使用",
+        "Freehand",
+        "自由式斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Peder Jeppesen"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
         "bowlMaterial:null"
       ]
     },
@@ -394271,6 +395954,243 @@
     }
   },
   {
+    "id": "danish-163976008557626",
+    "source": "danish",
+    "sourceProductId": "163976008557626",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/white-star-pipes-milano-354-billard",
+    "entityType": "offer",
+    "displayName": "White Star Pipes, Milano 354, Billard",
+    "displayNameEn": "White Star Pipes, Milano 354, Billard",
+    "displayNameZh": null,
+    "rawTitle": "White Star Pipes, Milano 354, Billard",
+    "brand": {
+      "rawName": "White Star",
+      "canonicalName": "White Star",
+      "slug": "white-star",
+      "zhName": "白星",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 53.13,
+      "rawText": "USD 53.13",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 388,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150013-c17c603b-9247-4c2b-84b9-ed9e0c568186.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150013-c17c603b-9247-4c2b-84b9-ed9e0c568186.JPG",
+        "https://dps-media.aperi.io/_C150014-ae0665d4-c87f-4e9c-980f-a807fcd70452.JPG",
+        "https://dps-media.aperi.io/_C150015-b7b12c99-a661-4101-8f1e-2f671fb8b35e.JPG",
+        "https://dps-media.aperi.io/_C150016-a822d582-8785-4ce0-a675-de2c5b581c83.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 145,
+      "heightMm": 45,
+      "weightGrams": 42,
+      "chamberDepthMm": 38,
+      "chamberDiameterMm": 20,
+      "outsideDiameterMm": 36
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "White Star",
+      "title": "White Star Pipes, Milano 354, Billard",
+      "keywords": [
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "White Star"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-164784301569441",
+    "source": "danish",
+    "sourceProductId": "164784301569441",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-classic-2-q-b-tomato",
+    "entityType": "offer",
+    "displayName": "Neerup, Classic 2, Q.B Tomato",
+    "displayNameEn": "Neerup, Classic 2, Q.B Tomato",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Classic 2, Q.B Tomato",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Tomato",
+      "shapeSlug": "tomato",
+      "shapeZhName": "番茄斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 168.75,
+      "rawText": "USD 168.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1232,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150140-53bdf980-1ecb-41d8-b2ff-98e1fcce73a0.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150140-53bdf980-1ecb-41d8-b2ff-98e1fcce73a0.JPG",
+        "https://dps-media.aperi.io/_C150141-2ab2b1f1-4279-4e8a-b9d7-bed9458647c3.JPG",
+        "https://dps-media.aperi.io/_C150142-87383d4e-5654-45f0-ac26-ab2c41714219.JPG",
+        "https://dps-media.aperi.io/_C150143-7927fb5f-2e6c-4d2b-bf90-b3b63c510b65.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 138,
+      "heightMm": 45,
+      "weightGrams": 90,
+      "chamberDepthMm": 36,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 54
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Classic 2, Q.B Tomato",
+      "keywords": [
+        "n3893",
+        "全新未使用",
+        "Tomato",
+        "番茄斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-165232567089718",
     "source": "danish",
     "sourceProductId": "165232567089718",
@@ -394876,6 +396796,248 @@
     }
   },
   {
+    "id": "danish-167145948588867",
+    "source": "danish",
+    "sourceProductId": "167145948588867",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/peder-jeppesen-boutique-gr-3-rustic-brandy",
+    "entityType": "offer",
+    "displayName": "Peder Jeppesen, Boutique Gr. 3, Rustic Brandy",
+    "displayNameEn": "Peder Jeppesen, Boutique Gr. 3, Rustic Brandy",
+    "displayNameZh": null,
+    "rawTitle": "Peder Jeppesen, Boutique Gr. 3, Rustic Brandy",
+    "brand": {
+      "rawName": "Peder Jeppesen",
+      "canonicalName": "Peder Jeppesen",
+      "slug": "peder-jeppesen",
+      "zhName": "佩德·耶佩森",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Brandy",
+      "shapeSlug": "brandy",
+      "shapeZhName": "白兰地斗",
+      "finish": "Rusticated",
+      "finishSlug": "rusticated",
+      "finishZhName": "锈刻",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 499.38,
+      "rawText": "USD 499.38",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 3645,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150064-4a7b96ec-0cbb-4eb4-87f5-03e45919fe29.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150064-4a7b96ec-0cbb-4eb4-87f5-03e45919fe29.JPG",
+        "https://dps-media.aperi.io/_C150065-5892a97e-121e-4b25-9545-86240df24d78.JPG",
+        "https://dps-media.aperi.io/_C150066-72d7b51c-2f69-4d3e-8599-9adcb8af1e22.JPG",
+        "https://dps-media.aperi.io/_C150067-14276fae-cec0-4caa-b454-45cedecec2df.JPG",
+        "https://dps-media.aperi.io/_C150068-295226a7-d35f-44f1-a27a-86fea2c4e964.JPG",
+        "https://dps-media.aperi.io/_C150069-e54146bc-33e9-43ac-9e27-1164df5a0101.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 133,
+      "heightMm": 48,
+      "weightGrams": 74,
+      "chamberDepthMm": 38,
+      "chamberDiameterMm": 20,
+      "outsideDiameterMm": 45
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Peder Jeppesen",
+      "title": "Peder Jeppesen, Boutique Gr. 3, Rustic Brandy",
+      "keywords": [
+        "PJ2560",
+        "全新未使用",
+        "Brandy",
+        "白兰地斗",
+        "Rusticated",
+        "锈刻",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Peder Jeppesen"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-167995631749521",
+    "source": "danish",
+    "sourceProductId": "167995631749521",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/peder-jeppesen-ida-gr-5-freehand",
+    "entityType": "offer",
+    "displayName": "Peder Jeppesen, Ida Gr. 5, Freehand",
+    "displayNameEn": "Peder Jeppesen, Ida Gr. 5, Freehand",
+    "displayNameZh": null,
+    "rawTitle": "Peder Jeppesen, Ida Gr. 5, Freehand",
+    "brand": {
+      "rawName": "Peder Jeppesen",
+      "canonicalName": "Peder Jeppesen",
+      "slug": "peder-jeppesen",
+      "zhName": "佩德·耶佩森",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Freehand",
+      "shapeSlug": "freehand",
+      "shapeZhName": "自由式斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 356.25,
+      "rawText": "USD 356.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 2601,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150076-0f7e1c61-6472-437c-9fc9-baf285e7645c.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150076-0f7e1c61-6472-437c-9fc9-baf285e7645c.JPG",
+        "https://dps-media.aperi.io/_C150077-b4acf738-233d-497b-9ed2-bc3a930796b5.JPG",
+        "https://dps-media.aperi.io/_C150078-29ea3a6f-1c28-4a0a-9ec1-1c54acb4b1b7.JPG",
+        "https://dps-media.aperi.io/_C150079-00e1bfc0-0477-4a40-97ee-ae684c6e7d98.JPG",
+        "https://dps-media.aperi.io/_C150080-4822df5d-8ac8-47c3-839d-f9e024c41a17.JPG",
+        "https://dps-media.aperi.io/_C150081-5eec8933-ca30-4936-931f-c60d6f30ccc6.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 165,
+      "heightMm": 55,
+      "weightGrams": 123,
+      "chamberDepthMm": 47,
+      "chamberDiameterMm": 20,
+      "outsideDiameterMm": 59
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Peder Jeppesen",
+      "title": "Peder Jeppesen, Ida Gr. 5, Freehand",
+      "keywords": [
+        "Pj2562",
+        "全新未使用",
+        "Freehand",
+        "自由式斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Peder Jeppesen"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-168015427251603",
     "source": "danish",
     "sourceProductId": "168015427251603",
@@ -394922,12 +397084,12 @@
       "canonical": "estate"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -394990,11 +397152,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -396081,6 +398243,128 @@
     }
   },
   {
+    "id": "danish-179371128289449",
+    "source": "danish",
+    "sourceProductId": "179371128289449",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/peder-jeppesen-hg-gr-11-bent-brandy",
+    "entityType": "offer",
+    "displayName": "Peder Jeppesen, HG Gr. 11, Bent Brandy",
+    "displayNameEn": "Peder Jeppesen, HG Gr. 11, Bent Brandy",
+    "displayNameZh": null,
+    "rawTitle": "Peder Jeppesen, HG Gr. 11, Bent Brandy",
+    "brand": {
+      "rawName": "Peder Jeppesen",
+      "canonicalName": "Peder Jeppesen",
+      "slug": "peder-jeppesen",
+      "zhName": "佩德·耶佩森",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Brandy",
+      "shapeSlug": "brandy",
+      "shapeZhName": "白兰地斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 1281.25,
+      "rawText": "USD 1281.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 9353,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150051-0ee15f90-4055-45e1-85fd-9f00436cf7a6.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150051-0ee15f90-4055-45e1-85fd-9f00436cf7a6.JPG",
+        "https://dps-media.aperi.io/_C150052-bc4526a2-e458-4a58-8aeb-d1df41be1d9b.JPG",
+        "https://dps-media.aperi.io/_C150053-677faab8-5585-4182-bd6d-c18bcd3fa1ae.JPG",
+        "https://dps-media.aperi.io/_C150054-1d6b8ffa-cfbb-4c1f-ac1e-bf5fd81b833c.JPG",
+        "https://dps-media.aperi.io/_C150055-f3304b8b-5a41-4aae-ba2b-9a4015d8e480.JPG",
+        "https://dps-media.aperi.io/_C150056-d37929de-3ba8-4b99-849e-b7443d9442b5.JPG",
+        "https://dps-media.aperi.io/_C150057-a8e5be7a-afb4-4a5f-bb1c-9fe4dc95c02f.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 149,
+      "heightMm": 63,
+      "weightGrams": 130,
+      "chamberDepthMm": 46,
+      "chamberDiameterMm": 20,
+      "outsideDiameterMm": 52
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Peder Jeppesen",
+      "title": "Peder Jeppesen, HG Gr. 11, Bent Brandy",
+      "keywords": [
+        "PJ2558",
+        "全新未使用",
+        "Brandy",
+        "白兰地斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Peder Jeppesen"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-179892457039082",
     "source": "danish",
     "sourceProductId": "179892457039082",
@@ -396441,6 +398725,246 @@
     }
   },
   {
+    "id": "danish-183194001362533",
+    "source": "danish",
+    "sourceProductId": "183194001362533",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/peder-jeppesen-hg-gr-giant-bent-billard",
+    "entityType": "offer",
+    "displayName": "Peder Jeppesen, HG Gr. Giant, Bent Billard",
+    "displayNameEn": "Peder Jeppesen, HG Gr. Giant, Bent Billard",
+    "displayNameZh": null,
+    "rawTitle": "Peder Jeppesen, HG Gr. Giant, Bent Billard",
+    "brand": {
+      "rawName": "Peder Jeppesen",
+      "canonicalName": "Peder Jeppesen",
+      "slug": "peder-jeppesen",
+      "zhName": "佩德·耶佩森",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 1206.25,
+      "rawText": "USD 1206.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 8806,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150058-4e3000df-18e7-4b87-a966-c1fa5afa7afa.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150058-4e3000df-18e7-4b87-a966-c1fa5afa7afa.JPG",
+        "https://dps-media.aperi.io/_C150059-3be64af5-b3ed-474e-9f34-8366338d4086.JPG",
+        "https://dps-media.aperi.io/_C150060-567d2067-2bdd-4f95-b006-b4d168e4eea4.JPG",
+        "https://dps-media.aperi.io/_C150061-328e0703-8268-46a9-8f55-3f2887f4ef8e.JPG",
+        "https://dps-media.aperi.io/_C150062-67081806-0d07-45b3-a497-10e91375cc0c.JPG",
+        "https://dps-media.aperi.io/_C150063-cd5174a3-a89a-46f8-b9da-67e8f682a861.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 155,
+      "heightMm": 66,
+      "weightGrams": 166,
+      "chamberDepthMm": 54,
+      "chamberDiameterMm": 23,
+      "outsideDiameterMm": 64
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Peder Jeppesen",
+      "title": "Peder Jeppesen, HG Gr. Giant, Bent Billard",
+      "keywords": [
+        "PJ2559",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Peder Jeppesen"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-183364859705246",
+    "source": "danish",
+    "sourceProductId": "183364859705246",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-classic-2-rhodesian-sitter",
+    "entityType": "offer",
+    "displayName": "Neerup, Classic 2, Rhodesian Sitter",
+    "displayNameEn": "Neerup, Classic 2, Rhodesian Sitter",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Classic 2, Rhodesian Sitter",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Rhodesian",
+      "shapeSlug": "rhodesian",
+      "shapeZhName": "牛头斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 168.75,
+      "rawText": "USD 168.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1232,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150136-ce86b71d-14b0-41cf-9406-abb988ec338a.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150136-ce86b71d-14b0-41cf-9406-abb988ec338a.JPG",
+        "https://dps-media.aperi.io/_C150137-cc127d96-cb99-438f-8d9f-62f807859aef.JPG",
+        "https://dps-media.aperi.io/_C150138-afaa0489-d084-4b9f-aaab-16d3b2bdbf63.JPG",
+        "https://dps-media.aperi.io/_C150139-e50b454e-63fe-4e6b-9715-d5430d3bff31.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 130,
+      "heightMm": 41,
+      "weightGrams": 65,
+      "chamberDepthMm": 35,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 53
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Classic 2, Rhodesian Sitter",
+      "keywords": [
+        "n3892",
+        "全新未使用",
+        "Rhodesian",
+        "牛头斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-184107445184098",
     "source": "danish",
     "sourceProductId": "184107445184098",
@@ -396783,6 +399307,126 @@
         "硫化橡胶",
         "可购买",
         "Benni Jørgensen"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-187137506753294",
+    "source": "danish",
+    "sourceProductId": "187137506753294",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-classic-4-q-b-squat-tomato",
+    "entityType": "offer",
+    "displayName": "Neerup, Classic 4, Q.B Squat Tomato",
+    "displayNameEn": "Neerup, Classic 4, Q.B Squat Tomato",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Classic 4, Q.B Squat Tomato",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Tomato",
+      "shapeSlug": "tomato",
+      "shapeZhName": "番茄斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 221.87,
+      "rawText": "USD 221.87",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1620,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150158-eadc0220-5589-464b-8384-4debba10d7cb.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150158-eadc0220-5589-464b-8384-4debba10d7cb.JPG",
+        "https://dps-media.aperi.io/_C150159-a8e59dca-0f06-4318-8f9d-8adffbc03ef5.JPG",
+        "https://dps-media.aperi.io/_C150160-11a4c6ac-e68a-4860-81aa-98de1584458d.JPG",
+        "https://dps-media.aperi.io/_C150161-3bcaaa06-cccf-4a3d-a903-8b24f257489e.JPG",
+        "https://dps-media.aperi.io/_C150162-f0f1fad7-7865-4361-a7cd-697c3f17418c.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 139,
+      "heightMm": 43,
+      "weightGrams": 73,
+      "chamberDepthMm": 37,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 55
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Classic 4, Q.B Squat Tomato",
+      "keywords": [
+        "n3897",
+        "全新未使用",
+        "Tomato",
+        "番茄斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
       ]
     },
     "integration": {
@@ -397162,6 +399806,127 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-189151668231876",
+    "source": "danish",
+    "sourceProductId": "189151668231876",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/peder-jeppesen-ida-gr-3-lovat-sitter",
+    "entityType": "offer",
+    "displayName": "Peder Jeppesen, Ida Gr. 3 Lovat Sitter, 9 mm.",
+    "displayNameEn": "Peder Jeppesen, Ida Gr. 3 Lovat Sitter, 9 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Peder Jeppesen, Ida Gr. 3 Lovat Sitter, 9 mm.",
+    "brand": {
+      "rawName": "Peder Jeppesen",
+      "canonicalName": "Peder Jeppesen",
+      "slug": "peder-jeppesen",
+      "zhName": "佩德·耶佩森",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Lovat",
+      "shapeSlug": "lovat",
+      "shapeZhName": "罗瓦斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 300,
+      "rawText": "USD 300.00",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 2190,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150100-cfb99dc7-2140-4113-a4b7-96c81c7848de.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150100-cfb99dc7-2140-4113-a4b7-96c81c7848de.JPG",
+        "https://dps-media.aperi.io/_C150101-54d14377-444e-4bdb-894f-563cf733016c.JPG",
+        "https://dps-media.aperi.io/_C150102-49502410-5212-46be-9f29-31958afcda1d.JPG",
+        "https://dps-media.aperi.io/_C150103-8acb9ce4-aab1-43cd-b650-1debb22ef154.JPG",
+        "https://dps-media.aperi.io/_C150104-f299bf44-494c-45f4-bb3d-1c73e74ba3ec.JPG",
+        "https://dps-media.aperi.io/_C150105-f784a87a-88dd-4b5d-a649-5af992ec0693.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 136,
+      "heightMm": 48,
+      "weightGrams": 72,
+      "chamberDepthMm": 40,
+      "chamberDiameterMm": 20,
+      "outsideDiameterMm": 47
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Peder Jeppesen",
+      "title": "Peder Jeppesen, Ida Gr. 3 Lovat Sitter, 9 mm.",
+      "keywords": [
+        "PJ2566",
+        "全新未使用",
+        "Lovat",
+        "罗瓦斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Peder Jeppesen"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -398229,6 +400994,125 @@
       "legacyMissingFields": [],
       "adapterWarnings": [
         "shape:null",
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-201601833177538",
+    "source": "danish",
+    "sourceProductId": "201601833177538",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-classic-2-slight-bent-billard",
+    "entityType": "offer",
+    "displayName": "Neerup, Classic 2, Slight Bent Billard, 9 mm.",
+    "displayNameEn": "Neerup, Classic 2, Slight Bent Billard, 9 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Classic 2, Slight Bent Billard, 9 mm.",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 168.75,
+      "rawText": "USD 168.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1232,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150144-fe990a3a-b633-4ab8-ac9d-76cd16f2d1fa.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150144-fe990a3a-b633-4ab8-ac9d-76cd16f2d1fa.JPG",
+        "https://dps-media.aperi.io/_C150145-b5f06ed4-809a-4e6c-aecd-2c8d7b5715b7.JPG",
+        "https://dps-media.aperi.io/_C150146-d18b642b-a2d6-4d12-acf4-689cde0a8598.JPG",
+        "https://dps-media.aperi.io/_C150147-55c2056a-c5ae-4814-9462-b175b5f00a72.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 139,
+      "heightMm": 47,
+      "weightGrams": 63,
+      "chamberDepthMm": 39,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 45
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Classic 2, Slight Bent Billard, 9 mm.",
+      "keywords": [
+        "n3894",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
         "bowlMaterial:null"
       ]
     },
@@ -399570,6 +402454,127 @@
     }
   },
   {
+    "id": "danish-213150084972432",
+    "source": "danish",
+    "sourceProductId": "213150084972432",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/peder-jeppesen-ida-gr-3-churchwarden",
+    "entityType": "offer",
+    "displayName": "Peder Jeppesen, Ida Gr. 3, Churchwarden",
+    "displayNameEn": "Peder Jeppesen, Ida Gr. 3, Churchwarden",
+    "displayNameZh": null,
+    "rawTitle": "Peder Jeppesen, Ida Gr. 3, Churchwarden",
+    "brand": {
+      "rawName": "Peder Jeppesen",
+      "canonicalName": "Peder Jeppesen",
+      "slug": "peder-jeppesen",
+      "zhName": "佩德·耶佩森",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Churchwarden",
+      "shapeSlug": "churchwarden",
+      "shapeZhName": "阅读斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 321.87,
+      "rawText": "USD 321.87",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 2350,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150118-be09a2c0-2a21-4954-80d4-2794bd54f877.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150118-be09a2c0-2a21-4954-80d4-2794bd54f877.JPG",
+        "https://dps-media.aperi.io/_C150119-330b5624-9ab3-42e2-bf1b-7014570f80a3.JPG",
+        "https://dps-media.aperi.io/_C150120-67c4e683-31fb-4627-a7ae-be90e5f105b5.JPG",
+        "https://dps-media.aperi.io/_C150121-1a1c5552-9634-4eb7-a43e-fe7069c40e79.JPG",
+        "https://dps-media.aperi.io/_C150122-49578184-f784-472a-9aab-dae651723321.JPG",
+        "https://dps-media.aperi.io/_C150123-0b03eb46-f9c7-4ffd-9986-433991c9d47b.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 255,
+      "heightMm": 50,
+      "weightGrams": 100,
+      "chamberDepthMm": 44,
+      "chamberDiameterMm": 20,
+      "outsideDiameterMm": 50
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Peder Jeppesen",
+      "title": "Peder Jeppesen, Ida Gr. 3, Churchwarden",
+      "keywords": [
+        "PJ2569",
+        "全新未使用",
+        "Churchwarden",
+        "阅读斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Peder Jeppesen"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-214445405710489",
     "source": "danish",
     "sourceProductId": "214445405710489",
@@ -400767,6 +403772,124 @@
     }
   },
   {
+    "id": "danish-231963932890902",
+    "source": "danish",
+    "sourceProductId": "231963932890902",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/white-star-pipes-chianti-535-bent-billard",
+    "entityType": "offer",
+    "displayName": "White Star Pipes, Chianti 535, Bent Billard",
+    "displayNameEn": "White Star Pipes, Chianti 535, Bent Billard",
+    "displayNameZh": null,
+    "rawTitle": "White Star Pipes, Chianti 535, Bent Billard",
+    "brand": {
+      "rawName": "White Star",
+      "canonicalName": "White Star",
+      "slug": "white-star",
+      "zhName": "白星",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 53.13,
+      "rawText": "USD 53.13",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 388,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150001-997162ea-2adf-4c1f-9608-31f2e2d1ec99.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150001-997162ea-2adf-4c1f-9608-31f2e2d1ec99.JPG",
+        "https://dps-media.aperi.io/_C150002-6ee33861-6ee2-4900-949b-30e199f45763.JPG",
+        "https://dps-media.aperi.io/_C150003-64ae1425-a00f-47e3-8b39-27bd0aad91b0.JPG",
+        "https://dps-media.aperi.io/_C150004-28cf18ea-35ab-4ee2-a5b1-941479959806.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 141,
+      "heightMm": 38,
+      "weightGrams": 47,
+      "chamberDepthMm": 38,
+      "chamberDiameterMm": 20,
+      "outsideDiameterMm": 38
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "White Star",
+      "title": "White Star Pipes, Chianti 535, Bent Billard",
+      "keywords": [
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "White Star"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-232267777157102",
     "source": "danish",
     "sourceProductId": "232267777157102",
@@ -400867,6 +403990,125 @@
         "亚克力",
         "可购买",
         "Castello Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-232288150362556",
+    "source": "danish",
+    "sourceProductId": "232288150362556",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-classic-2-bent-pot-2",
+    "entityType": "offer",
+    "displayName": "Neerup, Classic 2, Bent Pot",
+    "displayNameEn": "Neerup, Classic 2, Bent Pot",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Classic 2, Bent Pot",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Pot",
+      "shapeSlug": "pot",
+      "shapeZhName": "罐式斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 168.75,
+      "rawText": "USD 168.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1232,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150128-1f7167c4-019e-43fa-b2d8-65e4b61a29c9.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150128-1f7167c4-019e-43fa-b2d8-65e4b61a29c9.JPG",
+        "https://dps-media.aperi.io/_C150129-bda1149a-3fc3-4985-a5cc-83bf3c9de55a.JPG",
+        "https://dps-media.aperi.io/_C150130-3ee7344e-9e79-4a38-bda5-ea3667c003c4.JPG",
+        "https://dps-media.aperi.io/_C150131-1bf0dfc5-ce79-4445-bd91-8ac5bfdbc0c1.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 137,
+      "heightMm": 43,
+      "weightGrams": 77,
+      "chamberDepthMm": 32,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 53
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Classic 2, Bent Pot",
+      "keywords": [
+        "n3890",
+        "全新未使用",
+        "Pot",
+        "罐式斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
       ]
     },
     "integration": {
@@ -401532,12 +404774,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -401599,11 +404841,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -402069,6 +405311,124 @@
         "硫化橡胶",
         "可购买",
         "Anne Julie"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-242857412032024",
+    "source": "danish",
+    "sourceProductId": "242857412032024",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/white-star-pipes-milano-745-billard",
+    "entityType": "offer",
+    "displayName": "White Star Pipes, Milano 745, Billard",
+    "displayNameEn": "White Star Pipes, Milano 745, Billard",
+    "displayNameZh": null,
+    "rawTitle": "White Star Pipes, Milano 745, Billard",
+    "brand": {
+      "rawName": "White Star",
+      "canonicalName": "White Star",
+      "slug": "white-star",
+      "zhName": "白星",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 53.13,
+      "rawText": "USD 53.13",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 388,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150009-970d135a-fd27-429c-8ece-1104c04fbc2d.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150009-970d135a-fd27-429c-8ece-1104c04fbc2d.JPG",
+        "https://dps-media.aperi.io/_C150010-72e58d0f-38be-433d-9823-5a83a2b85978.JPG",
+        "https://dps-media.aperi.io/_C150011-a17415ed-e0e9-422c-b526-418da9208448.JPG",
+        "https://dps-media.aperi.io/_C150012-2cb33234-bddf-4bc7-9bc4-3dcc13871516.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 150,
+      "heightMm": 50,
+      "weightGrams": 37,
+      "chamberDepthMm": 43,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 33
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "White Star",
+      "title": "White Star Pipes, Milano 745, Billard",
+      "keywords": [
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "White Star"
       ]
     },
     "integration": {
@@ -406427,6 +409787,127 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-277180211017972",
+    "source": "danish",
+    "sourceProductId": "277180211017972",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/peder-jeppesen-ida-gr-5-bent-round-dublin-9-mm",
+    "entityType": "offer",
+    "displayName": "Peder Jeppesen, Ida Gr. 5 Bent Round Dublin, 9 mm.",
+    "displayNameEn": "Peder Jeppesen, Ida Gr. 5 Bent Round Dublin, 9 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Peder Jeppesen, Ida Gr. 5 Bent Round Dublin, 9 mm.",
+    "brand": {
+      "rawName": "Peder Jeppesen",
+      "canonicalName": "Peder Jeppesen",
+      "slug": "peder-jeppesen",
+      "zhName": "佩德·耶佩森",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Dublin",
+      "shapeSlug": "dublin",
+      "shapeZhName": "都柏林斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 356.25,
+      "rawText": "USD 356.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 2601,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C150112-ddd85932-1c73-4ef3-8cbb-d0f23bf558bb.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C150112-ddd85932-1c73-4ef3-8cbb-d0f23bf558bb.JPG",
+        "https://dps-media.aperi.io/_C150113-893bfbed-53d2-42be-aa38-f86db27ac5f6.JPG",
+        "https://dps-media.aperi.io/_C150114-cf0dece3-330e-4a4d-ae0e-2960dba6e2e0.JPG",
+        "https://dps-media.aperi.io/_C150115-7febf4ee-7e75-44fb-a617-d72193f2cf05.JPG",
+        "https://dps-media.aperi.io/_C150116-157bb41b-3b0c-4838-97f1-6cfd5129e117.JPG",
+        "https://dps-media.aperi.io/_C150117-2f634301-0de1-4195-9a5a-d58e6ae6f2ad.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 135,
+      "heightMm": 46,
+      "weightGrams": 73,
+      "chamberDepthMm": 35,
+      "chamberDiameterMm": 20,
+      "outsideDiameterMm": 53
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Peder Jeppesen",
+      "title": "Peder Jeppesen, Ida Gr. 5 Bent Round Dublin, 9 mm.",
+      "keywords": [
+        "PJ2568",
+        "全新未使用",
+        "Dublin",
+        "都柏林斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Peder Jeppesen"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
     }
   },
   {
