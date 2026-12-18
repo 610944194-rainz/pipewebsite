@@ -79616,12 +79616,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -79682,11 +79682,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -129507,12 +129507,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -129575,11 +129575,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -143177,12 +143177,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -143244,11 +143244,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -174554,12 +174554,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -174620,11 +174620,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -175992,12 +175992,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -176058,11 +176058,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -186131,12 +186131,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -186198,11 +186198,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -203673,12 +203673,12 @@
       "canonical": "estate"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -203740,11 +203740,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -304245,12 +304245,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -304311,11 +304311,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -379104,6 +379104,126 @@
     }
   },
   {
+    "id": "danish-9977661459543",
+    "source": "danish",
+    "sourceProductId": "9977661459543",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/stanwell-flame-grain-silver-95-diplomat-9-mm-10",
+    "entityType": "offer",
+    "displayName": "Stanwell, Flame Grain Silver 95, Diplomat, 9 mm.",
+    "displayNameEn": "Stanwell, Flame Grain Silver 95, Diplomat, 9 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Stanwell, Flame Grain Silver 95, Diplomat, 9 mm.",
+    "brand": {
+      "rawName": "Stanwell Pipes",
+      "canonicalName": "Stanwell Pipes",
+      "slug": "stanwell-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": false,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 418.75,
+      "rawText": "USD 418.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 3057,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C170020-54340e7b-c46e-44bf-83c5-36cc067b0439.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C170020-54340e7b-c46e-44bf-83c5-36cc067b0439.JPG",
+        "https://dps-media.aperi.io/_C170021-e620f6ff-005f-4893-9966-adbb44f07a28.JPG",
+        "https://dps-media.aperi.io/_C170022-82048797-5116-4c54-a055-fb750464e45a.JPG",
+        "https://dps-media.aperi.io/_C170023-ca222d58-c0f0-4c71-8803-c1c580569eb6.JPG",
+        "https://dps-media.aperi.io/_C170024-a45c4d1d-ed0c-49da-9bc3-b8f29512c467.JPG",
+        "https://dps-media.aperi.io/_C170025-3c2295cb-8469-4f7b-860d-06ba3493e15c.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 145,
+      "heightMm": 39,
+      "weightGrams": 69,
+      "chamberDepthMm": 28,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 52
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Stanwell Pipes",
+      "title": "Stanwell, Flame Grain Silver 95, Diplomat, 9 mm.",
+      "keywords": [
+        "17998-10",
+        "全新未使用",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Stanwell Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "shape:null",
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-10015409177791",
     "source": "danish",
     "sourceProductId": "10015409177791",
@@ -381976,6 +382096,125 @@
       "legacyMissingFields": [],
       "adapterWarnings": [
         "shape:null",
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-37218189915926",
+    "source": "danish",
+    "sourceProductId": "37218189915926",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/chacom-spigot-diablo-185-billard",
+    "entityType": "offer",
+    "displayName": "Chacom, Spigot Diablo 185, Billard",
+    "displayNameEn": "Chacom, Spigot Diablo 185, Billard",
+    "displayNameZh": null,
+    "rawTitle": "Chacom, Spigot Diablo 185, Billard",
+    "brand": {
+      "rawName": "Chacom",
+      "canonicalName": "Chacom",
+      "slug": "chacom",
+      "zhName": "查科姆",
+      "country": "France",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 149.38,
+      "rawText": "USD 149.38",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1090,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C160001-e518da87-1a12-42c2-925b-1bf953d2a02c.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C160001-e518da87-1a12-42c2-925b-1bf953d2a02c.JPG",
+        "https://dps-media.aperi.io/_C160002-de0434e5-9adf-4460-ac56-d58d538558cd.JPG",
+        "https://dps-media.aperi.io/_C160003-6467bd4a-d962-49f8-b088-429f5bbf5c3f.JPG",
+        "https://dps-media.aperi.io/_C160004-70104ca9-fdcc-4c9b-b2d7-44aa2e45f05b.JPG",
+        "https://dps-media.aperi.io/_C160005-132fa8a6-e5d2-4654-a2ac-78069b719c64.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 148,
+      "heightMm": 46,
+      "weightGrams": 40,
+      "chamberDepthMm": 37,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 35
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Chacom",
+      "title": "Chacom, Spigot Diablo 185, Billard",
+      "keywords": [
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Chacom"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
         "bowlMaterial:null"
       ]
     },
@@ -387530,6 +387769,126 @@
     }
   },
   {
+    "id": "danish-76792456304962",
+    "source": "danish",
+    "sourceProductId": "76792456304962",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/stanwell-flame-grain-silver-95-diplomat-9-mm-7",
+    "entityType": "offer",
+    "displayName": "Stanwell, Flame Grain Silver 95, Diplomat, 9 mm.",
+    "displayNameEn": "Stanwell, Flame Grain Silver 95, Diplomat, 9 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Stanwell, Flame Grain Silver 95, Diplomat, 9 mm.",
+    "brand": {
+      "rawName": "Stanwell Pipes",
+      "canonicalName": "Stanwell Pipes",
+      "slug": "stanwell-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": false,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 418.75,
+      "rawText": "USD 418.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 3057,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C170001-e5a655cd-6b56-4b89-b365-86ebebcb4124.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C170001-e5a655cd-6b56-4b89-b365-86ebebcb4124.JPG",
+        "https://dps-media.aperi.io/_C170002-e6e1f04b-af84-45a6-ab57-f58b77bf5576.JPG",
+        "https://dps-media.aperi.io/_C170003-eeb39d01-fadd-4433-8abd-42a1c8267491.JPG",
+        "https://dps-media.aperi.io/_C170004-21e82f42-ec5b-4423-aa32-fcf0689780c5.JPG",
+        "https://dps-media.aperi.io/_C170005-fe3dc57f-826a-47c7-89ce-eaf4cdc69732.JPG",
+        "https://dps-media.aperi.io/_C170006-273a433e-0ed9-4d0b-a8e2-f0370791bf17.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 146,
+      "heightMm": 40,
+      "weightGrams": 71,
+      "chamberDepthMm": 28,
+      "chamberDiameterMm": 20,
+      "outsideDiameterMm": 52
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Stanwell Pipes",
+      "title": "Stanwell, Flame Grain Silver 95, Diplomat, 9 mm.",
+      "keywords": [
+        "17998-7",
+        "全新未使用",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Stanwell Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "shape:null",
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-78015574577299",
     "source": "danish",
     "sourceProductId": "78015574577299",
@@ -388838,6 +389197,126 @@
       "legacyPipeCompatible": true,
       "legacyMissingFields": [],
       "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-84186848519429",
+    "source": "danish",
+    "sourceProductId": "84186848519429",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/stanwell-flame-grain-silver-95-diplomat-9-mm-9",
+    "entityType": "offer",
+    "displayName": "Stanwell, Flame Grain Silver 95, Diplomat, 9 mm.",
+    "displayNameEn": "Stanwell, Flame Grain Silver 95, Diplomat, 9 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Stanwell, Flame Grain Silver 95, Diplomat, 9 mm.",
+    "brand": {
+      "rawName": "Stanwell Pipes",
+      "canonicalName": "Stanwell Pipes",
+      "slug": "stanwell-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": false,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 418.75,
+      "rawText": "USD 418.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 3057,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C170014-550f843c-8b33-4946-a86e-963fe07f18c7.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C170014-550f843c-8b33-4946-a86e-963fe07f18c7.JPG",
+        "https://dps-media.aperi.io/_C170015-1ea63c11-6e6e-4398-bc0a-d11c27e7d52e.JPG",
+        "https://dps-media.aperi.io/_C170016-75b5a29f-b6c5-4e38-a60c-64f787d4a0eb.JPG",
+        "https://dps-media.aperi.io/_C170017-f06a4e8d-c8d5-4f25-8d2d-279e4a4f4edd.JPG",
+        "https://dps-media.aperi.io/_C170018-89f1411e-6f8b-4d3c-ab61-f9d2555a5a4e.JPG",
+        "https://dps-media.aperi.io/_C170019-8fd16324-c186-4a06-9a74-bccca67fa948.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 146,
+      "heightMm": 39,
+      "weightGrams": 81,
+      "chamberDepthMm": 28,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 52
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Stanwell Pipes",
+      "title": "Stanwell, Flame Grain Silver 95, Diplomat, 9 mm.",
+      "keywords": [
+        "17998-9",
+        "全新未使用",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Stanwell Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "shape:null",
         "bowlMaterial:null"
       ]
     },
@@ -394270,6 +394749,127 @@
     }
   },
   {
+    "id": "danish-138507196898395",
+    "source": "danish",
+    "sourceProductId": "138507196898395",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/eltang-basic-pipe-smooth-poker-dark-brown-sand",
+    "entityType": "offer",
+    "displayName": "Eltang Basic Pipe, Sandblasted Poker, Dark Brown Sand",
+    "displayNameEn": "Eltang Basic Pipe, Sandblasted Poker, Dark Brown Sand",
+    "displayNameZh": null,
+    "rawTitle": "Eltang Basic Pipe, Sandblasted Poker, Dark Brown Sand",
+    "brand": {
+      "rawName": "Eltang Basic Pipes",
+      "canonicalName": "Eltang Basic Pipes",
+      "slug": "eltang-basic-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Poker",
+      "shapeSlug": "poker",
+      "shapeZhName": "扑克斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 156.25,
+      "rawText": "USD 156.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1141,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C170032-e7ace899-ab93-430f-b129-88fc9f44a107.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C170032-e7ace899-ab93-430f-b129-88fc9f44a107.JPG",
+        "https://dps-media.aperi.io/_C170033-d5df061a-cd8d-4638-929f-8a18ccc9b091.JPG",
+        "https://dps-media.aperi.io/_C170034-cc758678-3be6-4647-b1f2-7270509dac6a.JPG",
+        "https://dps-media.aperi.io/_C170035-62a4e059-51b4-4286-9ae3-113224424dc9.JPG",
+        "https://dps-media.aperi.io/Basic-Lid-Tam-5ac60f7a-17b7-4bf0-8eef-3f690063a68b.jpg",
+        "https://dps-media.aperi.io/Basci_bag-9aad2430-4495-4d8e-8181-fab58f308041.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 134,
+      "heightMm": 47,
+      "weightGrams": 21,
+      "chamberDepthMm": 38,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 28
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Eltang Basic Pipes",
+      "title": "Eltang Basic Pipe, Sandblasted Poker, Dark Brown Sand",
+      "keywords": [
+        "eb701",
+        "全新未使用",
+        "Poker",
+        "扑克斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Eltang Basic Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-139256399281460",
     "source": "danish",
     "sourceProductId": "139256399281460",
@@ -395830,6 +396430,127 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-159615659915739",
+    "source": "danish",
+    "sourceProductId": "159615659915739",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/eltang-basic-pipe-smooth-poker-dark-brown-sand-2",
+    "entityType": "offer",
+    "displayName": "Eltang Basic Pipe, Sandblasted Poker, Dark Brown Sand",
+    "displayNameEn": "Eltang Basic Pipe, Sandblasted Poker, Dark Brown Sand",
+    "displayNameZh": null,
+    "rawTitle": "Eltang Basic Pipe, Sandblasted Poker, Dark Brown Sand",
+    "brand": {
+      "rawName": "Eltang Basic Pipes",
+      "canonicalName": "Eltang Basic Pipes",
+      "slug": "eltang-basic-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Poker",
+      "shapeSlug": "poker",
+      "shapeZhName": "扑克斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 156.25,
+      "rawText": "USD 156.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1141,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C170036-f8e608ad-68f4-4407-afa9-ebc39145aa2c.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C170036-f8e608ad-68f4-4407-afa9-ebc39145aa2c.JPG",
+        "https://dps-media.aperi.io/_C170037-8469e7be-1bcb-4369-a344-14b061d7d5bb.JPG",
+        "https://dps-media.aperi.io/_C170038-a9405d7c-4d09-4694-ac1e-e477e7dcaf16.JPG",
+        "https://dps-media.aperi.io/_C170039-52bfc3b0-4e6f-4838-9f4b-f7850e9963a5.JPG",
+        "https://dps-media.aperi.io/Basic-Lid-Tam-148f681a-367d-43be-bddc-8e3174fa62c7.jpg",
+        "https://dps-media.aperi.io/Basci_bag-f1e17a60-8716-4a5a-9337-f8bb00444bfa.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 133,
+      "heightMm": 48,
+      "weightGrams": 23,
+      "chamberDepthMm": 37,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 28
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Eltang Basic Pipes",
+      "title": "Eltang Basic Pipe, Sandblasted Poker, Dark Brown Sand",
+      "keywords": [
+        "eb702",
+        "全新未使用",
+        "Poker",
+        "扑克斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Eltang Basic Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -400155,6 +400876,126 @@
       "legacyPipeCompatible": true,
       "legacyMissingFields": [],
       "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-192641352960372",
+    "source": "danish",
+    "sourceProductId": "192641352960372",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/stanwell-flame-grain-silver-95-diplomat-9-mm-11",
+    "entityType": "offer",
+    "displayName": "Stanwell, Flame Grain Silver 95, Diplomat, 9 mm.",
+    "displayNameEn": "Stanwell, Flame Grain Silver 95, Diplomat, 9 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Stanwell, Flame Grain Silver 95, Diplomat, 9 mm.",
+    "brand": {
+      "rawName": "Stanwell Pipes",
+      "canonicalName": "Stanwell Pipes",
+      "slug": "stanwell-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": false,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "sold",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 418.75,
+      "rawText": "USD 418.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 3057,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C170026-c8246375-a634-497f-b24b-a32cfd8049cc.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C170026-c8246375-a634-497f-b24b-a32cfd8049cc.JPG",
+        "https://dps-media.aperi.io/_C170027-ec14a198-b631-477a-b172-b1b60d7818b4.JPG",
+        "https://dps-media.aperi.io/_C170028-4e424b76-130a-4cd3-9766-bb7873126190.JPG",
+        "https://dps-media.aperi.io/_C170029-ac4e1b13-48a8-44d5-96e3-e270a1fa2c55.JPG",
+        "https://dps-media.aperi.io/_C170030-274e76ed-26ae-499a-b518-fce1be90d09f.JPG",
+        "https://dps-media.aperi.io/_C170031-dc5ff7f2-438a-4976-94b5-fc8a0d2bea27.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 145,
+      "heightMm": 39,
+      "weightGrams": 66,
+      "chamberDepthMm": 28,
+      "chamberDiameterMm": 22,
+      "outsideDiameterMm": 51
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Stanwell Pipes",
+      "title": "Stanwell, Flame Grain Silver 95, Diplomat, 9 mm.",
+      "keywords": [
+        "17998-11",
+        "全新未使用",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "已售",
+        "Stanwell Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "shape:null",
         "bowlMaterial:null"
       ]
     },
@@ -404535,12 +405376,12 @@
       "canonical": "estate"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -404600,11 +405441,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -405677,6 +406518,126 @@
       "legacyPipeCompatible": true,
       "legacyMissingFields": [],
       "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-244800092239086",
+    "source": "danish",
+    "sourceProductId": "244800092239086",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/stanwell-flame-grain-silver-95-diplomat-9-mm-8",
+    "entityType": "offer",
+    "displayName": "Stanwell, Flame Grain Silver 95, Diplomat, 9 mm.",
+    "displayNameEn": "Stanwell, Flame Grain Silver 95, Diplomat, 9 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Stanwell, Flame Grain Silver 95, Diplomat, 9 mm.",
+    "brand": {
+      "rawName": "Stanwell Pipes",
+      "canonicalName": "Stanwell Pipes",
+      "slug": "stanwell-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": false,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 418.75,
+      "rawText": "USD 418.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 3057,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C170007-f6a64e0a-fb6f-4677-905a-fb6da0f45958.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C170007-f6a64e0a-fb6f-4677-905a-fb6da0f45958.JPG",
+        "https://dps-media.aperi.io/_C170008-6490c29f-79b8-49d6-8375-8d4966b99366.JPG",
+        "https://dps-media.aperi.io/_C170009-21ca627e-b2e6-40c7-8ac7-c7f364b3fc5b.JPG",
+        "https://dps-media.aperi.io/_C170010-38b3a600-4d1e-4531-bb5c-32f7b89a29dd.JPG",
+        "https://dps-media.aperi.io/_C170011-5e51b9e3-a5bc-4d96-8952-b8a0be079f83.JPG",
+        "https://dps-media.aperi.io/_C170013-b7cf03d4-f97e-44eb-809a-93fc81f28a89.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 146,
+      "heightMm": 38,
+      "weightGrams": 72,
+      "chamberDepthMm": 29,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 52
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Stanwell Pipes",
+      "title": "Stanwell, Flame Grain Silver 95, Diplomat, 9 mm.",
+      "keywords": [
+        "17998-8",
+        "全新未使用",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Stanwell Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "shape:null",
         "bowlMaterial:null"
       ]
     },
