@@ -58357,12 +58357,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -58425,11 +58425,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -78774,12 +78774,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -78840,11 +78840,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -84944,12 +84944,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -85012,11 +85012,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -199068,12 +199068,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -199135,11 +199135,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -226278,12 +226278,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -226345,11 +226345,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -253853,12 +253853,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
     },
     "price": {
       "currency": "USD",
@@ -253906,7 +253906,7 @@
         "石楠木",
         "Acrylic",
         "亚克力",
-        "已售",
+        "可购买",
         "Dagner Pipes"
       ]
     },
@@ -253921,11 +253921,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -319868,12 +319868,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -319935,11 +319935,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -333460,12 +333460,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -333525,11 +333525,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -349692,12 +349692,12 @@
       "canonical": "estate"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -349758,11 +349758,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -365111,10 +365111,10 @@
     "sourceProductId": "38002",
     "sourceUrl": "https://www.danishpipeshop.com/en/products/dagner-pipes-gentlemens-blunt-brown-sand-i38002",
     "entityType": "offer",
-    "displayName": "Dagner Pipes, Gentlemen's Blunt, Brown Sand",
-    "displayNameEn": "Dagner Pipes, Gentlemen's Blunt, Brown Sand",
+    "displayName": "Dagner Pipes, Gentlemen's Blunt, Brown Sand, Orange Stem",
+    "displayNameEn": "Dagner Pipes, Gentlemen's Blunt, Brown Sand, Orange Stem",
     "displayNameZh": null,
-    "rawTitle": "Dagner Pipes, Gentlemen's Blunt, Brown Sand",
+    "rawTitle": "Dagner Pipes, Gentlemen's Blunt, Brown Sand, Orange Stem",
     "brand": {
       "rawName": "Dagner Pipes",
       "canonicalName": "Dagner Pipes",
@@ -365152,12 +365152,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
     },
     "price": {
       "currency": "USD",
@@ -365170,12 +365170,12 @@
       "siteDisplayReady": true
     },
     "images": {
-      "main": "https://dps-media.aperi.io/catalog/xml-20261027/56b72715a7e96e90/53642dd7706b0eabec8c075042d18e31f166528e7aa4eb30950682e37416b7c4-7031b84a703ceca84b0809dd2e83f4aca099c1cab01060437cbe2f8906ec7e0e.jpg",
+      "main": "https://dps-media.aperi.io/_C180007-12c5934f-af63-42a2-81d1-3615ab691b51.JPG",
       "gallery": [
-        "https://dps-media.aperi.io/catalog/xml-20261027/56b72715a7e96e90/53642dd7706b0eabec8c075042d18e31f166528e7aa4eb30950682e37416b7c4-7031b84a703ceca84b0809dd2e83f4aca099c1cab01060437cbe2f8906ec7e0e.jpg",
+        "https://dps-media.aperi.io/_C180007-12c5934f-af63-42a2-81d1-3615ab691b51.JPG",
+        "https://dps-media.aperi.io/_C180008-f9872232-7517-4437-8e37-ce03d9f989f9.JPG",
+        "https://dps-media.aperi.io/_C180009-2ce5e6df-a631-43a8-8da5-716b63cec213.JPG",
         "https://dps-media.aperi.io/catalog/xml-20261027/56b72715a7e96e90/105cacb4aa1071a0d3e3ae2f44e1f0545709cfcaa2b063af03dd6633323942fb-e1b74741f5f858357b51c6f47332f9f95963458b0159ce08c1087f5596274119.jpg",
-        "https://dps-media.aperi.io/catalog/xml-20261027/56b72715a7e96e90/a84fce5d3fbb30576d2d3b126b58028e030557a05f714e491ce26aa2db9abe27-ae0d8d4df5484f83ad30f8d19e8decc268fd4a38f0b4113dcba10ae28df53b5f.jpg",
-        "https://dps-media.aperi.io/catalog/xml-20261027/56b72715a7e96e90/b27dc3b68dd6a174cf35550902417b783d5dfd224c81d6ac3965a700f0d86754-d7c3a2d160efd09d5b034b6084fe37ab1c7cd95390d485261b842f51fc861de4.jpg",
         "https://dps-media.aperi.io/catalog/xml-20261015/998c21c7f25586534d011a6cdc08ac0652788845d852bd596e269bcbaec08417.jpg"
       ]
     },
@@ -365193,7 +365193,7 @@
     },
     "search": {
       "brand": "Dagner Pipes",
-      "title": "Dagner Pipes, Gentlemen's Blunt, Brown Sand",
+      "title": "Dagner Pipes, Gentlemen's Blunt, Brown Sand, Orange Stem",
       "keywords": [
         "BLPBSOM, 2026",
         "全新未使用",
@@ -365218,11 +365218,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -377830,12 +377830,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -377897,11 +377897,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -386852,12 +386852,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -386919,11 +386919,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -388896,12 +388896,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -388963,11 +388963,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -392388,12 +392388,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -392455,11 +392455,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -399446,6 +399446,125 @@
     }
   },
   {
+    "id": "danish-182415920928509",
+    "source": "danish",
+    "sourceProductId": "182415920928509",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/dagner-pipes-gentlemen-s-blunt-brown-sand-9-mm",
+    "entityType": "offer",
+    "displayName": "Dagner Pipes, Gentlemen's Blunt, Brown Sand, 9 mm",
+    "displayNameEn": "Dagner Pipes, Gentlemen's Blunt, Brown Sand, 9 mm",
+    "displayNameZh": null,
+    "rawTitle": "Dagner Pipes, Gentlemen's Blunt, Brown Sand, 9 mm",
+    "brand": {
+      "rawName": "Dagner Pipes",
+      "canonicalName": "Dagner Pipes",
+      "slug": "dagner-pipes",
+      "zhName": "达格纳",
+      "country": "United States",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": false,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 111.87,
+      "rawText": "USD 111.87",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 817,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C180010-f93beba6-d08a-41bc-acc7-24c16109eb37.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C180010-f93beba6-d08a-41bc-acc7-24c16109eb37.JPG",
+        "https://dps-media.aperi.io/_C180011-84f1352e-f8d0-40be-9442-e5330bd7ea38.JPG",
+        "https://dps-media.aperi.io/_C180012-2cdcb160-2205-48bf-8e40-67d42f56f89e.JPG",
+        "https://dps-media.aperi.io/dagner_bag-30b31f73-73f4-44fc-a096-6d6dfb709419.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 111,
+      "heightMm": 76,
+      "weightGrams": 18,
+      "chamberDepthMm": 31,
+      "chamberDiameterMm": 11,
+      "outsideDiameterMm": 18
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dagner Pipes",
+      "title": "Dagner Pipes, Gentlemen's Blunt, Brown Sand, 9 mm",
+      "keywords": [
+        "BLFSSA",
+        "全新未使用",
+        "Sandblast",
+        "喷砂",
+        "Briar",
+        "石楠木",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Dagner Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "shape:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-183194001362533",
     "source": "danish",
     "sourceProductId": "183194001362533",
@@ -402259,12 +402378,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -402326,11 +402445,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -402558,6 +402677,125 @@
       "legacyMissingFields": [],
       "adapterWarnings": [
         "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-207980625248186",
+    "source": "danish",
+    "sourceProductId": "207980625248186",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/dagner-pipes-gentlemen-s-blunt-semi-rustic-danish-stain-9-mm",
+    "entityType": "offer",
+    "displayName": "Dagner Pipes, Gentlemen's Blunt, Semi-Rustic Danish Stain, 9 mm",
+    "displayNameEn": "Dagner Pipes, Gentlemen's Blunt, Semi-Rustic Danish Stain, 9 mm",
+    "displayNameZh": null,
+    "rawTitle": "Dagner Pipes, Gentlemen's Blunt, Semi-Rustic Danish Stain, 9 mm",
+    "brand": {
+      "rawName": "Dagner Pipes",
+      "canonicalName": "Dagner Pipes",
+      "slug": "dagner-pipes",
+      "zhName": "达格纳",
+      "country": "United States",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": "Rusticated",
+      "finishSlug": "rusticated",
+      "finishZhName": "锈刻",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": false,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 111.87,
+      "rawText": "USD 111.87",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 817,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C180001-b05153dc-5f44-4f1a-a89b-663bcf473334.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C180001-b05153dc-5f44-4f1a-a89b-663bcf473334.JPG",
+        "https://dps-media.aperi.io/_C180002-1a691a44-2f55-49a0-bc88-ead2a2e525ad.JPG",
+        "https://dps-media.aperi.io/_C180003-c346fb11-cee2-4bf9-8e1f-adb729b9b28f.JPG",
+        "https://dps-media.aperi.io/dagner_bag-d3f31d11-55e3-4e75-b7cb-232cb7f07104.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 112,
+      "heightMm": 76,
+      "weightGrams": 19,
+      "chamberDepthMm": 30,
+      "chamberDiameterMm": 11,
+      "outsideDiameterMm": 18
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dagner Pipes",
+      "title": "Dagner Pipes, Gentlemen's Blunt, Semi-Rustic Danish Stain, 9 mm",
+      "keywords": [
+        "BLFSDR",
+        "全新未使用",
+        "Rusticated",
+        "锈刻",
+        "Briar",
+        "石楠木",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Dagner Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "shape:null"
       ]
     },
     "publication": {
@@ -404957,6 +405195,125 @@
       "legacyMissingFields": [],
       "adapterWarnings": [
         "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-233322208757162",
+    "source": "danish",
+    "sourceProductId": "233322208757162",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/dagner-pipes-gentlemen-s-blunt-dark-brown-sand-9-mm",
+    "entityType": "offer",
+    "displayName": "Dagner Pipes, Gentlemen's Blunt, Dark Brown Sand, 9 mm",
+    "displayNameEn": "Dagner Pipes, Gentlemen's Blunt, Dark Brown Sand, 9 mm",
+    "displayNameZh": null,
+    "rawTitle": "Dagner Pipes, Gentlemen's Blunt, Dark Brown Sand, 9 mm",
+    "brand": {
+      "rawName": "Dagner Pipes",
+      "canonicalName": "Dagner Pipes",
+      "slug": "dagner-pipes",
+      "zhName": "达格纳",
+      "country": "United States",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": false,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 111.87,
+      "rawText": "USD 111.87",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 817,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C180004-c1a6459c-b305-4c05-9fd4-ad3875073aea.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C180004-c1a6459c-b305-4c05-9fd4-ad3875073aea.JPG",
+        "https://dps-media.aperi.io/_C180005-b90ce596-1cd0-44ea-b570-7434ae014063.JPG",
+        "https://dps-media.aperi.io/_C180006-c7aee978-d1d7-4c44-8032-9c24fdf81924.JPG",
+        "https://dps-media.aperi.io/dagner_bag-b18d70bc-6f51-4ca8-9611-1fa80cd5fd08.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 111,
+      "heightMm": 76,
+      "weightGrams": 18,
+      "chamberDepthMm": 31,
+      "chamberDiameterMm": 11,
+      "outsideDiameterMm": 18
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dagner Pipes",
+      "title": "Dagner Pipes, Gentlemen's Blunt, Dark Brown Sand, 9 mm",
+      "keywords": [
+        "BLFSDBS",
+        "全新未使用",
+        "Sandblast",
+        "喷砂",
+        "Briar",
+        "石楠木",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Dagner Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "shape:null"
       ]
     },
     "publication": {
@@ -410797,12 +411154,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -410864,11 +411221,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -411156,12 +411513,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -411223,11 +411580,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
