@@ -2241280,11 +2241280,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2241341,7 +2241341,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2242035,122 +2242035,6 @@
       "listingEligible": true,
       "publicIndexEligible": true,
       "publiclySellable": true,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
-    "id": "gqtobaccos-15287",
-    "source": "gqtobaccos",
-    "sourceProductId": "15287",
-    "sourceUrl": "https://www.gqtobaccos.com/tobacco-pipes/rattrays-beltanes-fire-grey-smooth-three-stems/",
-    "entityType": "offer",
-    "displayName": "Rattrays - Beltane's Fire - Grey Smooth - Three Stems",
-    "displayNameEn": "Rattrays - Beltane's Fire - Grey Smooth - Three Stems",
-    "displayNameZh": null,
-    "rawTitle": "Rattrays - Beltane's Fire - Grey Smooth - Three Stems",
-    "brand": {
-      "rawName": "Rattrays",
-      "canonicalName": "Rattray's",
-      "slug": "rattrays",
-      "zhName": "拉特雷",
-      "country": "Scotland",
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": "Bulldog",
-      "shapeSlug": "bulldog",
-      "shapeZhName": "斗牛犬斗",
-      "finish": "Smooth",
-      "finishSlug": "smooth",
-      "finishZhName": "光面",
-      "bowlMaterial": "Briar",
-      "bowlMaterialSlug": "briar",
-      "bowlMaterialZhName": "石楠木",
-      "stemMaterial": "Red, Yellow, Black",
-      "stemMaterialSlug": "red-yellow-black",
-      "stemMaterialZhName": null,
-      "filter": "9mm",
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": true,
-        "finish": true,
-        "bowlMaterial": true,
-        "stemMaterial": true,
-        "filter": true
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 139.99,
-      "rawText": "GBP 139.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/15287/71072/belatanes_grey_1__92996__52273__81838.1728567377.jpg?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/15287/71072/belatanes_grey_1__92996__52273__81838.1728567377.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/15287/71072/belatanes_grey_1__92996__52273__81838.1728567377.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/15287/71073/beltaines_grey_4__25544__83585__71218.1728567377.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/15287/71074/beltanes_grey_2__93372__99667__92714.1728567377.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/15287/71075/rattrays_belataine_grey_3__92441__15880__54223.1728567377.jpg?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 132,
-      "heightMm": 40,
-      "weightGrams": 47,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": 20,
-      "outsideDiameterMm": 42
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "Rattray's",
-      "title": "Rattrays - Beltane's Fire - Grey Smooth - Three Stems",
-      "keywords": [
-        "The Rattray's Beltane's Fire pipes are a new range of pipes from Rattray's. Each pipe comes with three different colorised mouthpieces that you can use. The pipe is a traditional bent bulldog shape and comes in six different shapes. Like most Rattray's pipes these take a 9mm filter. Charles Rattray is still a well-known name in the pipe smoking world, his tobaccos are highly rated by connoisseur smokers. Located in Perth the Rattrays tobacconist not only sold tobaccos, but like most tobacconists blended on site too. His skills with tobacco eventually saw the shop become a blending house in its own right. While Charles never produced his own pipes, he worked closely with English pipe makers for his own shop pipes. In more recent years the Perth factory has now closed and the brand was saved by German blending master Kohlhouse & Kopp. O Kopp has been the driving force behind the Rattrays pipes, using a number of traditional makers in St Claude (Chacom & Butz Choquin) and also by factories in Italy. The use of various makers allows the collection to have a very wide range of shapes, made using mass production methods dating back over 100 years. Not afraid to go against the flow, the collection contains shapes which have become desirable and very rarely produced. Pipe Details Pipe Material : Briar Shape : Bulldog Finish : Smooth Colour :Grey Mouthpiece : Red, Yellow, Black Filter : 9mm Dimensions Pipe Length : 132mm Pipe Height : 40 mm Pipe Width : 42 mm Chamber Width : 20 mm Pipe Weight : 47 grams",
-        "Briar",
-        "Bulldog",
-        "Smooth",
-        "Red, Yellow, Black",
-        "9mm"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2243218,11 +2243102,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2243278,7 +2243162,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2249190,118 +2249074,6 @@
       "listingEligible": true,
       "publicIndexEligible": true,
       "publiclySellable": true,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
-    "id": "gqtobaccos-22370",
-    "source": "gqtobaccos",
-    "sourceProductId": "22370",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/vauen-175th-anniversary-572-smooth-9mm-filter-pipe-with-75-9mm-filters/",
-    "entityType": "offer",
-    "displayName": "Vauen - 175th Anniversary 572 - Smooth - 9mm Filter Pipe -With 75 9mm Filters",
-    "displayNameEn": "Vauen - 175th Anniversary 572 - Smooth - 9mm Filter Pipe -With 75 9mm Filters",
-    "displayNameZh": null,
-    "rawTitle": "Vauen - 175th Anniversary 572 - Smooth - 9mm Filter Pipe -With 75 9mm Filters",
-    "brand": {
-      "rawName": "9mm Filter Pipes",
-      "canonicalName": "9mm Filter Pipes",
-      "slug": "9mm-filter-pipes",
-      "zhName": null,
-      "country": null,
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": null,
-      "shapeSlug": null,
-      "shapeZhName": null,
-      "finish": "Sandblast",
-      "finishSlug": "sandblast",
-      "finishZhName": "喷砂",
-      "bowlMaterial": "Briar",
-      "bowlMaterialSlug": "briar",
-      "bowlMaterialZhName": "石楠木",
-      "stemMaterial": "Tapered (Fishtail)",
-      "stemMaterialSlug": "tapered-fishtail",
-      "stemMaterialZhName": null,
-      "filter": "9mm",
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": false,
-        "finish": true,
-        "bowlMaterial": true,
-        "stemMaterial": true,
-        "filter": true
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 179.99,
-      "rawText": "GBP 179.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/22370/85340/eughe4__22445__90170__07373.1728569586.jpg?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/22370/85340/eughe4__22445__90170__07373.1728569586.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/22370/85340/eughe4__22445__90170__07373.1728569586.jpg?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 143,
-      "heightMm": 52,
-      "weightGrams": 48,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": 20,
-      "outsideDiameterMm": 38
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "9mm Filter Pipes",
-      "title": "Vauen - 175th Anniversary 572 - Smooth - 9mm Filter Pipe -With 75 9mm Filters",
-      "keywords": [
-        "Vauen tobacco pipes bring together people who share a love of their passions and delight for exquisite pipes. Vauen offer quality pipes, and other smoking accessories to customers all over the world who love the fine details. There are over 160 years of pipe making within the ranks of Vauen, that includes, 160 years of research, skills, and development towards modern technologies. Vauen was Germany&rsquo;s first manufacturers of tobacco pipes founded in 1848. Vauen's 175th Anniversary series is as classic as the marque itself, opting for a selection of six of their most popular shapes in either a smooth or sandblasted finish &mdash; each complete with a sterling silver plate along the shank and their crossed pipes emblem inset into a sterling silver stem logo replacing the usual white dot. Pipe Material : Briar Finish : Sandblast Colour : Brown Mouthpiece : Tapered (Fishtail) Filter : 9mm Dimensions Pipe Length : 143mm Bowl Height : 52 mm Pipe Width : 38 mm Chamber Width : 20 mm Pipe Weight : 48 grams",
-        "Briar",
-        "Sandblast",
-        "Tapered (Fishtail)",
-        "9mm"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
