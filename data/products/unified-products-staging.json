@@ -2236727,113 +2236727,6 @@
     }
   },
   {
-    "id": "gqtobaccos-13701",
-    "source": "gqtobaccos",
-    "sourceProductId": "13701",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/falcon-bowls-algiers-hunter/",
-    "entityType": "excluded-brand",
-    "displayName": "Falcon Bowls - Algiers (Hunter)",
-    "displayNameEn": "Falcon Bowls - Algiers (Hunter)",
-    "displayNameZh": null,
-    "rawTitle": "Falcon Bowls - Algiers (Hunter)",
-    "brand": {
-      "rawName": "Falcon Pipes",
-      "canonicalName": "Falcon Pipes",
-      "slug": null,
-      "zhName": null,
-      "country": null,
-      "reviewStatus": "confirmed",
-      "indexEligible": false
-    },
-    "classification": {
-      "shape": null,
-      "shapeSlug": null,
-      "shapeZhName": null,
-      "finish": null,
-      "finishSlug": null,
-      "finishZhName": null,
-      "bowlMaterial": null,
-      "bowlMaterialSlug": null,
-      "bowlMaterialZhName": null,
-      "stemMaterial": null,
-      "stemMaterialSlug": null,
-      "stemMaterialZhName": null,
-      "filter": null,
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": false,
-        "finish": false,
-        "bowlMaterial": false,
-        "stemMaterial": false,
-        "filter": false
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": false,
-      "publicIndexEligible": false,
-      "publiclySellable": false,
-      "reason": "Falcon is globally excluded before the detail queue."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 27.99,
-      "rawText": "GBP 27.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/13701/66594/_MG_4749__01008__29472__32082.1728566789.JPG?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/13701/66594/_MG_4749__01008__29472__32082.1728566789.JPG?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": null,
-      "heightMm": null,
-      "weightGrams": null,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": null,
-      "outsideDiameterMm": null
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "Falcon Pipes",
-      "title": "Falcon Bowls - Algiers (Hunter)",
-      "keywords": []
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": [
-        "brand:not-index-eligible"
-      ]
-    },
-    "publication": {
-      "status": "excluded",
-      "listingEligible": false,
-      "publicIndexEligible": false,
-      "publiclySellable": false,
-      "brandIndexEligible": false,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Falcon is globally excluded before the detail queue."
-    }
-  },
-  {
     "id": "gqtobaccos-13702",
     "source": "gqtobaccos",
     "sourceProductId": "13702",
@@ -2241009,6 +2240902,120 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Falcon is globally excluded before the detail queue."
+    }
+  },
+  {
+    "id": "gqtobaccos-14560",
+    "source": "gqtobaccos",
+    "sourceProductId": "14560",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/savinelli-bings-favourite-brown-blast/",
+    "entityType": "offer",
+    "displayName": "Savinelli - Bing's Favourite - Brown Blast",
+    "displayNameEn": "Savinelli - Bing's Favourite - Brown Blast",
+    "displayNameZh": null,
+    "rawTitle": "Savinelli - Bing's Favourite - Brown Blast",
+    "brand": {
+      "rawName": "Savinelli",
+      "canonicalName": "Savinelli",
+      "slug": "savinelli",
+      "zhName": "沙芬",
+      "country": "Italy",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Acrylic (Fishtail)",
+      "stemMaterialSlug": "acrylic-fishtail",
+      "stemMaterialZhName": null,
+      "filter": "6mm",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 99.99,
+      "rawText": "GBP 99.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/14560/69157/bings_favourite_brownblast_p165zb_2__33188__10420__75228.1728567170.jpg?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/14560/69157/bings_favourite_brownblast_p165zb_2__33188__10420__75228.1728567170.jpg?c=2",
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/14560/69157/bings_favourite_brownblast_p165zb_2__33188__10420__75228.1728567170.jpg?c=2",
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/14560/69158/savinelli_bings_favourite_brownblast_p165zb_3__34112__60877__75522.1728567170.jpg?c=2",
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/14560/69159/SAVINELLI_BINGS_favourite_brown_blast_p165zb_1__66843__63854__86488.1728567170.jpg?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 168.6,
+      "heightMm": 46,
+      "weightGrams": 36.4,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": 16.9,
+      "outsideDiameterMm": 34
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Savinelli",
+      "title": "Savinelli - Bing's Favourite - Brown Blast",
+      "keywords": [
+        "Bing's favourite is a new beautiful range which is in between a Churchwarden and a normal pipe. Pipe Details Pipe Material : Briar Finish : Sandblast Colour : Brown Mouthpiece : Acrylic (Fishtail) Filter : 6mm Dimensions Pipe Length : 168.6mm Bowl Height : 46 mm Pipe Width : 34 mm Chamber Width : 16.9 mm Pipe Weight : 36.4 grams",
+        "Briar",
+        "Sandblast",
+        "Acrylic (Fishtail)",
+        "6mm"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     }
   },
   {
@@ -2249011,8 +2249018,8 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
+      "status": "available",
+      "confidence": "complete-current-list",
       "listingEligible": false,
       "publicIndexEligible": false,
       "publiclySellable": false,
@@ -2258082,6 +2258089,2146 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
+    }
+  },
+  {
+    "id": "gqtobaccos-25996",
+    "source": "gqtobaccos",
+    "sourceProductId": "25996",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/star-meerschaum-falcon-bowl-teardrop-carved-rounded-shoulder-smb-2612-01/",
+    "entityType": "component",
+    "displayName": "Star - Meerschaum Falcon Bowl - Teardrop Carved - Rounded Shoulder (SMB-2612-01)",
+    "displayNameEn": "Star - Meerschaum Falcon Bowl - Teardrop Carved - Rounded Shoulder (SMB-2612-01)",
+    "displayNameZh": null,
+    "rawTitle": "Star - Meerschaum Falcon Bowl - Teardrop Carved - Rounded Shoulder (SMB-2612-01)",
+    "brand": {
+      "rawName": "Meerschaum",
+      "canonicalName": "Unknown Meerschaum",
+      "slug": null,
+      "zhName": "无品牌海泡石",
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": false
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": null,
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": false,
+        "filter": false
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 44.99,
+      "rawText": "GBP 44.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25996/91733/SMB-2612-01__30895.1797949660.png?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25996/91733/SMB-2612-01__30895.1797949660.png?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": null,
+      "weightGrams": null,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": null,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Unknown Meerschaum",
+      "title": "Star - Meerschaum Falcon Bowl - Teardrop Carved - Rounded Shoulder (SMB-2612-01)",
+      "keywords": []
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "brand:not-index-eligible"
+      ]
+    },
+    "publication": {
+      "status": "excluded",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "brandIndexEligible": false,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    }
+  },
+  {
+    "id": "gqtobaccos-25997",
+    "source": "gqtobaccos",
+    "sourceProductId": "25997",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/star-meerschaum-falcon-bowl-loop-carved-tall-smb-2612-02/",
+    "entityType": "component",
+    "displayName": "Star - Meerschaum Falcon Bowl - Loop Carved - Tall (SMB-2612-02)",
+    "displayNameEn": "Star - Meerschaum Falcon Bowl - Loop Carved - Tall (SMB-2612-02)",
+    "displayNameZh": null,
+    "rawTitle": "Star - Meerschaum Falcon Bowl - Loop Carved - Tall (SMB-2612-02)",
+    "brand": {
+      "rawName": "Meerschaum",
+      "canonicalName": "Unknown Meerschaum",
+      "slug": null,
+      "zhName": "无品牌海泡石",
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": false
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": null,
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": false,
+        "filter": false
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 44.99,
+      "rawText": "GBP 44.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25997/91734/SMB-2612-02__41379.1797949717.png?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25997/91734/SMB-2612-02__41379.1797949717.png?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": null,
+      "weightGrams": null,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": null,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Unknown Meerschaum",
+      "title": "Star - Meerschaum Falcon Bowl - Loop Carved - Tall (SMB-2612-02)",
+      "keywords": []
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "brand:not-index-eligible"
+      ]
+    },
+    "publication": {
+      "status": "excluded",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "brandIndexEligible": false,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    }
+  },
+  {
+    "id": "gqtobaccos-25998",
+    "source": "gqtobaccos",
+    "sourceProductId": "25998",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/star-meerschaum-falcon-bowl-leaf-relief-carved-tall-smb-2612-03/",
+    "entityType": "component",
+    "displayName": "Star - Meerschaum Falcon Bowl - Leaf Relief Carved - Tall (SMB-2612-03)",
+    "displayNameEn": "Star - Meerschaum Falcon Bowl - Leaf Relief Carved - Tall (SMB-2612-03)",
+    "displayNameZh": null,
+    "rawTitle": "Star - Meerschaum Falcon Bowl - Leaf Relief Carved - Tall (SMB-2612-03)",
+    "brand": {
+      "rawName": "Meerschaum",
+      "canonicalName": "Unknown Meerschaum",
+      "slug": null,
+      "zhName": "无品牌海泡石",
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": false
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": null,
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": false,
+        "filter": false
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 44.99,
+      "rawText": "GBP 44.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25998/91735/SMB-2612-03__93748.1797949724.png?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25998/91735/SMB-2612-03__93748.1797949724.png?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": null,
+      "weightGrams": null,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": null,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Unknown Meerschaum",
+      "title": "Star - Meerschaum Falcon Bowl - Leaf Relief Carved - Tall (SMB-2612-03)",
+      "keywords": []
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "brand:not-index-eligible"
+      ]
+    },
+    "publication": {
+      "status": "excluded",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "brandIndexEligible": false,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    }
+  },
+  {
+    "id": "gqtobaccos-25999",
+    "source": "gqtobaccos",
+    "sourceProductId": "25999",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/star-meerschaum-falcon-bowl-smooth-apple-smb-2612-04/",
+    "entityType": "component",
+    "displayName": "Star - Meerschaum Falcon Bowl - Smooth Apple (SMB-2612-04)",
+    "displayNameEn": "Star - Meerschaum Falcon Bowl - Smooth Apple (SMB-2612-04)",
+    "displayNameZh": null,
+    "rawTitle": "Star - Meerschaum Falcon Bowl - Smooth Apple (SMB-2612-04)",
+    "brand": {
+      "rawName": "Meerschaum",
+      "canonicalName": "Unknown Meerschaum",
+      "slug": null,
+      "zhName": "无品牌海泡石",
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": false
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": null,
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": false,
+        "filter": false
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 44.99,
+      "rawText": "GBP 44.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25999/91736/SMB-2612-04__18619.1797949729.png?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25999/91736/SMB-2612-04__18619.1797949729.png?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": null,
+      "weightGrams": null,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": null,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Unknown Meerschaum",
+      "title": "Star - Meerschaum Falcon Bowl - Smooth Apple (SMB-2612-04)",
+      "keywords": []
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "brand:not-index-eligible"
+      ]
+    },
+    "publication": {
+      "status": "excluded",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "brandIndexEligible": false,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    }
+  },
+  {
+    "id": "gqtobaccos-26000",
+    "source": "gqtobaccos",
+    "sourceProductId": "26000",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/star-meerschaum-falcon-bowl-loop-carved-tapered-smb-2612-05/",
+    "entityType": "component",
+    "displayName": "Star - Meerschaum Falcon Bowl - Loop Carved - Tapered (SMB-2612-05)",
+    "displayNameEn": "Star - Meerschaum Falcon Bowl - Loop Carved - Tapered (SMB-2612-05)",
+    "displayNameZh": null,
+    "rawTitle": "Star - Meerschaum Falcon Bowl - Loop Carved - Tapered (SMB-2612-05)",
+    "brand": {
+      "rawName": "Meerschaum",
+      "canonicalName": "Unknown Meerschaum",
+      "slug": null,
+      "zhName": "无品牌海泡石",
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": false
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": null,
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": false,
+        "filter": false
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 44.99,
+      "rawText": "GBP 44.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26000/91737/SMB-2612-05__16824.1797949734.png?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26000/91737/SMB-2612-05__16824.1797949734.png?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": null,
+      "weightGrams": null,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": null,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Unknown Meerschaum",
+      "title": "Star - Meerschaum Falcon Bowl - Loop Carved - Tapered (SMB-2612-05)",
+      "keywords": []
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "brand:not-index-eligible"
+      ]
+    },
+    "publication": {
+      "status": "excluded",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "brandIndexEligible": false,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    }
+  },
+  {
+    "id": "gqtobaccos-26001",
+    "source": "gqtobaccos",
+    "sourceProductId": "26001",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/star-meerschaum-falcon-bowl-smooth-straight-sided-smb-2612-06/",
+    "entityType": "component",
+    "displayName": "Star - Meerschaum Falcon Bowl - Smooth Straight-Sided (SMB-2612-06)",
+    "displayNameEn": "Star - Meerschaum Falcon Bowl - Smooth Straight-Sided (SMB-2612-06)",
+    "displayNameZh": null,
+    "rawTitle": "Star - Meerschaum Falcon Bowl - Smooth Straight-Sided (SMB-2612-06)",
+    "brand": {
+      "rawName": "Meerschaum",
+      "canonicalName": "Unknown Meerschaum",
+      "slug": null,
+      "zhName": "无品牌海泡石",
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": false
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": null,
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": false,
+        "filter": false
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 44.99,
+      "rawText": "GBP 44.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26001/91738/SMB-2612-06__21412.1797949739.png?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26001/91738/SMB-2612-06__21412.1797949739.png?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": null,
+      "weightGrams": null,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": null,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Unknown Meerschaum",
+      "title": "Star - Meerschaum Falcon Bowl - Smooth Straight-Sided (SMB-2612-06)",
+      "keywords": []
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "brand:not-index-eligible"
+      ]
+    },
+    "publication": {
+      "status": "excluded",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "brandIndexEligible": false,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    }
+  },
+  {
+    "id": "gqtobaccos-26002",
+    "source": "gqtobaccos",
+    "sourceProductId": "26002",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/star-meerschaum-falcon-bowl-teardrop-carved-straight-sided-smb-2612-07/",
+    "entityType": "component",
+    "displayName": "Star - Meerschaum Falcon Bowl - Teardrop Carved - Straight-Sided (SMB-2612-07)",
+    "displayNameEn": "Star - Meerschaum Falcon Bowl - Teardrop Carved - Straight-Sided (SMB-2612-07)",
+    "displayNameZh": null,
+    "rawTitle": "Star - Meerschaum Falcon Bowl - Teardrop Carved - Straight-Sided (SMB-2612-07)",
+    "brand": {
+      "rawName": "Meerschaum",
+      "canonicalName": "Unknown Meerschaum",
+      "slug": null,
+      "zhName": "无品牌海泡石",
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": false
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": null,
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": false,
+        "filter": false
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 44.99,
+      "rawText": "GBP 44.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26002/91739/SMB-2612-07__66270.1797949745.png?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26002/91739/SMB-2612-07__66270.1797949745.png?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": null,
+      "weightGrams": null,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": null,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Unknown Meerschaum",
+      "title": "Star - Meerschaum Falcon Bowl - Teardrop Carved - Straight-Sided (SMB-2612-07)",
+      "keywords": []
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "brand:not-index-eligible"
+      ]
+    },
+    "publication": {
+      "status": "excluded",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "brandIndexEligible": false,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    }
+  },
+  {
+    "id": "gqtobaccos-26003",
+    "source": "gqtobaccos",
+    "sourceProductId": "26003",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/star-meerschaum-falcon-bowl-leaf-relief-carved-compact-smb-2612-08/",
+    "entityType": "component",
+    "displayName": "Star - Meerschaum Falcon Bowl - Leaf Relief Carved - Compact (SMB-2612-08)",
+    "displayNameEn": "Star - Meerschaum Falcon Bowl - Leaf Relief Carved - Compact (SMB-2612-08)",
+    "displayNameZh": null,
+    "rawTitle": "Star - Meerschaum Falcon Bowl - Leaf Relief Carved - Compact (SMB-2612-08)",
+    "brand": {
+      "rawName": "Meerschaum",
+      "canonicalName": "Unknown Meerschaum",
+      "slug": null,
+      "zhName": "无品牌海泡石",
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": false
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": null,
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": false,
+        "filter": false
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 44.99,
+      "rawText": "GBP 44.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26003/91740/SMB-2612-08__80908.1797949750.png?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26003/91740/SMB-2612-08__80908.1797949750.png?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": null,
+      "weightGrams": null,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": null,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Unknown Meerschaum",
+      "title": "Star - Meerschaum Falcon Bowl - Leaf Relief Carved - Compact (SMB-2612-08)",
+      "keywords": []
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "brand:not-index-eligible"
+      ]
+    },
+    "publication": {
+      "status": "excluded",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "brandIndexEligible": false,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    }
+  },
+  {
+    "id": "gqtobaccos-26004",
+    "source": "gqtobaccos",
+    "sourceProductId": "26004",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/star-meerschaum-falcon-bowl-maze-carved-wide-tapered-smb-2612-09/",
+    "entityType": "component",
+    "displayName": "Star - Meerschaum Falcon Bowl - Maze Carved - Wide Tapered (SMB-2612-09)",
+    "displayNameEn": "Star - Meerschaum Falcon Bowl - Maze Carved - Wide Tapered (SMB-2612-09)",
+    "displayNameZh": null,
+    "rawTitle": "Star - Meerschaum Falcon Bowl - Maze Carved - Wide Tapered (SMB-2612-09)",
+    "brand": {
+      "rawName": "Meerschaum",
+      "canonicalName": "Unknown Meerschaum",
+      "slug": null,
+      "zhName": "无品牌海泡石",
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": false
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": null,
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": false,
+        "filter": false
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 44.99,
+      "rawText": "GBP 44.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26004/91741/SMB-2612-09__47807.1797953262.png?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26004/91741/SMB-2612-09__47807.1797953262.png?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": null,
+      "weightGrams": null,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": null,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Unknown Meerschaum",
+      "title": "Star - Meerschaum Falcon Bowl - Maze Carved - Wide Tapered (SMB-2612-09)",
+      "keywords": []
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "brand:not-index-eligible"
+      ]
+    },
+    "publication": {
+      "status": "excluded",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "brandIndexEligible": false,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    }
+  },
+  {
+    "id": "gqtobaccos-26005",
+    "source": "gqtobaccos",
+    "sourceProductId": "26005",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/star-meerschaum-falcon-bowl-maze-carved-tall-smb-2612-10/",
+    "entityType": "component",
+    "displayName": "Star - Meerschaum Falcon Bowl - Maze Carved - Tall (SMB-2612-10)",
+    "displayNameEn": "Star - Meerschaum Falcon Bowl - Maze Carved - Tall (SMB-2612-10)",
+    "displayNameZh": null,
+    "rawTitle": "Star - Meerschaum Falcon Bowl - Maze Carved - Tall (SMB-2612-10)",
+    "brand": {
+      "rawName": "Meerschaum",
+      "canonicalName": "Unknown Meerschaum",
+      "slug": null,
+      "zhName": "无品牌海泡石",
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": false
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": null,
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": false,
+        "filter": false
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 44.99,
+      "rawText": "GBP 44.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26005/91742/SMB-2612-10__49163.1797953287.png?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26005/91742/SMB-2612-10__49163.1797953287.png?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": null,
+      "weightGrams": null,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": null,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Unknown Meerschaum",
+      "title": "Star - Meerschaum Falcon Bowl - Maze Carved - Tall (SMB-2612-10)",
+      "keywords": []
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "brand:not-index-eligible"
+      ]
+    },
+    "publication": {
+      "status": "excluded",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "brandIndexEligible": false,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    }
+  },
+  {
+    "id": "gqtobaccos-26006",
+    "source": "gqtobaccos",
+    "sourceProductId": "26006",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/star-meerschaum-falcon-bowl-smooth-tall-tapered-smb-2612-11/",
+    "entityType": "component",
+    "displayName": "Star - Meerschaum Falcon Bowl - Smooth - Tall Tapered (SMB-2612-11)",
+    "displayNameEn": "Star - Meerschaum Falcon Bowl - Smooth - Tall Tapered (SMB-2612-11)",
+    "displayNameZh": null,
+    "rawTitle": "Star - Meerschaum Falcon Bowl - Smooth - Tall Tapered (SMB-2612-11)",
+    "brand": {
+      "rawName": "Meerschaum",
+      "canonicalName": "Unknown Meerschaum",
+      "slug": null,
+      "zhName": "无品牌海泡石",
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": false
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": null,
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": false,
+        "filter": false
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 44.99,
+      "rawText": "GBP 44.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26006/91743/SMB-2612-11__63932.1797953293.png?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26006/91743/SMB-2612-11__63932.1797953293.png?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": null,
+      "weightGrams": null,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": null,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Unknown Meerschaum",
+      "title": "Star - Meerschaum Falcon Bowl - Smooth - Tall Tapered (SMB-2612-11)",
+      "keywords": []
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "brand:not-index-eligible"
+      ]
+    },
+    "publication": {
+      "status": "excluded",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "brandIndexEligible": false,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    }
+  },
+  {
+    "id": "gqtobaccos-26007",
+    "source": "gqtobaccos",
+    "sourceProductId": "26007",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/star-meerschaum-falcon-bowl-dimple-carved-tall-smb-2612-12/",
+    "entityType": "component",
+    "displayName": "Star - Meerschaum Falcon Bowl - Dimple Carved - Tall (SMB-2612-12)",
+    "displayNameEn": "Star - Meerschaum Falcon Bowl - Dimple Carved - Tall (SMB-2612-12)",
+    "displayNameZh": null,
+    "rawTitle": "Star - Meerschaum Falcon Bowl - Dimple Carved - Tall (SMB-2612-12)",
+    "brand": {
+      "rawName": "Meerschaum",
+      "canonicalName": "Unknown Meerschaum",
+      "slug": null,
+      "zhName": "无品牌海泡石",
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": false
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": null,
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": false,
+        "filter": false
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 44.99,
+      "rawText": "GBP 44.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26007/91744/SMB-2612-12__29834.1797953298.png?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26007/91744/SMB-2612-12__29834.1797953298.png?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": null,
+      "weightGrams": null,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": null,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Unknown Meerschaum",
+      "title": "Star - Meerschaum Falcon Bowl - Dimple Carved - Tall (SMB-2612-12)",
+      "keywords": []
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "brand:not-index-eligible"
+      ]
+    },
+    "publication": {
+      "status": "excluded",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "brandIndexEligible": false,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    }
+  },
+  {
+    "id": "gqtobaccos-26008",
+    "source": "gqtobaccos",
+    "sourceProductId": "26008",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/star-meerschaum-falcon-bowl-smooth-compact-cylinder-smb-2612-13/",
+    "entityType": "component",
+    "displayName": "Star - Meerschaum Falcon Bowl - Smooth - Compact Cylinder (SMB-2612-13)",
+    "displayNameEn": "Star - Meerschaum Falcon Bowl - Smooth - Compact Cylinder (SMB-2612-13)",
+    "displayNameZh": null,
+    "rawTitle": "Star - Meerschaum Falcon Bowl - Smooth - Compact Cylinder (SMB-2612-13)",
+    "brand": {
+      "rawName": "Meerschaum",
+      "canonicalName": "Unknown Meerschaum",
+      "slug": null,
+      "zhName": "无品牌海泡石",
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": false
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": null,
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": false,
+        "filter": false
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 44.99,
+      "rawText": "GBP 44.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26008/91745/SMB-2612-13__82078.1797953303.png?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26008/91745/SMB-2612-13__82078.1797953303.png?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": null,
+      "weightGrams": null,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": null,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Unknown Meerschaum",
+      "title": "Star - Meerschaum Falcon Bowl - Smooth - Compact Cylinder (SMB-2612-13)",
+      "keywords": []
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "brand:not-index-eligible"
+      ]
+    },
+    "publication": {
+      "status": "excluded",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "brandIndexEligible": false,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    }
+  },
+  {
+    "id": "gqtobaccos-26009",
+    "source": "gqtobaccos",
+    "sourceProductId": "26009",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/star-meerschaum-falcon-bowl-leaf-and-scroll-carved-tall-smb-2612-14/",
+    "entityType": "component",
+    "displayName": "Star - Meerschaum Falcon Bowl - Leaf and Scroll Carved - Tall (SMB-2612-14)",
+    "displayNameEn": "Star - Meerschaum Falcon Bowl - Leaf and Scroll Carved - Tall (SMB-2612-14)",
+    "displayNameZh": null,
+    "rawTitle": "Star - Meerschaum Falcon Bowl - Leaf and Scroll Carved - Tall (SMB-2612-14)",
+    "brand": {
+      "rawName": "Meerschaum",
+      "canonicalName": "Unknown Meerschaum",
+      "slug": null,
+      "zhName": "无品牌海泡石",
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": false
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": null,
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": false,
+        "filter": false
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 44.99,
+      "rawText": "GBP 44.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26009/91746/SMB-2612-14__00352.1797953308.png?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26009/91746/SMB-2612-14__00352.1797953308.png?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": null,
+      "weightGrams": null,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": null,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Unknown Meerschaum",
+      "title": "Star - Meerschaum Falcon Bowl - Leaf and Scroll Carved - Tall (SMB-2612-14)",
+      "keywords": []
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "brand:not-index-eligible"
+      ]
+    },
+    "publication": {
+      "status": "excluded",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "brandIndexEligible": false,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    }
+  },
+  {
+    "id": "gqtobaccos-26010",
+    "source": "gqtobaccos",
+    "sourceProductId": "26010",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/star-meerschaum-falcon-bowl-smooth-compact-tapered-smb-2612-15/",
+    "entityType": "component",
+    "displayName": "Star - Meerschaum Falcon Bowl - Smooth - Compact Tapered (SMB-2612-15)",
+    "displayNameEn": "Star - Meerschaum Falcon Bowl - Smooth - Compact Tapered (SMB-2612-15)",
+    "displayNameZh": null,
+    "rawTitle": "Star - Meerschaum Falcon Bowl - Smooth - Compact Tapered (SMB-2612-15)",
+    "brand": {
+      "rawName": "Meerschaum",
+      "canonicalName": "Unknown Meerschaum",
+      "slug": null,
+      "zhName": "无品牌海泡石",
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": false
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": null,
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": false,
+        "filter": false
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 44.99,
+      "rawText": "GBP 44.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26010/91747/SMB-2612-15__59602.1797953313.png?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26010/91747/SMB-2612-15__59602.1797953313.png?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": null,
+      "weightGrams": null,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": null,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Unknown Meerschaum",
+      "title": "Star - Meerschaum Falcon Bowl - Smooth - Compact Tapered (SMB-2612-15)",
+      "keywords": []
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "brand:not-index-eligible"
+      ]
+    },
+    "publication": {
+      "status": "excluded",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "brandIndexEligible": false,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    }
+  },
+  {
+    "id": "gqtobaccos-26011",
+    "source": "gqtobaccos",
+    "sourceProductId": "26011",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/star-meerschaum-falcon-bowl-maze-carved-rounded-apple-smb-2612-16/",
+    "entityType": "component",
+    "displayName": "Star - Meerschaum Falcon Bowl - Maze Carved - Rounded Apple (SMB-2612-16)",
+    "displayNameEn": "Star - Meerschaum Falcon Bowl - Maze Carved - Rounded Apple (SMB-2612-16)",
+    "displayNameZh": null,
+    "rawTitle": "Star - Meerschaum Falcon Bowl - Maze Carved - Rounded Apple (SMB-2612-16)",
+    "brand": {
+      "rawName": "Meerschaum",
+      "canonicalName": "Unknown Meerschaum",
+      "slug": null,
+      "zhName": "无品牌海泡石",
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": false
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": null,
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": false,
+        "filter": false
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 44.99,
+      "rawText": "GBP 44.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26011/91748/SMB-2612-16__55481.1797953319.png?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26011/91748/SMB-2612-16__55481.1797953319.png?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": null,
+      "weightGrams": null,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": null,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Unknown Meerschaum",
+      "title": "Star - Meerschaum Falcon Bowl - Maze Carved - Rounded Apple (SMB-2612-16)",
+      "keywords": []
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "brand:not-index-eligible"
+      ]
+    },
+    "publication": {
+      "status": "excluded",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "brandIndexEligible": false,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    }
+  },
+  {
+    "id": "gqtobaccos-26012",
+    "source": "gqtobaccos",
+    "sourceProductId": "26012",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/star-meerschaum-falcon-bowl-smooth-tall-straight-sided-smb-2612-17/",
+    "entityType": "component",
+    "displayName": "Star - Meerschaum Falcon Bowl - Smooth - Tall Straight-Sided (SMB-2612-17)",
+    "displayNameEn": "Star - Meerschaum Falcon Bowl - Smooth - Tall Straight-Sided (SMB-2612-17)",
+    "displayNameZh": null,
+    "rawTitle": "Star - Meerschaum Falcon Bowl - Smooth - Tall Straight-Sided (SMB-2612-17)",
+    "brand": {
+      "rawName": "Meerschaum",
+      "canonicalName": "Unknown Meerschaum",
+      "slug": null,
+      "zhName": "无品牌海泡石",
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": false
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": null,
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": false,
+        "filter": false
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 44.99,
+      "rawText": "GBP 44.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26012/91749/SMB-2612-17__65404.1797956327.png?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26012/91749/SMB-2612-17__65404.1797956327.png?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": null,
+      "weightGrams": null,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": null,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Unknown Meerschaum",
+      "title": "Star - Meerschaum Falcon Bowl - Smooth - Tall Straight-Sided (SMB-2612-17)",
+      "keywords": []
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "brand:not-index-eligible"
+      ]
+    },
+    "publication": {
+      "status": "excluded",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "brandIndexEligible": false,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    }
+  },
+  {
+    "id": "gqtobaccos-26013",
+    "source": "gqtobaccos",
+    "sourceProductId": "26013",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/star-meerschaum-falcon-bowl-smooth-short-tapered-smb-2612-18/",
+    "entityType": "component",
+    "displayName": "Star - Meerschaum Falcon Bowl - Smooth - Short Tapered (SMB-2612-18)",
+    "displayNameEn": "Star - Meerschaum Falcon Bowl - Smooth - Short Tapered (SMB-2612-18)",
+    "displayNameZh": null,
+    "rawTitle": "Star - Meerschaum Falcon Bowl - Smooth - Short Tapered (SMB-2612-18)",
+    "brand": {
+      "rawName": "Meerschaum",
+      "canonicalName": "Unknown Meerschaum",
+      "slug": null,
+      "zhName": "无品牌海泡石",
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": false
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": null,
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": false,
+        "filter": false
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 44.99,
+      "rawText": "GBP 44.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26013/91750/SMB-2612-18__60332.1797956333.png?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26013/91750/SMB-2612-18__60332.1797956333.png?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": null,
+      "weightGrams": null,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": null,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Unknown Meerschaum",
+      "title": "Star - Meerschaum Falcon Bowl - Smooth - Short Tapered (SMB-2612-18)",
+      "keywords": []
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "brand:not-index-eligible"
+      ]
+    },
+    "publication": {
+      "status": "excluded",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "brandIndexEligible": false,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    }
+  },
+  {
+    "id": "gqtobaccos-26014",
+    "source": "gqtobaccos",
+    "sourceProductId": "26014",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/star-meerschaum-falcon-bowl-wave-and-dot-carved-tall-smb-2612-19/",
+    "entityType": "component",
+    "displayName": "Star - Meerschaum Falcon Bowl - Wave and Dot Carved - Tall (SMB-2612-19)",
+    "displayNameEn": "Star - Meerschaum Falcon Bowl - Wave and Dot Carved - Tall (SMB-2612-19)",
+    "displayNameZh": null,
+    "rawTitle": "Star - Meerschaum Falcon Bowl - Wave and Dot Carved - Tall (SMB-2612-19)",
+    "brand": {
+      "rawName": "Meerschaum",
+      "canonicalName": "Unknown Meerschaum",
+      "slug": null,
+      "zhName": "无品牌海泡石",
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": false
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": null,
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": false,
+        "filter": false
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 44.99,
+      "rawText": "GBP 44.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26014/91751/SMB-2612-19__20231.1797956339.png?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26014/91751/SMB-2612-19__20231.1797956339.png?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": null,
+      "weightGrams": null,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": null,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Unknown Meerschaum",
+      "title": "Star - Meerschaum Falcon Bowl - Wave and Dot Carved - Tall (SMB-2612-19)",
+      "keywords": []
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "brand:not-index-eligible"
+      ]
+    },
+    "publication": {
+      "status": "excluded",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "brandIndexEligible": false,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    }
+  },
+  {
+    "id": "gqtobaccos-26015",
+    "source": "gqtobaccos",
+    "sourceProductId": "26015",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/star-meerschaum-falcon-bowl-maze-carved-tall-conical-smb-2612-20/",
+    "entityType": "component",
+    "displayName": "Star - Meerschaum Falcon Bowl - Maze Carved - Tall Conical (SMB-2612-20)",
+    "displayNameEn": "Star - Meerschaum Falcon Bowl - Maze Carved - Tall Conical (SMB-2612-20)",
+    "displayNameZh": null,
+    "rawTitle": "Star - Meerschaum Falcon Bowl - Maze Carved - Tall Conical (SMB-2612-20)",
+    "brand": {
+      "rawName": "Meerschaum",
+      "canonicalName": "Unknown Meerschaum",
+      "slug": null,
+      "zhName": "无品牌海泡石",
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": false
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": null,
+      "finishSlug": null,
+      "finishZhName": null,
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": null,
+      "stemMaterialSlug": null,
+      "stemMaterialZhName": null,
+      "filter": null,
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": false,
+        "bowlMaterial": false,
+        "stemMaterial": false,
+        "filter": false
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 44.99,
+      "rawText": "GBP 44.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26015/91752/SMB-2612-20__74561.1797956344.png?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/26015/91752/SMB-2612-20__74561.1797956344.png?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": null,
+      "heightMm": null,
+      "weightGrams": null,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": null,
+      "outsideDiameterMm": null
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Unknown Meerschaum",
+      "title": "Star - Meerschaum Falcon Bowl - Maze Carved - Tall Conical (SMB-2612-20)",
+      "keywords": []
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "brand:not-index-eligible"
+      ]
+    },
+    "publication": {
+      "status": "excluded",
+      "listingEligible": false,
+      "publicIndexEligible": false,
+      "publiclySellable": false,
+      "brandIndexEligible": false,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Explicit pipe component is excluded before the detail queue."
     }
   }
 ]
