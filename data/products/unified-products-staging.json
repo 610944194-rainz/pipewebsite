@@ -2240600,8 +2240600,8 @@
     },
     "price": {
       "currency": "GBP",
-      "amount": 78.99,
-      "rawText": "GBP 78.99",
+      "amount": 82.99,
+      "rawText": "GBP 82.99",
       "msrpAmount": null,
       "msrpRawText": null,
       "internationalShippingAmount": 20,
@@ -2242428,6 +2242428,236 @@
         "Briar",
         "Bent",
         "Smooth",
+        "Fishtail",
+        "None"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
+    }
+  },
+  {
+    "id": "gqtobaccos-15018",
+    "source": "gqtobaccos",
+    "sourceProductId": "15018",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/peterson-999-donegal-rocky/",
+    "entityType": "offer",
+    "displayName": "Peterson - 999 - Donegal Rocky",
+    "displayNameEn": "Peterson - 999 - Donegal Rocky",
+    "displayNameZh": null,
+    "rawTitle": "Peterson - 999 - Donegal Rocky",
+    "brand": {
+      "rawName": "Peterson Pipes",
+      "canonicalName": "Peterson Pipes",
+      "slug": "peterson-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Bent",
+      "shapeSlug": "bent",
+      "shapeZhName": null,
+      "finish": "Rustic",
+      "finishSlug": "rustic",
+      "finishZhName": null,
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Fishtail",
+      "stemMaterialSlug": "fishtail",
+      "stemMaterialZhName": null,
+      "filter": "None",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 82.99,
+      "rawText": "GBP 82.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/15018/70311/donegal_rocky_999_photo_1__07664__25927__23791.1728567297.jpg?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/15018/70311/donegal_rocky_999_photo_1__07664__25927__23791.1728567297.jpg?c=2",
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/15018/70310/donegal_rocky_999_photo_4__16478__22144__03639.1728567297.jpg?c=2",
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/15018/70310/donegal_rocky_999_photo_4__16478__22144__03639.1728567297.jpg?c=2",
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/15018/70312/donegal_rocky_999_photo_2__51425__12733__60351.1728567297.jpg?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 148.6,
+      "heightMm": 38.5,
+      "weightGrams": 45,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 42
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Peterson Pipes",
+      "title": "Peterson - 999 - Donegal Rocky",
+      "keywords": [
+        "The Peterson Donegal Rocky Pipes are a fantastic range and one of the best selling lines of Peterson's. They have a rustic red/black finish with a nice Nickel band and a fishtail stem. A cracking smoke at a great price! Not to be missed!! Pipe Details Pipe Material : Briar Shape : Bent Finish : Rustic Colour : Brown/Red/Black Mouthpiece : Fishtail Filter : None Dimensions Pipe Length : 148.6 mm Bowl Height : 38.5 mm Pipe Width : 42 mm Chamber Width : 17 mm Pipe Weight : 45 grams",
+        "Briar",
+        "Bent",
+        "Rustic",
+        "Fishtail",
+        "None"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
+    }
+  },
+  {
+    "id": "gqtobaccos-15021",
+    "source": "gqtobaccos",
+    "sourceProductId": "15021",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/peterson-338-donegal-rocky/",
+    "entityType": "offer",
+    "displayName": "Peterson - 338 - Donegal Rocky",
+    "displayNameEn": "Peterson - 338 - Donegal Rocky",
+    "displayNameZh": null,
+    "rawTitle": "Peterson - 338 - Donegal Rocky",
+    "brand": {
+      "rawName": "Peterson Pipes",
+      "canonicalName": "Peterson Pipes",
+      "slug": "peterson-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "bent",
+      "shapeSlug": "bent",
+      "shapeZhName": null,
+      "finish": "Rustic",
+      "finishSlug": "rustic",
+      "finishZhName": null,
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Fishtail",
+      "stemMaterialSlug": "fishtail",
+      "stemMaterialZhName": null,
+      "filter": "None",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 82.99,
+      "rawText": "GBP 82.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/15021/70319/donegal_rocky_338_photo_1__20716__93385__48334.1728567298.jpg?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/15021/70319/donegal_rocky_338_photo_1__20716__93385__48334.1728567298.jpg?c=2",
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/15021/70319/donegal_rocky_338_photo_1__20716__93385__48334.1728567298.jpg?c=2",
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/15021/70320/donegal_rocky_338_photo_2__97308__85817__91471.1728567298.jpg?c=2",
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/15021/70321/donegal_rocky_338_phto_3__28440__30804__80065.1728567298.jpg?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 135,
+      "heightMm": 43.5,
+      "weightGrams": 44,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 30.3
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Peterson Pipes",
+      "title": "Peterson - 338 - Donegal Rocky",
+      "keywords": [
+        "The Peterson Donegal Rocky Pipes are a fantastic range and one of the best selling lines of Peterson's. They have a rustic red/black finish with a nice Nickel band and a fishtail stem. A cracking smoke at a great price! Not to be missed!! Pipe Details Pipe Material : Briar Shape : bent Finish : Rustic Colour : Brown/Red/Black Mouthpiece : Fishtail Filter : None Dimensions Pipe Length : 135 mm Bowl Height : 43.5 mm Pipe Width : 30.3 mm Chamber Width : 17 mm Pipe Weight : 44 grams",
+        "Briar",
+        "bent",
+        "Rustic",
         "Fishtail",
         "None"
       ]
@@ -2250010,8 +2250240,8 @@
     },
     "price": {
       "currency": "GBP",
-      "amount": 78.99,
-      "rawText": "GBP 78.99",
+      "amount": 82.99,
+      "rawText": "GBP 82.99",
       "msrpAmount": null,
       "msrpRawText": null,
       "internationalShippingAmount": 20,
@@ -2254918,6 +2255148,119 @@
         "Smooth",
         "Tapered Acrylic (Fishtail)",
         "6mm Baslsa Filters"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": false,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
+    }
+  },
+  {
+    "id": "gqtobaccos-25232",
+    "source": "gqtobaccos",
+    "sourceProductId": "25232",
+    "sourceUrl": "https://www.gqtobaccos.com/pipes/peterson-87-donegal-rocky-rustic-pipe/",
+    "entityType": "offer",
+    "displayName": "Peterson - 87 - Donegal Rocky - Rustic Pipe",
+    "displayNameEn": "Peterson - 87 - Donegal Rocky - Rustic Pipe",
+    "displayNameZh": null,
+    "rawTitle": "Peterson - 87 - Donegal Rocky - Rustic Pipe",
+    "brand": {
+      "rawName": "Peterson Pipes",
+      "canonicalName": "Peterson Pipes",
+      "slug": "peterson-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Straight",
+      "shapeSlug": "straight",
+      "shapeZhName": null,
+      "finish": "Rustic",
+      "finishSlug": "rustic",
+      "finishZhName": null,
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Fishtail",
+      "stemMaterialSlug": "fishtail",
+      "stemMaterialZhName": null,
+      "filter": "None",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": null,
+      "canonical": "unknown"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "complete-current-list",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
+    },
+    "price": {
+      "currency": "GBP",
+      "amount": 82.99,
+      "rawText": "GBP 82.99",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "internationalShippingAmount": 20,
+      "internationalShippingCurrency": "GBP",
+      "siteDisplayAmount": null,
+      "siteDisplayCurrency": null,
+      "siteDisplayReady": false
+    },
+    "images": {
+      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25232/90268/osghsgr__61999.1769700774.jpg?c=2",
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25232/90268/osghsgr__61999.1769700774.jpg?c=2",
+        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/25232/90268/osghsgr__61999.1769700774.jpg?c=2"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 143,
+      "heightMm": 44,
+      "weightGrams": 43,
+      "chamberDepthMm": null,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 38
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Peterson Pipes",
+      "title": "Peterson - 87 - Donegal Rocky - Rustic Pipe",
+      "keywords": [
+        "The Peterson Donegal Rocky Pipes are a fantastic range and one of the best selling lines of Peterson's. They have a rustic red/black finish with a nice Nickel band and a fishtail stem. A cracking smoke at a great price! Not to be missed!! Pipe Details Pipe Material : Briar Shape : Straight Finish : Rustic Colour : Brown/Red/Black Mouthpiece : Fishtail Filter : None Dimensions Pipe Length : 143mm Bowl Height : 44 mm Pipe Width : 38 mm Chamber Width : 19mm Pipe Weight : 43 grams",
+        "Briar",
+        "Straight",
+        "Rustic",
+        "Fishtail",
+        "None"
       ]
     },
     "integration": {
@@ -2261058,8 +2261401,8 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": false,
       "publicIndexEligible": false,
       "publiclySellable": false,
