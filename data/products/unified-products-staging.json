@@ -3351,12 +3351,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
     },
     "price": {
       "currency": "USD",
@@ -3402,7 +3402,7 @@
         "unknown",
         "Acrylic",
         "亚克力",
-        "已售",
+        "可购买",
         "Savinelli"
       ]
     },
@@ -3417,11 +3417,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -8503,12 +8503,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -8567,11 +8567,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -18399,12 +18399,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
     },
     "price": {
       "currency": "USD",
@@ -18449,7 +18449,7 @@
         "光面",
         "Acrylic",
         "亚克力",
-        "已售",
+        "可购买",
         "Savinelli"
       ]
     },
@@ -18464,11 +18464,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -24253,12 +24253,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -24319,11 +24319,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -28325,12 +28325,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
     },
     "price": {
       "currency": "USD",
@@ -28389,11 +28389,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -32492,20 +32492,20 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
     },
     "price": {
       "currency": "USD",
-      "amount": 187.5,
-      "rawText": "USD 187.50",
+      "amount": 193.75,
+      "rawText": "USD 193.75",
       "msrpAmount": null,
       "msrpRawText": null,
-      "siteDisplayAmount": 1369,
+      "siteDisplayAmount": 1414,
       "siteDisplayCurrency": "CNY",
       "siteDisplayReady": true
     },
@@ -32546,7 +32546,7 @@
         "海泡石",
         "Acrylic",
         "亚克力",
-        "已售",
+        "可购买",
         "Vauen"
       ]
     },
@@ -32559,11 +32559,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -32973,12 +32973,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -33039,11 +33039,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -79985,11 +79985,11 @@
     },
     "price": {
       "currency": "USD",
-      "amount": 131.25,
-      "rawText": "USD 131.25",
+      "amount": 112.5,
+      "rawText": "USD 112.50",
       "msrpAmount": null,
       "msrpRawText": null,
-      "siteDisplayAmount": 958,
+      "siteDisplayAmount": 821,
       "siteDisplayCurrency": "CNY",
       "siteDisplayReady": true
     },
@@ -120319,12 +120319,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
     },
     "price": {
       "currency": "USD",
@@ -120386,11 +120386,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -134699,12 +134699,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
     },
     "price": {
       "currency": "USD",
@@ -134767,11 +134767,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -187340,12 +187340,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -187407,11 +187407,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -298231,12 +298231,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -298298,11 +298298,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -362140,12 +362140,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -362206,11 +362206,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -378984,6 +378984,128 @@
     }
   },
   {
+    "id": "danish-9516138206122",
+    "source": "danish",
+    "sourceProductId": "9516138206122",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/hans-former-nielsen-perfect-freehand",
+    "entityType": "offer",
+    "displayName": "Hans Former Nielsen, Perfect Freehand",
+    "displayNameEn": "Hans Former Nielsen, Perfect Freehand",
+    "displayNameZh": null,
+    "rawTitle": "Hans Former Nielsen, Perfect Freehand",
+    "brand": {
+      "rawName": "Former - Hans Nielsen",
+      "canonicalName": "Former - Hans Nielsen",
+      "slug": "former-hans-nielsen",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Freehand",
+      "shapeSlug": "freehand",
+      "shapeZhName": "自由式斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 4562.5,
+      "rawText": "USD 4562.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 33306,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C220037-41f41610-1075-4a7f-a1d5-931fdd2e58ba.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C220037-41f41610-1075-4a7f-a1d5-931fdd2e58ba.JPG",
+        "https://dps-media.aperi.io/_C220038-45e78aa8-df20-4761-aaaa-2f6104ba19eb.JPG",
+        "https://dps-media.aperi.io/_C220039-e73575a9-9ac6-4da0-8c03-7815371cd018.JPG",
+        "https://dps-media.aperi.io/_C220040-5a642bb7-dd79-4085-bc6c-1fd4c2a3ab60.JPG",
+        "https://dps-media.aperi.io/_C220041-93e42c73-da9b-44a6-b41b-cd99fd73061e.JPG",
+        "https://dps-media.aperi.io/_C220042-1219dac1-c7d1-4772-a89a-e6776cc77b64.JPG",
+        "https://dps-media.aperi.io/Former_bag-a16cbecd-8ce9-41ed-a5ad-36ffebb094d0.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 162,
+      "heightMm": 56,
+      "weightGrams": 71,
+      "chamberDepthMm": 39,
+      "chamberDiameterMm": 19.6,
+      "outsideDiameterMm": 47
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Former - Hans Nielsen",
+      "title": "Hans Former Nielsen, Perfect Freehand",
+      "keywords": [
+        "F26-58",
+        "全新未使用",
+        "Freehand",
+        "自由式斗",
+        "Smooth",
+        "光面",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Former - Hans Nielsen"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-9625871860627",
     "source": "danish",
     "sourceProductId": "9625871860627",
@@ -380288,6 +380410,124 @@
         "喷砂",
         "可购买",
         "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-20014334288240",
+    "source": "danish",
+    "sourceProductId": "20014334288240",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/savinelli-churchwarden-601-liscia-smooth-6-mm",
+    "entityType": "offer",
+    "displayName": "Savinelli, Churchwarden 601, Liscia Smooth, 6 mm.",
+    "displayNameEn": "Savinelli, Churchwarden 601, Liscia Smooth, 6 mm.",
+    "displayNameZh": null,
+    "rawTitle": "Savinelli, Churchwarden 601, Liscia Smooth, 6 mm.",
+    "brand": {
+      "rawName": "Savinelli",
+      "canonicalName": "Savinelli",
+      "slug": "savinelli",
+      "zhName": "沙芬",
+      "country": "Italy",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Churchwarden",
+      "shapeSlug": "churchwarden",
+      "shapeZhName": "阅读斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "6mm",
+      "filterSizeMm": 6,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 143.75,
+      "rawText": "USD 143.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1049,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C220055-e705e8b7-b80a-4e65-ac6f-3e4d1c18d25b.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C220055-e705e8b7-b80a-4e65-ac6f-3e4d1c18d25b.JPG",
+        "https://dps-media.aperi.io/_C220056-7dfc21a8-0b16-4420-8b61-8f1a2f001bcd.JPG",
+        "https://dps-media.aperi.io/_C220057-d41d0e22-b7c0-403e-89b4-ec0cfed8ad7c.JPG",
+        "https://dps-media.aperi.io/_C220058-fe9af257-5c15-4295-b855-6fc9942c52e1.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 240,
+      "heightMm": 44,
+      "weightGrams": 51,
+      "chamberDepthMm": 37,
+      "chamberDiameterMm": 17.5,
+      "outsideDiameterMm": 35
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Savinelli",
+      "title": "Savinelli, Churchwarden 601, Liscia Smooth, 6 mm.",
+      "keywords": [
+        "全新未使用",
+        "Churchwarden",
+        "阅读斗",
+        "Smooth",
+        "光面",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Savinelli"
       ]
     },
     "integration": {
@@ -383120,12 +383360,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
     },
     "price": {
       "currency": "USD",
@@ -383170,7 +383410,7 @@
         "光面",
         "Acrylic",
         "亚克力",
-        "已售",
+        "可购买",
         "Savinelli"
       ]
     },
@@ -383185,11 +383425,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -383652,6 +383892,128 @@
         "亚克力",
         "可购买",
         "Stanwell Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-47337049694727",
+    "source": "danish",
+    "sourceProductId": "47337049694727",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/hans-former-nielsen-freehand-w-ivorite",
+    "entityType": "offer",
+    "displayName": "Hans Former Nielsen, Freehand w. Ivorite",
+    "displayNameEn": "Hans Former Nielsen, Freehand w. Ivorite",
+    "displayNameZh": null,
+    "rawTitle": "Hans Former Nielsen, Freehand w. Ivorite",
+    "brand": {
+      "rawName": "Former - Hans Nielsen",
+      "canonicalName": "Former - Hans Nielsen",
+      "slug": "former-hans-nielsen",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Freehand",
+      "shapeSlug": "freehand",
+      "shapeZhName": "自由式斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 4062.5,
+      "rawText": "USD 4062.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 29656,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C220001-1a3b398b-5519-433e-8ad3-03c19b209cf9.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C220001-1a3b398b-5519-433e-8ad3-03c19b209cf9.JPG",
+        "https://dps-media.aperi.io/_C220002-9930ab6d-f7b5-4725-9862-615914280adb.JPG",
+        "https://dps-media.aperi.io/_C220003-fc12f1f7-6457-4c14-b8b9-c40e5a734513.JPG",
+        "https://dps-media.aperi.io/_C220004-119cdb6f-557f-4d36-ad9f-e86df0281f8b.JPG",
+        "https://dps-media.aperi.io/_C220005-2461dfb8-ce41-4c15-b773-3a644936440e.JPG",
+        "https://dps-media.aperi.io/_C220006-085bbe85-aa25-436f-b79a-26a058fb8a72.JPG",
+        "https://dps-media.aperi.io/Former_bag-6a1d326f-0172-4fe5-aaed-aa99d8278c5f.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 153,
+      "heightMm": 49,
+      "weightGrams": 51,
+      "chamberDepthMm": 41,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 43
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Former - Hans Nielsen",
+      "title": "Hans Former Nielsen, Freehand w. Ivorite",
+      "keywords": [
+        "F26-52",
+        "全新未使用",
+        "Freehand",
+        "自由式斗",
+        "Smooth",
+        "光面",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Former - Hans Nielsen"
       ]
     },
     "integration": {
@@ -388249,6 +388611,124 @@
     }
   },
   {
+    "id": "danish-79028909145002",
+    "source": "danish",
+    "sourceProductId": "79028909145002",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/chacom-christmas-pipe-2026-tomato",
+    "entityType": "offer",
+    "displayName": "Chacom Christmas Pipe, 2026, Tomato",
+    "displayNameEn": "Chacom Christmas Pipe, 2026, Tomato",
+    "displayNameZh": null,
+    "rawTitle": "Chacom Christmas Pipe, 2026, Tomato",
+    "brand": {
+      "rawName": "Chacom",
+      "canonicalName": "Chacom",
+      "slug": "chacom",
+      "zhName": "查科姆",
+      "country": "France",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Tomato",
+      "shapeSlug": "tomato",
+      "shapeZhName": "番茄斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 143.75,
+      "rawText": "USD 143.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1049,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C220049-960ec82a-83ba-4bad-a833-4a938d975e47.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C220049-960ec82a-83ba-4bad-a833-4a938d975e47.JPG",
+        "https://dps-media.aperi.io/_C220050-268a6644-5542-4669-99de-19d408276c14.JPG",
+        "https://dps-media.aperi.io/_C220059-5f10afd7-321e-4981-a288-b96b0c17f31f.jpg",
+        "https://dps-media.aperi.io/_C220060-e5b3c7f1-405d-4354-b9a5-6b491abd6ee6.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 143,
+      "heightMm": 38,
+      "weightGrams": 54,
+      "chamberDepthMm": 30,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 44
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Chacom",
+      "title": "Chacom Christmas Pipe, 2026, Tomato",
+      "keywords": [
+        "全新未使用",
+        "Tomato",
+        "番茄斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Chacom"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-79964368140700",
     "source": "danish",
     "sourceProductId": "79964368140700",
@@ -389667,6 +390147,129 @@
         "亚克力",
         "可购买",
         "Castello Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-92630954594491",
+    "source": "danish",
+    "sourceProductId": "92630954594491",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/hans-former-nielsen-straight-rhodesian",
+    "entityType": "offer",
+    "displayName": "Hans Former Nielsen, Straight Rhodesian",
+    "displayNameEn": "Hans Former Nielsen, Straight Rhodesian",
+    "displayNameZh": null,
+    "rawTitle": "Hans Former Nielsen, Straight Rhodesian",
+    "brand": {
+      "rawName": "Former - Hans Nielsen",
+      "canonicalName": "Former - Hans Nielsen",
+      "slug": "former-hans-nielsen",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Rhodesian",
+      "shapeSlug": "rhodesian",
+      "shapeZhName": "牛头斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 3812.5,
+      "rawText": "USD 3812.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 27831,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C220025-115b5857-b027-4f45-85b7-843f69398c2d.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C220025-115b5857-b027-4f45-85b7-843f69398c2d.JPG",
+        "https://dps-media.aperi.io/_C220030-efca59c6-f304-4210-82c9-166345368330.JPG",
+        "https://dps-media.aperi.io/_C220026-e6772519-b270-4599-a8cb-95e1a7cdeccf.JPG",
+        "https://dps-media.aperi.io/_C220027-09065048-deb4-4384-b906-4bf52dbab613.JPG",
+        "https://dps-media.aperi.io/_C220028-4f512f7d-813b-4b49-9f4a-9a7b8cf96d4f.JPG",
+        "https://dps-media.aperi.io/_C220029-0535b44a-61ec-4a70-9be2-eaa5f3a70cb5.JPG",
+        "https://dps-media.aperi.io/_C220002-0e1b6e23-334a-4e89-b98d-ecafac068d4e.jpg",
+        "https://dps-media.aperi.io/Former_bag-bfa20edc-092f-4a4c-aee5-fea2c2fa29f3.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 147,
+      "heightMm": 47,
+      "weightGrams": 47,
+      "chamberDepthMm": 39,
+      "chamberDiameterMm": 18,
+      "outsideDiameterMm": 46
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Former - Hans Nielsen",
+      "title": "Hans Former Nielsen, Straight Rhodesian",
+      "keywords": [
+        "F26-56",
+        "全新未使用",
+        "Rhodesian",
+        "牛头斗",
+        "Smooth",
+        "光面",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Former - Hans Nielsen"
       ]
     },
     "integration": {
@@ -400770,6 +401373,124 @@
     }
   },
   {
+    "id": "danish-190742188786772",
+    "source": "danish",
+    "sourceProductId": "190742188786772",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/savinelli-morellina-321-author",
+    "entityType": "offer",
+    "displayName": "Savinelli, Morellina 321, Author",
+    "displayNameEn": "Savinelli, Morellina 321, Author",
+    "displayNameZh": null,
+    "rawTitle": "Savinelli, Morellina 321, Author",
+    "brand": {
+      "rawName": "Savinelli",
+      "canonicalName": "Savinelli",
+      "slug": "savinelli",
+      "zhName": "沙芬",
+      "country": "Italy",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Apple",
+      "shapeSlug": "apple",
+      "shapeZhName": "苹果斗",
+      "finish": "Rusticated",
+      "finishSlug": "rusticated",
+      "finishZhName": "锈刻",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "6mm",
+      "filterSizeMm": 6,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 131.25,
+      "rawText": "USD 131.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 958,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C220051-b0242524-aae1-41da-8388-78c5c8de54ed.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C220051-b0242524-aae1-41da-8388-78c5c8de54ed.JPG",
+        "https://dps-media.aperi.io/_C220052-0701551b-2a1d-4c76-a92b-541e32474647.JPG",
+        "https://dps-media.aperi.io/_C220053-ae1f61ea-839f-450f-bf56-97178229bca8.JPG",
+        "https://dps-media.aperi.io/_C220054-77bb2b1e-6361-4492-b0c7-d99b7a603a15.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 132,
+      "heightMm": 37,
+      "weightGrams": 50,
+      "chamberDepthMm": 26,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 43
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Savinelli",
+      "title": "Savinelli, Morellina 321, Author",
+      "keywords": [
+        "全新未使用",
+        "Apple",
+        "苹果斗",
+        "Rusticated",
+        "锈刻",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Savinelli"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-191439954682481",
     "source": "danish",
     "sourceProductId": "191439954682481",
@@ -401729,6 +402450,128 @@
     }
   },
   {
+    "id": "danish-197383271259393",
+    "source": "danish",
+    "sourceProductId": "197383271259393",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/hans-former-nielsen-bent-masculine-billard",
+    "entityType": "offer",
+    "displayName": "Hans Former Nielsen, Bent Masculine Billard",
+    "displayNameEn": "Hans Former Nielsen, Bent Masculine Billard",
+    "displayNameZh": null,
+    "rawTitle": "Hans Former Nielsen, Bent Masculine Billard",
+    "brand": {
+      "rawName": "Former - Hans Nielsen",
+      "canonicalName": "Former - Hans Nielsen",
+      "slug": "former-hans-nielsen",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 2812.5,
+      "rawText": "USD 2812.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 20531,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C220043-ca6204f0-9562-4c5c-85b2-969e579bcac1.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C220043-ca6204f0-9562-4c5c-85b2-969e579bcac1.JPG",
+        "https://dps-media.aperi.io/_C220044-276aaa86-c455-4898-a20a-4eb5d1b6e775.JPG",
+        "https://dps-media.aperi.io/_C220045-9375ba8e-63b2-46f2-8c94-68ad9b95b6b5.JPG",
+        "https://dps-media.aperi.io/_C220046-9cf5b765-8951-42ef-b383-68a0296cf3fa.JPG",
+        "https://dps-media.aperi.io/_C220047-6f277f31-411d-4481-bcce-1fde462e45c0.JPG",
+        "https://dps-media.aperi.io/_C220048-f1fafb9d-f110-48e4-b6a2-85b6cdebce3d.JPG",
+        "https://dps-media.aperi.io/Former_bag-501a6dd0-b958-4bf4-a1b6-759ca275aac4.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 146,
+      "heightMm": 62,
+      "weightGrams": 87,
+      "chamberDepthMm": 50,
+      "chamberDiameterMm": 19.9,
+      "outsideDiameterMm": 50
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Former - Hans Nielsen",
+      "title": "Hans Former Nielsen, Bent Masculine Billard",
+      "keywords": [
+        "F26-59",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Sandblast",
+        "喷砂",
+        "Briar",
+        "石楠木",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Former - Hans Nielsen"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-197436444515415",
     "source": "danish",
     "sourceProductId": "197436444515415",
@@ -401834,6 +402677,128 @@
       "legacyMissingFields": [],
       "adapterWarnings": [
         "shape:null",
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-198264510472441",
+    "source": "danish",
+    "sourceProductId": "198264510472441",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/hans-former-nielsen-flame-grain-dublin",
+    "entityType": "offer",
+    "displayName": "Hans Former Nielsen, Flame Grain Dublin",
+    "displayNameEn": "Hans Former Nielsen, Flame Grain Dublin",
+    "displayNameZh": null,
+    "rawTitle": "Hans Former Nielsen, Flame Grain Dublin",
+    "brand": {
+      "rawName": "Former - Hans Nielsen",
+      "canonicalName": "Former - Hans Nielsen",
+      "slug": "former-hans-nielsen",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Dublin",
+      "shapeSlug": "dublin",
+      "shapeZhName": "都柏林斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 4062.5,
+      "rawText": "USD 4062.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 29656,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C220013-840e5569-41f3-4c48-87bf-830d8e25751a.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C220013-840e5569-41f3-4c48-87bf-830d8e25751a.JPG",
+        "https://dps-media.aperi.io/_C220014-e4bf03d6-ad65-4b4b-b91b-23067ac6133b.JPG",
+        "https://dps-media.aperi.io/_C220015-83a3b30b-d032-4e64-bf85-91076832a7c0.JPG",
+        "https://dps-media.aperi.io/_C220016-832006ee-a5c9-457a-be65-77aeed613994.JPG",
+        "https://dps-media.aperi.io/_C220017-a614d823-b28d-4ab6-aec6-aebdedbc0af9.JPG",
+        "https://dps-media.aperi.io/_C220018-2e512c90-1804-4d34-8238-9e390bef4576.JPG",
+        "https://dps-media.aperi.io/Former_bag-8a510641-bd56-4734-b373-d095bafbfd0d.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 159,
+      "heightMm": 52,
+      "weightGrams": 50,
+      "chamberDepthMm": 44,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 39
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Former - Hans Nielsen",
+      "title": "Hans Former Nielsen, Flame Grain Dublin",
+      "keywords": [
+        "F26-54",
+        "全新未使用",
+        "Dublin",
+        "都柏林斗",
+        "Smooth",
+        "光面",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Former - Hans Nielsen"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
         "bowlMaterial:null"
       ]
     },
@@ -403938,12 +404903,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
     },
     "price": {
       "currency": "USD",
@@ -403987,7 +404952,7 @@
         "光面",
         "Acrylic",
         "亚克力",
-        "已售",
+        "可购买",
         "Savinelli"
       ]
     },
@@ -404002,11 +404967,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -405803,6 +406768,128 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-239938267200393",
+    "source": "danish",
+    "sourceProductId": "239938267200393",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/hans-former-nielsen-army-mount-freehand",
+    "entityType": "offer",
+    "displayName": "Hans Former Nielsen, Army Mount Freehand",
+    "displayNameEn": "Hans Former Nielsen, Army Mount Freehand",
+    "displayNameZh": null,
+    "rawTitle": "Hans Former Nielsen, Army Mount Freehand",
+    "brand": {
+      "rawName": "Former - Hans Nielsen",
+      "canonicalName": "Former - Hans Nielsen",
+      "slug": "former-hans-nielsen",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Freehand",
+      "shapeSlug": "freehand",
+      "shapeZhName": "自由式斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 4375,
+      "rawText": "USD 4375.00",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 31938,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C220019-b41156cd-c8b0-4802-ab03-fd78fe74526e.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C220019-b41156cd-c8b0-4802-ab03-fd78fe74526e.JPG",
+        "https://dps-media.aperi.io/_C220020-1ddea9f0-b25f-4a58-acd7-cbe90b344ebb.JPG",
+        "https://dps-media.aperi.io/_C220021-dc0b1206-7ea8-4192-8cd1-d671c8a07539.JPG",
+        "https://dps-media.aperi.io/_C220022-a349bdfa-fc2c-47ab-9707-e1833da71097.JPG",
+        "https://dps-media.aperi.io/_C220023-c3fb6936-04b0-4bc5-a5df-cefc00e53ead.JPG",
+        "https://dps-media.aperi.io/_C220024-4ed33135-dddd-4f0d-b966-f60700c55641.JPG",
+        "https://dps-media.aperi.io/Former_bag-f7440ac3-a34c-4fac-841d-d03e2e87b696.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 144,
+      "heightMm": 54,
+      "weightGrams": 50,
+      "chamberDepthMm": 43,
+      "chamberDiameterMm": 18,
+      "outsideDiameterMm": 37
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Former - Hans Nielsen",
+      "title": "Hans Former Nielsen, Army Mount Freehand",
+      "keywords": [
+        "F26-55",
+        "全新未使用",
+        "Freehand",
+        "自由式斗",
+        "Smooth",
+        "光面",
+        "Briar",
+        "石楠木",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Former - Hans Nielsen"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -408016,12 +409103,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -408083,11 +409170,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -410491,6 +411578,127 @@
       "legacyPipeCompatible": true,
       "legacyMissingFields": [],
       "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-272031011613651",
+    "source": "danish",
+    "sourceProductId": "272031011613651",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/hans-former-nielsen-bent-acorn-w-ivorite",
+    "entityType": "offer",
+    "displayName": "Hans Former Nielsen, Bent Acorn w. Ivorite",
+    "displayNameEn": "Hans Former Nielsen, Bent Acorn w. Ivorite",
+    "displayNameZh": null,
+    "rawTitle": "Hans Former Nielsen, Bent Acorn w. Ivorite",
+    "brand": {
+      "rawName": "Former - Hans Nielsen",
+      "canonicalName": "Former - Hans Nielsen",
+      "slug": "former-hans-nielsen",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": null,
+      "shapeSlug": null,
+      "shapeZhName": null,
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": false,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 4062.5,
+      "rawText": "USD 4062.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 29656,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C220031-f0fb389b-c363-484b-8162-37e7c91683b5.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C220031-f0fb389b-c363-484b-8162-37e7c91683b5.JPG",
+        "https://dps-media.aperi.io/_C220032-0bf7dfc1-36d7-4abf-b5bc-2cc7ecc695dc.JPG",
+        "https://dps-media.aperi.io/_C220006-ceb45ca3-c648-404f-a9e8-958fa7136807.jpg",
+        "https://dps-media.aperi.io/_C220034-56557ff9-651e-4423-903a-219ef381f442.JPG",
+        "https://dps-media.aperi.io/_C220035-9e81ed72-ebcc-446b-ad85-23fb02cc90d8.JPG",
+        "https://dps-media.aperi.io/_C220007-a05acee6-8bb0-4e4e-a33f-2d6e51d9e574.jpg",
+        "https://dps-media.aperi.io/Former_bag-007d0ef3-9e9b-4f1f-a9fa-fd3aff24abe3.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 149,
+      "heightMm": 57,
+      "weightGrams": 54,
+      "chamberDepthMm": 46,
+      "chamberDiameterMm": 18,
+      "outsideDiameterMm": 43
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Former - Hans Nielsen",
+      "title": "Hans Former Nielsen, Bent Acorn w. Ivorite",
+      "keywords": [
+        "F26-57",
+        "全新未使用",
+        "Smooth",
+        "光面",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Former - Hans Nielsen"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "shape:null",
         "bowlMaterial:null"
       ]
     },
