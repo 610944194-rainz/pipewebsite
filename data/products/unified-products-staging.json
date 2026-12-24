@@ -16616,12 +16616,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -16682,11 +16682,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -26762,12 +26762,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -26828,11 +26828,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -60545,11 +60545,11 @@
     },
     "price": {
       "currency": "USD",
-      "amount": 3437.5,
-      "rawText": "USD 3437.50",
+      "amount": 2750,
+      "rawText": "USD 2750.00",
       "msrpAmount": null,
       "msrpRawText": null,
-      "siteDisplayAmount": 25094,
+      "siteDisplayAmount": 20075,
       "siteDisplayCurrency": "CNY",
       "siteDisplayReady": true
     },
@@ -95576,11 +95576,11 @@
     },
     "price": {
       "currency": "USD",
-      "amount": 1875,
-      "rawText": "USD 1875.00",
+      "amount": 1562.5,
+      "rawText": "USD 1562.50",
       "msrpAmount": null,
       "msrpRawText": null,
-      "siteDisplayAmount": 13688,
+      "siteDisplayAmount": 11406,
       "siteDisplayCurrency": "CNY",
       "siteDisplayReady": true
     },
@@ -101225,12 +101225,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -101291,11 +101291,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -112749,7 +112749,7 @@
     "id": "danish-33123",
     "source": "danish",
     "sourceProductId": "33123",
-    "sourceUrl": "https://www.danishpipeshop.com/d/-zh/Chacom-Maitre-De-Pipier-Sand-i33123.html",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/chacom-maitre-de-pipier-sand-i33123",
     "entityType": "offer",
     "displayName": "查科姆 Maïtre De Pipier Sand斗",
     "displayNameEn": "Chacom, Maïtre De Pipier, Sand",
@@ -112765,59 +112765,59 @@
       "indexEligible": true
     },
     "classification": {
-      "shape": null,
-      "shapeSlug": null,
-      "shapeZhName": null,
-      "finish": null,
-      "finishSlug": null,
-      "finishZhName": null,
+      "shape": "Dublin",
+      "shapeSlug": "dublin",
+      "shapeZhName": "都柏林斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
       "bowlMaterial": null,
       "bowlMaterialSlug": null,
       "bowlMaterialZhName": null,
-      "stemMaterial": null,
-      "stemMaterialSlug": null,
-      "stemMaterialZhName": null,
-      "filter": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
       "filterSizeMm": null,
       "eligibility": {
-        "shape": false,
-        "finish": false,
+        "shape": true,
+        "finish": true,
         "bowlMaterial": false,
-        "stemMaterial": false,
-        "filter": false
+        "stemMaterial": true,
+        "filter": true
       }
     },
     "condition": {
-      "raw": "新斗",
+      "raw": "全新未使用",
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
     },
     "price": {
       "currency": "USD",
-      "amount": 233.74,
-      "rawText": "$ 233,74",
+      "amount": 181.25,
+      "rawText": "USD 181.25",
       "msrpAmount": null,
       "msrpRawText": null,
-      "siteDisplayAmount": 1706,
+      "siteDisplayAmount": 1323,
       "siteDisplayCurrency": "CNY",
       "siteDisplayReady": true
     },
     "images": {
-      "main": "https://www.danishpipeshop.com/img/Chacom-Maitre-De-Pipier-Sand-The-Danish-Pipe-Shop-img-171147-w500-h154.jpg",
+      "main": "https://dps-media.aperi.io/shopify-originals/0d/0d66e4d43bb5b11fb955cf08686226fb55242f1aa040bcb00dfbd1454db10d50.jpg",
       "gallery": [
-        "https://www.danishpipeshop.com/img/Chacom-Maitre-De-Pipier-Sand-The-Danish-Pipe-Shop-img-171147-w500-h154.jpg",
-        "https://www.danishpipeshop.com/img/Chacom-Maitre-De-Pipier-Sand-The-Danish-Pipe-Shop-img-171148-w500-h154.jpg",
-        "https://www.danishpipeshop.com/img/Chacom-Maitre-De-Pipier-Sand-The-Danish-Pipe-Shop-img-171149-w500-h146.jpg",
-        "https://www.danishpipeshop.com/img/Chacom-Maitre-De-Pipier-Sand-The-Danish-Pipe-Shop-img-171150-w500-h153.jpg",
-        "https://www.danishpipeshop.com/img/Chacom-Maitre-De-Pipier-Sand-The-Danish-Pipe-Shop-img-171151-w500-h228.jpg",
-        "https://www.danishpipeshop.com/img/Chacom-Maitre-De-Pipier-Sand-The-Danish-Pipe-Shop-img-171152-w500-h323.jpg"
+        "https://dps-media.aperi.io/shopify-originals/0d/0d66e4d43bb5b11fb955cf08686226fb55242f1aa040bcb00dfbd1454db10d50.jpg",
+        "https://dps-media.aperi.io/shopify-originals/de/de7b033f2794ff03e17f8aa715514c9820a885680c54d45f1a98ca4162cff260.jpg",
+        "https://dps-media.aperi.io/shopify-originals/c3/c3419e02691f64bd08010625a00894432a2e70d162de978bfff1177c2690129e.jpg",
+        "https://dps-media.aperi.io/shopify-originals/6c/6cd886056b9601b1479e2d97ee73740c46488f8b7c5ad1c4615a0f5e3f74d9b9.jpg",
+        "https://dps-media.aperi.io/shopify-originals/23/23dd5b007267f1d0720416275abdca0a4cbb863545f6d2eef15c8bf06a97e171.jpg",
+        "https://dps-media.aperi.io/shopify-originals/51/519605f7cfa7eaafa79f0ee78283bbfe6562d4cb0effeeca7b9a8a04f0308479.jpg"
       ]
     },
     "measurements": {
@@ -112840,19 +112840,24 @@
         "MDP sand",
         "法国",
         "France",
-        "新斗",
+        "全新未使用",
+        "Dublin",
+        "都柏林斗",
+        "Sandblast",
+        "喷砂",
         "unknown",
+        "Acrylic",
+        "亚克力",
+        "可购买",
         "Chacom",
-        "已售",
-        "medium"
+        "medium",
+        "新斗"
       ]
     },
     "integration": {
       "legacyPipeCompatible": true,
       "legacyMissingFields": [],
       "adapterWarnings": [
-        "shape:null",
-        "finish:null",
         "bowlMaterial:null"
       ]
     },
@@ -112860,11 +112865,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -121663,12 +121668,12 @@
       "canonical": "estate"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -121729,11 +121734,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -161458,12 +161463,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -161524,11 +161529,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -307959,12 +307964,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -308026,11 +308031,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -338814,12 +338819,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -338881,11 +338886,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -391374,6 +391379,130 @@
     }
   },
   {
+    "id": "danish-106361847333904",
+    "source": "danish",
+    "sourceProductId": "106361847333904",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/nanna-ivarsson-ni",
+    "entityType": "offer",
+    "displayName": "Nanna Ivarsson, NI 57-26, Bent Brandy",
+    "displayNameEn": "Nanna Ivarsson, NI 57-26, Bent Brandy",
+    "displayNameZh": null,
+    "rawTitle": "Nanna Ivarsson, NI 57-26, Bent Brandy",
+    "brand": {
+      "rawName": "Nanna Ivarsson",
+      "canonicalName": "Nanna Ivarsson",
+      "slug": "nanna-ivarsson",
+      "zhName": "娜娜·伊瓦松",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Brandy",
+      "shapeSlug": "brandy",
+      "shapeZhName": "白兰地斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": null,
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": false
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "sold",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 10000,
+      "rawText": "USD 10000.00",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 73000,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C230001-7eeb7f5c-2bcb-490c-8946-61adea27a662.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C230001-7eeb7f5c-2bcb-490c-8946-61adea27a662.JPG",
+        "https://dps-media.aperi.io/_C230002-24d01490-d990-4d3a-aa74-ec48d2b04f51.JPG",
+        "https://dps-media.aperi.io/_C230003-0886991e-af53-441f-b233-cab51461655f.JPG",
+        "https://dps-media.aperi.io/_C230004-9e1171f4-1c13-4aa3-b097-f723ddb391cc.JPG",
+        "https://dps-media.aperi.io/_C230005-51eda68c-6e69-4237-bca7-edaeea1ec3bb.JPG",
+        "https://dps-media.aperi.io/_C230006-d4ba21e3-2c3c-4f3e-94c5-3a0cb2c8c2ca.JPG",
+        "https://dps-media.aperi.io/_C230007-5ac98405-89f7-4b19-a293-602fca06eb4a.JPG",
+        "https://dps-media.aperi.io/_C230008-a5ee13af-5a44-476a-995a-c10695ae4d4e.JPG",
+        "https://dps-media.aperi.io/Nanna-bag-_-box-68a02450-c9fe-4f33-9689-ca9594bf9c3d.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 122,
+      "heightMm": 44,
+      "weightGrams": 56,
+      "chamberDepthMm": 37,
+      "chamberDiameterMm": 18.5,
+      "outsideDiameterMm": 51
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Nanna Ivarsson",
+      "title": "Nanna Ivarsson, NI 57-26, Bent Brandy",
+      "keywords": [
+        "NI46",
+        "全新未使用",
+        "Brandy",
+        "白兰地斗",
+        "Smooth",
+        "光面",
+        "Vulcanite",
+        "硫化橡胶",
+        "已售",
+        "Nanna Ivarsson"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
     "id": "danish-107259711148244",
     "source": "danish",
     "sourceProductId": "107259711148244",
@@ -396196,6 +396325,130 @@
     }
   },
   {
+    "id": "danish-151048012185781",
+    "source": "danish",
+    "sourceProductId": "151048012185781",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/nanna-ivarsson-ni-58-26-bent-brandy",
+    "entityType": "offer",
+    "displayName": "Nanna Ivarsson, NI 58-26, Bent Brandy",
+    "displayNameEn": "Nanna Ivarsson, NI 58-26, Bent Brandy",
+    "displayNameZh": null,
+    "rawTitle": "Nanna Ivarsson, NI 58-26, Bent Brandy",
+    "brand": {
+      "rawName": "Nanna Ivarsson",
+      "canonicalName": "Nanna Ivarsson",
+      "slug": "nanna-ivarsson",
+      "zhName": "娜娜·伊瓦松",
+      "country": "Denmark",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Brandy",
+      "shapeSlug": "brandy",
+      "shapeZhName": "白兰地斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": null,
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": false
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "sold",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 9375,
+      "rawText": "USD 9375.00",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 68438,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C230009-a7231647-1035-4e9a-98ab-efc830f666b2.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C230009-a7231647-1035-4e9a-98ab-efc830f666b2.JPG",
+        "https://dps-media.aperi.io/_C230010-7a20ecdb-30d3-468b-ac2c-98efb236a565.JPG",
+        "https://dps-media.aperi.io/_C230011-0135d50c-a460-43a7-83ec-7d5ce925638f.JPG",
+        "https://dps-media.aperi.io/_C230012-fb5ea22d-be1a-4882-b4d3-9258c598158c.JPG",
+        "https://dps-media.aperi.io/_C230013-492f3edf-acd7-4411-b1d8-cc82626db5f4.JPG",
+        "https://dps-media.aperi.io/_C230014-e839d207-339e-4418-930d-2c96fca9fbef.JPG",
+        "https://dps-media.aperi.io/_C230015-de420dc1-b13b-4fc3-8fcb-53e92382ca0c.JPG",
+        "https://dps-media.aperi.io/_C230016-8a8f9fc4-b06d-4657-a526-d55f99b5f9e3.JPG",
+        "https://dps-media.aperi.io/Nanna-bag-_-box-6401c76c-81cc-45e1-98ef-5139833835c9.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 121,
+      "heightMm": 41,
+      "weightGrams": 41,
+      "chamberDepthMm": 31,
+      "chamberDiameterMm": 18.6,
+      "outsideDiameterMm": 44
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Nanna Ivarsson",
+      "title": "Nanna Ivarsson, NI 58-26, Bent Brandy",
+      "keywords": [
+        "NI47",
+        "全新未使用",
+        "Brandy",
+        "白兰地斗",
+        "Smooth",
+        "光面",
+        "Vulcanite",
+        "硫化橡胶",
+        "已售",
+        "Nanna Ivarsson"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": false,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
     "id": "danish-151227999948688",
     "source": "danish",
     "sourceProductId": "151227999948688",
@@ -400817,12 +401070,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -400883,11 +401136,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -413080,12 +413333,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -413147,11 +413400,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
