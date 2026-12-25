@@ -72,12 +72,12 @@
   "detailShardCount": 64,
   "excludedProductCount": 378,
   "fileHashes": {
-    "data/generated/public-products/brands.json": "FCAB707423DD4549E64DF66F99E059F1D5064E94C9D829BC87D7484530A289C3",
-    "data/generated/public-products/catalog.json": "5E47CCB2807812BAE89D69C63768A5A550251E8BF256CA4B0255EAA6974DBABB",
+    "data/generated/public-products/brands.json": "1FF5DEB4943845DDAFFAC46281E1F6B6F0D64BDEEBA9C5EB40BC94E9E1D839FB",
+    "data/generated/public-products/catalog.json": "6667CC0425C1D12D49A9DFFDC87D9ED7C97AB5F61A40B1B5C85E5356AEA502A0",
     "data/generated/public-products/detail-lookup.json": "B5E5B9151287D1E9B042DB4303CA72F76D1CAF0379E026E615C31AA0C166D845",
     "data/generated/public-products/details/00.json": "4B1208981633920D1DAEC117F321C1ED2ABEAFF873B0371AB8858D34D30EE507",
     "data/generated/public-products/details/0a.json": "A01679815D7DBFD7BE508096110D1FE7076FE8081FFE72B58652A2543038FDE4",
-    "data/generated/public-products/details/0b.json": "A45E69B51CFC4F850389E3F9ACB2BA7CAC82769A0685CA2D213998F65AEF5FCB",
+    "data/generated/public-products/details/0b.json": "08987401C59D02BCC9553EBDB239C00A342C12C753B9B68A633C86700D1AFFCE",
     "data/generated/public-products/details/0c.json": "A88AC9FF4EC4FAAE9DFBF26FF4FFA45AB2F7F8FF45906C995C8B24E12DFD69F5",
     "data/generated/public-products/details/0d.json": "BE5800D06B9AAF86EB0DC88B269D9B4D9F4FC9DA2963250D7044316B3F619EF1",
     "data/generated/public-products/details/0e.json": "72CAF23B9CF6E8E9B5BBAEE640D14C1A0771B25D11C7AECB196B1688DFD4A570",
@@ -139,16 +139,16 @@
     "data/generated/public-products/details/37.json": "A65F5F7DA031DC49C18CBEC061B470AC90A5FD591529DF26D6AE220F8983CAF4",
     "data/generated/public-products/details/38.json": "C80DEB1E258EF32C04D19AE3AA1D49E3D07C2B6DFE1025499FC531E3BC2595F5",
     "data/generated/public-products/details/39.json": "8E5C2D2350DCE0DF3AFBB12C4C900E7C06FB2A2DE4911F53A537BFCE3E5AC371",
-    "data/generated/public-products/filters.json": "CDC39E7932D048A62D9B032F8A3384235ED2C90DEB869C2C86114A8DE94D183A"
+    "data/generated/public-products/filters.json": "862DCBAD03D3F8823F8F969732C94722DADD7A14DD22B94AD9869038A40C124B"
   },
   "fileHashScope": "Generated public-products files excluding manifest.json to avoid a self-hash cycle.",
   "fileSizes": {
-    "data/generated/public-products/brands.json": 411547,
-    "data/generated/public-products/catalog.json": 23109692,
+    "data/generated/public-products/brands.json": 411556,
+    "data/generated/public-products/catalog.json": 23109702,
     "data/generated/public-products/detail-lookup.json": 1569386,
     "data/generated/public-products/details/00.json": 772569,
     "data/generated/public-products/details/0a.json": 965121,
-    "data/generated/public-products/details/0b.json": 866427,
+    "data/generated/public-products/details/0b.json": 866437,
     "data/generated/public-products/details/0c.json": 814748,
     "data/generated/public-products/details/0d.json": 958064,
     "data/generated/public-products/details/0e.json": 807349,
@@ -239,18 +239,18 @@
   "inputHashes": {
     "exchangeRates": "0F2D190C732972CC8F68D404FC07B01AD7A938624EF8E24E121B0B9F8B7859F9",
     "smokingpipesPricing": "933EDF8DDABF1F57747E7F7F582CF80540A1B37D1B4DFA8DA6D7148777154A64",
-    "staging": "B6FAF99C238351D151DCA6B275AD5F256F90C0D75D052E866CF3A55A8F78504B"
+    "staging": "E26133EED5B8151DFC34B417D78A3D7AC221C6352CE2408E9FD6E27627CEEA13"
   },
   "inventoryStatusCounts": {
-    "available": 12477,
-    "sold": 5491
+    "available": 12476,
+    "sold": 5492
   },
   "lookupFile": "data/generated/public-products/detail-lookup.json",
   "performance": {
-    "brandsBytes": 411547,
+    "brandsBytes": 411556,
     "budgetBasis": "expected-catalog-count-x-average-record-limit",
     "catalogAverageRecordBytes": 1286.16,
-    "catalogBytes": 23109692,
+    "catalogBytes": 23109702,
     "catalogMaxRecordBytes": 1582,
     "catalogReductionRatio": 0.658937,
     "catalogToStagingRatio": 0.341063,
@@ -356,7 +356,7 @@
       "39": 900123,
       "00": 772569,
       "0a": 965121,
-      "0b": 866427,
+      "0b": 866437,
       "0c": 814748,
       "0d": 958064,
       "0e": 807349,
@@ -389,11 +389,11 @@
       "08": 839896,
       "09": 946229
     },
-    "detailTotalBytes": 56310961,
+    "detailTotalBytes": 56310971,
     "effectiveCatalogMaxBytes": 23358400,
     "filtersBytes": 27861,
     "lookupBytes": 1569386,
-    "stagingBytes": 67757800
+    "stagingBytes": 67757811
   },
   "performanceBudgets": {
     "absoluteCapConfigured": false,
