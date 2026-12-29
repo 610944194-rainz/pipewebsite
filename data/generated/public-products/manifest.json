@@ -70,7 +70,7 @@
   ],
   "detailRecordCount": 17967,
   "detailShardCount": 64,
-  "excludedProductCount": 378,
+  "excludedProductCount": 377,
   "fileHashes": {
     "data/generated/public-products/brands.json": "1CC1EE3CDB9FFABBFF1A617B680C3BD92F140E9BE62A35E68CFA0374F85E1843",
     "data/generated/public-products/catalog.json": "C8E8D359877A08501B91FCD4E7E7CDA1E35EEE8C8CA9C6B285D1818F6F625531",
@@ -239,7 +239,7 @@
   "inputHashes": {
     "exchangeRates": "0F2D190C732972CC8F68D404FC07B01AD7A938624EF8E24E121B0B9F8B7859F9",
     "smokingpipesPricing": "933EDF8DDABF1F57747E7F7F582CF80540A1B37D1B4DFA8DA6D7148777154A64",
-    "staging": "4B2B3DAA22EFCA02F2BF037B7B2BB95A804C3FCC1E06F60232B0D053CFC7C808"
+    "staging": "41B12E5B8792D9BFB1AA90A338B7DAF9341C391B373F7F0FE7D69C0388E41F41"
   },
   "inventoryStatusCounts": {
     "available": 12432,
@@ -252,8 +252,8 @@
     "catalogAverageRecordBytes": 1286.14,
     "catalogBytes": 23108082,
     "catalogMaxRecordBytes": 1582,
-    "catalogReductionRatio": 0.658953,
-    "catalogToStagingRatio": 0.341047,
+    "catalogReductionRatio": 0.658936,
+    "catalogToStagingRatio": 0.341064,
     "detailMaxShardBytes": 993030,
     "detailMaxShardRecordCount": 317,
     "detailMinShardRecordCount": 239,
@@ -393,7 +393,7 @@
     "effectiveCatalogMaxBytes": 23357100,
     "filtersBytes": 27861,
     "lookupBytes": 1569289,
-    "stagingBytes": 67756243
+    "stagingBytes": 67752941
   },
   "performanceBudgets": {
     "absoluteCapConfigured": false,
