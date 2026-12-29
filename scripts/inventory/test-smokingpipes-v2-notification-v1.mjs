@@ -1,7 +1,12 @@
 import assert from "node:assert/strict";
+import { mkdtemp, rm, writeFile } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import path from "node:path";
+import { acquireOwnerTokenLock, releaseOwnerTokenLock } from "./smokingpipes-cycle-store-v2.mjs";
 
 import {
   buildSmokingpipesV2Notification,
+  runSmokingpipesAutoPublishV2,
   smokingpipesV2ExitCode,
 } from "./smokingpipes-auto-publish-v2.mjs";
 
@@ -45,4 +50,33 @@ assert.equal(retryable.title, "Smokingpipes V2｜Bundle/发布待重试");
 assert.match(retryable.body, /失败阶段: publisher/);
 assert.match(retryable.body, /fixture publisher failure/);
 
-console.log("Smokingpipes V2 bundle-ready notification tests passed.");
+const stateRoot = await mkdtemp(path.join(tmpdir(), "sp-notify-"));
+const messages = [];
+const run = (options = {}) => runSmokingpipesAutoPublishV2({
+  stateRoot, skipSync: true, notificationsEnabled: true,
+  notifier: async (message) => {
+    messages.push(message);
+    return { notificationSent: true };
+  },
+  ...options,
+});
+try {
+  const fresh = await acquireOwnerTokenLock({ stateRoot });
+  assert.equal((await run()).status, "already-running");
+  await releaseOwnerTokenLock({ stateRoot, ownerToken: fresh.ownerToken });
+  const stale = await acquireOwnerTokenLock({ stateRoot, now: "2020-01-01T00:00:00Z" });
+  await run({ preflightOnly: true });
+  assert.equal(messages.length, 0);
+  assert.equal((await run()).status, "stale-lock-requires-manual-recovery");
+  assert.equal(messages.length, 1);
+  assert.match(messages[0].body, /锁已过期/);
+  assert.equal((await acquireOwnerTokenLock({ stateRoot })).existing.ownerToken, stale.ownerToken);
+  await releaseOwnerTokenLock({ stateRoot, ownerToken: stale.ownerToken });
+  await writeFile(path.join(stateRoot, "latest.json"), "{invalid");
+  await assert.rejects(run(), /JSON|Unexpected|position/i);
+  assert.equal(messages.length, 2);
+  assert.match(messages[1].body, /runtime-error/);
+} finally {
+  await rm(stateRoot, { recursive: true, force: true });
+}
+console.log("Smokingpipes V2 notification tests passed.");

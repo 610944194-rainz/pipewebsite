@@ -153,6 +153,18 @@ export function buildSmokingpipesV2Notification(result = {}) {
     : 0;
   const duplicateHandling =
     result.duplicateHandling || collection.duplicateHandling || cycle.failure?.duplicateHandling || {};
+  if (status === "stale-lock-requires-manual-recovery" || status === "runtime-error") {
+    return {
+      title: "Smokingpipes V2｜日更异常",
+      body: [
+        `cycleId: ${cycleId}`,
+        `状态: ${status}`,
+        status === "runtime-error"
+          ? "运行异常，请查看服务日志，核对周期状态及运行目录。"
+          : "日更锁已过期，请先核实原进程是否仍在运行，锁已保留。",
+      ].join("\n"),
+    };
+  }
   if (status === "enriching-details") {
     return {
       title: "Smokingpipes V2｜详情续跑",
@@ -367,11 +379,7 @@ export async function runSmokingpipesAutoPublishV2({
   publisher = invokePublisher,
 } = {}) {
   const deadline = createDailyDeadline(timeoutSeconds, nowMs);
-  const lock = await acquireOwnerTokenLock({
-    stateRoot,
-    command: "run-smokingpipes-auto-publish.ps1 V2",
-  });
-  if (!lock.acquired) return { status: lock.status, lock, networkAccessed: false };
+  let lock;
   let notificationAttempted = false;
   const finalize = async (result) => {
     if (
@@ -400,6 +408,14 @@ export async function runSmokingpipesAutoPublishV2({
     }
   };
   try {
+    lock = await acquireOwnerTokenLock({
+      stateRoot,
+      command: "run-smokingpipes-auto-publish.ps1 V2",
+    });
+    if (!lock.acquired) {
+      const blocked = { status: lock.status, lock, networkAccessed: false };
+      return lock.status === "already-running" ? blocked : finalize({ ...blocked, cycleId });
+    }
     const resolvedRuntimeRoot = path.resolve(runtimeRoot);
     const active = await resolveActiveSmokingpipesCycle({ stateRoot, cycleId, now });
     const activeCycleId = active.cycleId;
@@ -699,11 +715,17 @@ export async function runSmokingpipesAutoPublishV2({
         {},
       networkAccessed: collection.networkAccessed,
     });
+  } catch (error) {
+    const alert = await finalize({ status: "runtime-error", cycleId });
+    if (alert.notificationFailed) console.error("Smokingpipes runtime error notification failed");
+    throw error;
   } finally {
-    try {
-      if (!preflightOnly) await cleanupRetention({ stateRoot }).catch(() => {});
-    } finally {
-      await releaseOwnerTokenLock({ stateRoot, ownerToken: lock.ownerToken });
+    if (lock?.acquired) {
+      try {
+        if (!preflightOnly) await cleanupRetention({ stateRoot }).catch(() => {});
+      } finally {
+        await releaseOwnerTokenLock({ stateRoot, ownerToken: lock.ownerToken });
+      }
     }
   }
 }
