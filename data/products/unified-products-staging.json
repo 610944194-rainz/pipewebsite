@@ -21983,12 +21983,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -22050,11 +22050,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -78291,12 +78291,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -78359,11 +78359,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -332488,12 +332488,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -332556,11 +332556,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -333941,12 +333941,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -334006,11 +334006,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -378746,6 +378746,127 @@
     }
   },
   {
+    "id": "danish-1049570778043",
+    "source": "danish",
+    "sourceProductId": "1049570778043",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/dunhill-cumberland-3203-zodiac-2027-506-528",
+    "entityType": "offer",
+    "displayName": "Dunhill, Cumberland 3203, Zodiac 2027, 506/528",
+    "displayNameEn": "Dunhill, Cumberland 3203, Zodiac 2027, 506/528",
+    "displayNameZh": null,
+    "rawTitle": "Dunhill, Cumberland 3203, Zodiac 2027, 506/528",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Cumberland",
+      "stemMaterialSlug": "cumberland",
+      "stemMaterialZhName": "坎伯兰",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 781.25,
+      "rawText": "USD 781.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 5703,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C290018-b28cde4e-dd42-4691-8384-29b48829dd0a.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C290018-b28cde4e-dd42-4691-8384-29b48829dd0a.JPG",
+        "https://dps-media.aperi.io/_C290019-5c9e374e-e240-4a30-a879-bdbf04368eed.JPG",
+        "https://dps-media.aperi.io/_C290020-3b6a072e-f6d8-4d64-b2c8-547f820f34b0.JPG",
+        "https://dps-media.aperi.io/_C290021-6ebed189-8a77-403b-929b-4a5a33a1c7ba.JPG",
+        "https://dps-media.aperi.io/_C290022-f97b2500-a559-4b22-b448-b15c9e3a1c24.JPG",
+        "https://dps-media.aperi.io/_C290023-5ee65f06-44e2-4b45-9733-69be116ecdcd.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 139,
+      "heightMm": 45,
+      "weightGrams": 37,
+      "chamberDepthMm": 37,
+      "chamberDiameterMm": 18.6,
+      "outsideDiameterMm": 33
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Dunhill, Cumberland 3203, Zodiac 2027, 506/528",
+      "keywords": [
+        "dun27-6",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Sandblast",
+        "喷砂",
+        "Briar",
+        "石楠木",
+        "Cumberland",
+        "坎伯兰",
+        "可购买",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-4282395332603",
     "source": "danish",
     "sourceProductId": "4282395332603",
@@ -381390,6 +381511,127 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-30245344862524",
+    "source": "danish",
+    "sourceProductId": "30245344862524",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/dunhill-cumberland-3203-zodiac-2027-81-528",
+    "entityType": "offer",
+    "displayName": "Dunhill, Cumberland 3203, Zodiac 2027, 81/528",
+    "displayNameEn": "Dunhill, Cumberland 3203, Zodiac 2027, 81/528",
+    "displayNameZh": null,
+    "rawTitle": "Dunhill, Cumberland 3203, Zodiac 2027, 81/528",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Cumberland",
+      "stemMaterialSlug": "cumberland",
+      "stemMaterialZhName": "坎伯兰",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 781.25,
+      "rawText": "USD 781.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 5703,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C290029-e676bb34-1f4c-4ecb-a758-b0de989836a1.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C290029-e676bb34-1f4c-4ecb-a758-b0de989836a1.JPG",
+        "https://dps-media.aperi.io/_C290024-f734a640-4cbb-43c5-b46b-0bf6e192a71b.JPG",
+        "https://dps-media.aperi.io/_C290025-56de87f8-5032-4e09-8d00-4fcf35c61db3.JPG",
+        "https://dps-media.aperi.io/_C290026-a4ad199e-d080-4ba7-b698-7f78e1923549.JPG",
+        "https://dps-media.aperi.io/_C290027-22f8f48d-56b9-4c8b-a0c8-632fa9f8d2ba.JPG",
+        "https://dps-media.aperi.io/_C290028-aecb8ea9-6ab0-451b-8ec3-b9045dcb5923.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 136,
+      "heightMm": 43,
+      "weightGrams": 34,
+      "chamberDepthMm": 38,
+      "chamberDiameterMm": 18.6,
+      "outsideDiameterMm": 33
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Dunhill, Cumberland 3203, Zodiac 2027, 81/528",
+      "keywords": [
+        "dun27-7",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Sandblast",
+        "喷砂",
+        "Briar",
+        "石楠木",
+        "Cumberland",
+        "坎伯兰",
+        "可购买",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -387535,6 +387777,127 @@
     }
   },
   {
+    "id": "danish-71048564152718",
+    "source": "danish",
+    "sourceProductId": "71048564152718",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/dunhill-shell-rg-3203-zodiac-2027-57-66",
+    "entityType": "offer",
+    "displayName": "Dunhill, Ring Grain 3203, Zodiac 2027, 57/66",
+    "displayNameEn": "Dunhill, Ring Grain 3203, Zodiac 2027, 57/66",
+    "displayNameZh": null,
+    "rawTitle": "Dunhill, Ring Grain 3203, Zodiac 2027, 57/66",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 812.5,
+      "rawText": "USD 812.50",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 5931,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C290030-c0b08811-9651-418b-a0fa-cd93665f6510.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C290030-c0b08811-9651-418b-a0fa-cd93665f6510.JPG",
+        "https://dps-media.aperi.io/_C290031-686566d3-9315-4ed8-afb2-8f1b35f471e9.JPG",
+        "https://dps-media.aperi.io/_C290032-b8fd711d-e512-4aec-8750-efe0d7e2e382.JPG",
+        "https://dps-media.aperi.io/_C290033-7876b57f-19c0-4cfc-b2e7-fac05d26fe53.JPG",
+        "https://dps-media.aperi.io/_C290034-37cefca5-7a6f-4122-8ecb-f49dc953065d.JPG",
+        "https://dps-media.aperi.io/_C290035-f64d1c02-9184-412f-917d-9bca79eefaa4.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 134,
+      "heightMm": 45,
+      "weightGrams": 33,
+      "chamberDepthMm": 37,
+      "chamberDiameterMm": 18.4,
+      "outsideDiameterMm": 33
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Dunhill, Ring Grain 3203, Zodiac 2027, 57/66",
+      "keywords": [
+        "dun27-8",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Sandblast",
+        "喷砂",
+        "Briar",
+        "石楠木",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-71749253054779",
     "source": "danish",
     "sourceProductId": "71749253054779",
@@ -389936,6 +390299,127 @@
     }
   },
   {
+    "id": "danish-84450381505164",
+    "source": "danish",
+    "sourceProductId": "84450381505164",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/dunhill-cumberland-3203-zodiac-2027-399-528",
+    "entityType": "offer",
+    "displayName": "Dunhill, Cumberland 3203, Zodiac 2027, 399/528",
+    "displayNameEn": "Dunhill, Cumberland 3203, Zodiac 2027, 399/528",
+    "displayNameZh": null,
+    "rawTitle": "Dunhill, Cumberland 3203, Zodiac 2027, 399/528",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Cumberland",
+      "stemMaterialSlug": "cumberland",
+      "stemMaterialZhName": "坎伯兰",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 781.25,
+      "rawText": "USD 781.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 5703,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C290017-83bdd801-1ae1-4287-8d48-8a0d9b281164.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C290017-83bdd801-1ae1-4287-8d48-8a0d9b281164.JPG",
+        "https://dps-media.aperi.io/_C290012-817072da-e9ef-4ca7-b294-70fdc73ff173.JPG",
+        "https://dps-media.aperi.io/_C290013-6bca634f-9930-4b7c-bb4f-fc8ee7d98dfb.JPG",
+        "https://dps-media.aperi.io/_C290014-853d2c07-ea71-46dc-b7f3-2b3e93371b3d.JPG",
+        "https://dps-media.aperi.io/_C290015-eea6ab15-d774-40e8-8f80-bd82c77d41f4.JPG",
+        "https://dps-media.aperi.io/_C290016-9c534c4b-4fbf-4f15-aef1-5069f01be8e9.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 137,
+      "heightMm": 43,
+      "weightGrams": 34,
+      "chamberDepthMm": 36,
+      "chamberDiameterMm": 18.1,
+      "outsideDiameterMm": 33
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Dunhill, Cumberland 3203, Zodiac 2027, 399/528",
+      "keywords": [
+        "dun27-5",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Sandblast",
+        "喷砂",
+        "Briar",
+        "石楠木",
+        "Cumberland",
+        "坎伯兰",
+        "可购买",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-85206186897354",
     "source": "danish",
     "sourceProductId": "85206186897354",
@@ -390160,6 +390644,126 @@
       "adapterWarnings": [
         "bowlMaterial:null"
       ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-89172775875413",
+    "source": "danish",
+    "sourceProductId": "89172775875413",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/dunhill-cumberland-3203-zodiac-2027",
+    "entityType": "offer",
+    "displayName": "Dunhill, Cumberland 3203, Zodiac 2027, 509/528",
+    "displayNameEn": "Dunhill, Cumberland 3203, Zodiac 2027, 509/528",
+    "displayNameZh": null,
+    "rawTitle": "Dunhill, Cumberland 3203, Zodiac 2027, 509/528",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Cumberland",
+      "stemMaterialSlug": "cumberland",
+      "stemMaterialZhName": "坎伯兰",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 781.25,
+      "rawText": "USD 781.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 5703,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C290005-fa3fbf52-fecb-453d-9a7f-1092940095f9.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C290005-fa3fbf52-fecb-453d-9a7f-1092940095f9.JPG",
+        "https://dps-media.aperi.io/_C290001-6903d378-93bd-43b1-bbf1-208e34d5e652.JPG",
+        "https://dps-media.aperi.io/_C290002-4276128f-ac49-4d8a-8d47-3bd19c3c8d69.JPG",
+        "https://dps-media.aperi.io/_C290003-a68b3498-e55e-4e3a-ae5f-06eb9e0850ba.JPG",
+        "https://dps-media.aperi.io/_C290004-fbabebb6-cf46-4bd6-95ab-2295be69b265.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 137,
+      "heightMm": 41,
+      "weightGrams": 30,
+      "chamberDepthMm": 36,
+      "chamberDiameterMm": 17.5,
+      "outsideDiameterMm": 31
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Dunhill, Cumberland 3203, Zodiac 2027, 509/528",
+      "keywords": [
+        "Dun27-3",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Sandblast",
+        "喷砂",
+        "Briar",
+        "石楠木",
+        "Cumberland",
+        "坎伯兰",
+        "可购买",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
     },
     "publication": {
       "status": "eligible",
@@ -391246,6 +391850,127 @@
       "adapterWarnings": [
         "bowlMaterial:null"
       ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-103501435484012",
+    "source": "danish",
+    "sourceProductId": "103501435484012",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/dunhill-cumberland-3203-zodiac-2027-500-528",
+    "entityType": "offer",
+    "displayName": "Dunhill, Cumberland 3203, Zodiac 2027, 500/528",
+    "displayNameEn": "Dunhill, Cumberland 3203, Zodiac 2027, 500/528",
+    "displayNameZh": null,
+    "rawTitle": "Dunhill, Cumberland 3203, Zodiac 2027, 500/528",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Cumberland",
+      "stemMaterialSlug": "cumberland",
+      "stemMaterialZhName": "坎伯兰",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 781.25,
+      "rawText": "USD 781.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 5703,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C290067-a4ddda35-655e-40ae-b14b-df17db768bd4.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C290067-a4ddda35-655e-40ae-b14b-df17db768bd4.JPG",
+        "https://dps-media.aperi.io/_C290068-39c92f5e-afb3-4fb0-bc2e-e3caf5ee2422.JPG",
+        "https://dps-media.aperi.io/_C290069-5cf900c3-b8d4-40cd-ad2f-b7ffc6135d88.JPG",
+        "https://dps-media.aperi.io/_C290070-cf48485d-5a83-469a-bcf4-e7b9ba9201ee.JPG",
+        "https://dps-media.aperi.io/_C290071-5862e9f0-731e-495c-9543-0c9aae723db3.JPG",
+        "https://dps-media.aperi.io/_C290072-40e41f9e-2573-4227-a77e-8767db24f2f9.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 134,
+      "heightMm": 44,
+      "weightGrams": 32,
+      "chamberDepthMm": 36,
+      "chamberDiameterMm": 18.3,
+      "outsideDiameterMm": 33
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Dunhill, Cumberland 3203, Zodiac 2027, 500/528",
+      "keywords": [
+        "dun27-14",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Sandblast",
+        "喷砂",
+        "Briar",
+        "石楠木",
+        "Cumberland",
+        "坎伯兰",
+        "可购买",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
     },
     "publication": {
       "status": "eligible",
@@ -392514,12 +393239,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
     },
     "price": {
       "currency": "USD",
@@ -392584,11 +393309,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -392822,6 +393547,127 @@
       "adapterWarnings": [
         "bowlMaterial:null"
       ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-114516255976600",
+    "source": "danish",
+    "sourceProductId": "114516255976600",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/dunhill-shell-briar-3203-zodiac-2027-81-365",
+    "entityType": "offer",
+    "displayName": "Dunhill, Shell Briar 3203, Zodiac 2027, 81/365",
+    "displayNameEn": "Dunhill, Shell Briar 3203, Zodiac 2027, 81/365",
+    "displayNameZh": null,
+    "rawTitle": "Dunhill, Shell Briar 3203, Zodiac 2027, 81/365",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 749.38,
+      "rawText": "USD 749.38",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 5470,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C290041-3948a58b-8e4b-44c6-929c-0e11c243c608.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C290041-3948a58b-8e4b-44c6-929c-0e11c243c608.JPG",
+        "https://dps-media.aperi.io/_C290036-27d08a7c-c0c6-4e76-b890-0b285d6a84e1.JPG",
+        "https://dps-media.aperi.io/_C290037-4c0c0fcf-d82d-485f-8d7b-8a5b83f1777a.JPG",
+        "https://dps-media.aperi.io/_C290038-83c6cf52-f682-4b66-8c0f-90eee6c6f15d.JPG",
+        "https://dps-media.aperi.io/_C290039-a0a1de01-7497-4c36-96f4-c733e3362ffa.JPG",
+        "https://dps-media.aperi.io/_C290040-8e5a9285-6c59-4156-a1c5-2e2cc2d694a3.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 136,
+      "heightMm": 44,
+      "weightGrams": 30,
+      "chamberDepthMm": 37,
+      "chamberDiameterMm": 18.8,
+      "outsideDiameterMm": 31
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Dunhill, Shell Briar 3203, Zodiac 2027, 81/365",
+      "keywords": [
+        "dun27-9",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Sandblast",
+        "喷砂",
+        "Briar",
+        "石楠木",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
     },
     "publication": {
       "status": "eligible",
@@ -397516,6 +398362,249 @@
       "adapterWarnings": [
         "bowlMaterial:null"
       ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-159907770815438",
+    "source": "danish",
+    "sourceProductId": "159907770815438",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/dunhill-shell-briar-3203-zodiac-2027-221-365",
+    "entityType": "offer",
+    "displayName": "Dunhill, Shell Briar 3203, Zodiac 2027, 221/365",
+    "displayNameEn": "Dunhill, Shell Briar 3203, Zodiac 2027, 221/365",
+    "displayNameZh": null,
+    "rawTitle": "Dunhill, Shell Briar 3203, Zodiac 2027, 221/365",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 749.38,
+      "rawText": "USD 749.38",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 5470,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C290054-5d2b45d7-2953-4261-a701-e2ca529c0aa3.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C290054-5d2b45d7-2953-4261-a701-e2ca529c0aa3.JPG",
+        "https://dps-media.aperi.io/_C290048-0bf5d63f-d29b-4ba1-aba4-17dcad487dd6.JPG",
+        "https://dps-media.aperi.io/_C290049-4f76b3c4-308d-4388-a6e9-f6d9602274ad.JPG",
+        "https://dps-media.aperi.io/_C290050-fc88a17a-2aeb-49e8-b3ad-7fd8899f2631.JPG",
+        "https://dps-media.aperi.io/_C290051-269beb53-57e9-4e60-b825-5486006aef40.JPG",
+        "https://dps-media.aperi.io/_C290052-b0eb0c18-57b9-4128-82c8-8ff3f30c395e.JPG",
+        "https://dps-media.aperi.io/_C290053-3b978863-b493-4f3c-a8cf-e49047cfb680.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 137,
+      "heightMm": 45,
+      "weightGrams": 36,
+      "chamberDepthMm": 37,
+      "chamberDiameterMm": 18.5,
+      "outsideDiameterMm": 33
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Dunhill, Shell Briar 3203, Zodiac 2027, 221/365",
+      "keywords": [
+        "dun27-11",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Sandblast",
+        "喷砂",
+        "Briar",
+        "石楠木",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-160726055351089",
+    "source": "danish",
+    "sourceProductId": "160726055351089",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/dunhill-cumberland-3203-zodiac-2027-502-528",
+    "entityType": "offer",
+    "displayName": "Dunhill, Cumberland 3203, Zodiac 2027, 502/528",
+    "displayNameEn": "Dunhill, Cumberland 3203, Zodiac 2027, 502/528",
+    "displayNameZh": null,
+    "rawTitle": "Dunhill, Cumberland 3203, Zodiac 2027, 502/528",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Cumberland",
+      "stemMaterialSlug": "cumberland",
+      "stemMaterialZhName": "坎伯兰",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 781.25,
+      "rawText": "USD 781.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 5703,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C290006-21a9414b-f37d-481e-93a2-14043ecdfec5.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C290006-21a9414b-f37d-481e-93a2-14043ecdfec5.JPG",
+        "https://dps-media.aperi.io/_C290007-a0c46b17-6fde-4847-bba5-1121791fdc5b.JPG",
+        "https://dps-media.aperi.io/_C290008-6c2d6c75-73b6-473b-ae20-b6a26734185d.JPG",
+        "https://dps-media.aperi.io/_C290009-a3558316-3f4b-4c7b-b785-1884bcec2021.JPG",
+        "https://dps-media.aperi.io/_C290010-6c614941-b4f4-44e4-a6ad-f263ad2d517c.JPG",
+        "https://dps-media.aperi.io/_C290011-f76e5393-8142-49ba-bfff-c846cdc61695.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 137,
+      "heightMm": 44,
+      "weightGrams": 30,
+      "chamberDepthMm": 37,
+      "chamberDiameterMm": 18.7,
+      "outsideDiameterMm": 33
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Dunhill, Cumberland 3203, Zodiac 2027, 502/528",
+      "keywords": [
+        "dun27-4",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Sandblast",
+        "喷砂",
+        "Briar",
+        "石楠木",
+        "Cumberland",
+        "坎伯兰",
+        "可购买",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
     },
     "publication": {
       "status": "eligible",
@@ -402822,6 +403911,127 @@
     }
   },
   {
+    "id": "danish-197210419060646",
+    "source": "danish",
+    "sourceProductId": "197210419060646",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/dunhill-cumberland-3203-zodiac-2027-505-528",
+    "entityType": "offer",
+    "displayName": "Dunhill, Cumberland 3203, Zodiac 2027, 505/528",
+    "displayNameEn": "Dunhill, Cumberland 3203, Zodiac 2027, 505/528",
+    "displayNameZh": null,
+    "rawTitle": "Dunhill, Cumberland 3203, Zodiac 2027, 505/528",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Cumberland",
+      "stemMaterialSlug": "cumberland",
+      "stemMaterialZhName": "坎伯兰",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 781.25,
+      "rawText": "USD 781.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 5703,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C290066-b1a0ed11-f01c-4fe8-ac73-6e411e1efb75.jpg",
+      "gallery": [
+        "https://dps-media.aperi.io/_C290066-b1a0ed11-f01c-4fe8-ac73-6e411e1efb75.jpg",
+        "https://dps-media.aperi.io/_C290061-ea435361-ffcf-4282-a738-b3814d7b9797.jpg",
+        "https://dps-media.aperi.io/_C290062-4a9d2c49-af5d-4653-ac97-64c099085f83.JPG",
+        "https://dps-media.aperi.io/_C290063-7f5e47f9-5f36-4f47-b329-8eea62eba167.JPG",
+        "https://dps-media.aperi.io/_C290064-30ac42c8-38dd-4fdd-b362-4a6ef6542750.JPG",
+        "https://dps-media.aperi.io/_C290065-3a2c9e6d-95dd-4d04-9757-cad4692f41f9.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 138,
+      "heightMm": 44,
+      "weightGrams": 37,
+      "chamberDepthMm": 37,
+      "chamberDiameterMm": 18.8,
+      "outsideDiameterMm": 34
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Dunhill, Cumberland 3203, Zodiac 2027, 505/528",
+      "keywords": [
+        "dun27-13",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Sandblast",
+        "喷砂",
+        "Briar",
+        "石楠木",
+        "Cumberland",
+        "坎伯兰",
+        "可购买",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-197383271259393",
     "source": "danish",
     "sourceProductId": "197383271259393",
@@ -407911,12 +409121,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
     },
     "price": {
       "currency": "USD",
@@ -407981,11 +409191,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -410155,6 +411365,127 @@
     }
   },
   {
+    "id": "danish-254026086324931",
+    "source": "danish",
+    "sourceProductId": "254026086324931",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/dunhill-shell-briar-3203-zodiac-2027-267-365",
+    "entityType": "offer",
+    "displayName": "Dunhill, Shell Briar 3203, Zodiac 2027, 267/365",
+    "displayNameEn": "Dunhill, Shell Briar 3203, Zodiac 2027, 267/365",
+    "displayNameZh": null,
+    "rawTitle": "Dunhill, Shell Briar 3203, Zodiac 2027, 267/365",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 749.38,
+      "rawText": "USD 749.38",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 5470,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C290055-0bf915e6-de7f-44f7-b593-85294433d775.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C290055-0bf915e6-de7f-44f7-b593-85294433d775.JPG",
+        "https://dps-media.aperi.io/_C290056-b7526b08-a26d-48dc-bd76-964fd675b65d.JPG",
+        "https://dps-media.aperi.io/_C290057-a62dca24-7c3b-4d58-a581-01b77c678489.JPG",
+        "https://dps-media.aperi.io/_C290058-ffcc71ac-df2f-4c54-a85e-cac75426fb97.JPG",
+        "https://dps-media.aperi.io/_C290059-b5a98fc0-b6bc-4e08-9e8d-19472a94c961.JPG",
+        "https://dps-media.aperi.io/_C290060-60cfb48b-7a8e-4360-a2d0-1086a364383e.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 137,
+      "heightMm": 44,
+      "weightGrams": 32,
+      "chamberDepthMm": 39,
+      "chamberDiameterMm": 18.2,
+      "outsideDiameterMm": 33
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Dunhill, Shell Briar 3203, Zodiac 2027, 267/365",
+      "keywords": [
+        "dun27-12",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Sandblast",
+        "喷砂",
+        "Briar",
+        "石楠木",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-255716470271653",
     "source": "danish",
     "sourceProductId": "255716470271653",
@@ -410998,6 +412329,127 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-261922595090668",
+    "source": "danish",
+    "sourceProductId": "261922595090668",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/dunhill-shell-briar-3203-zodiac-2027-32-365",
+    "entityType": "offer",
+    "displayName": "Dunhill, Shell Briar 3203, Zodiac 2027, 32/365",
+    "displayNameEn": "Dunhill, Shell Briar 3203, Zodiac 2027, 32/365",
+    "displayNameZh": null,
+    "rawTitle": "Dunhill, Shell Briar 3203, Zodiac 2027, 32/365",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Vulcanite",
+      "stemMaterialSlug": "vulcanite",
+      "stemMaterialZhName": "硫化橡胶",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 749.38,
+      "rawText": "USD 749.38",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 5470,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C290042-58fd9ed7-7c9a-47e1-8ca1-c1e4fff240fc.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C290042-58fd9ed7-7c9a-47e1-8ca1-c1e4fff240fc.JPG",
+        "https://dps-media.aperi.io/_C290043-6540925c-d76d-4d36-b939-f61ba8463449.JPG",
+        "https://dps-media.aperi.io/_C290044-ee71eb31-5065-4495-abb3-8d9f964133ac.JPG",
+        "https://dps-media.aperi.io/_C290045-abbc9c25-0aba-4a62-a2ef-46c4b67c984e.JPG",
+        "https://dps-media.aperi.io/_C290046-8fae7fd6-5722-476a-8142-5134e468e899.JPG",
+        "https://dps-media.aperi.io/_C290047-40ffd279-aab1-481a-837c-c6df4ad2a8e6.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 135,
+      "heightMm": 45,
+      "weightGrams": 34,
+      "chamberDepthMm": 39,
+      "chamberDiameterMm": 18.5,
+      "outsideDiameterMm": 33
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Dunhill, Shell Briar 3203, Zodiac 2027, 32/365",
+      "keywords": [
+        "dun27-10",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Sandblast",
+        "喷砂",
+        "Briar",
+        "石楠木",
+        "Vulcanite",
+        "硫化橡胶",
+        "可购买",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
     }
   },
   {
