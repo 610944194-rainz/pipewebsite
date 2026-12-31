@@ -2240841,113 +2240841,6 @@
     }
   },
   {
-    "id": "gqtobaccos-13703",
-    "source": "gqtobaccos",
-    "sourceProductId": "13703",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/falcon-bowls-dover-hunter/",
-    "entityType": "excluded-brand",
-    "displayName": "Falcon Bowls - Dover (Hunter)",
-    "displayNameEn": "Falcon Bowls - Dover (Hunter)",
-    "displayNameZh": null,
-    "rawTitle": "Falcon Bowls - Dover (Hunter)",
-    "brand": {
-      "rawName": "Falcon Pipes",
-      "canonicalName": "Falcon Pipes",
-      "slug": null,
-      "zhName": null,
-      "country": null,
-      "reviewStatus": "confirmed",
-      "indexEligible": false
-    },
-    "classification": {
-      "shape": null,
-      "shapeSlug": null,
-      "shapeZhName": null,
-      "finish": null,
-      "finishSlug": null,
-      "finishZhName": null,
-      "bowlMaterial": null,
-      "bowlMaterialSlug": null,
-      "bowlMaterialZhName": null,
-      "stemMaterial": null,
-      "stemMaterialSlug": null,
-      "stemMaterialZhName": null,
-      "filter": null,
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": false,
-        "finish": false,
-        "bowlMaterial": false,
-        "stemMaterial": false,
-        "filter": false
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": false,
-      "publicIndexEligible": false,
-      "publiclySellable": false,
-      "reason": "Falcon is globally excluded before the detail queue."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 27.99,
-      "rawText": "GBP 27.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/13703/66596/_MG_4748__12404__70799__16030.1728566790.JPG?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/13703/66596/_MG_4748__12404__70799__16030.1728566790.JPG?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": null,
-      "heightMm": null,
-      "weightGrams": null,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": null,
-      "outsideDiameterMm": null
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "Falcon Pipes",
-      "title": "Falcon Bowls - Dover (Hunter)",
-      "keywords": []
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": [
-        "brand:not-index-eligible"
-      ]
-    },
-    "publication": {
-      "status": "excluded",
-      "listingEligible": false,
-      "publicIndexEligible": false,
-      "publiclySellable": false,
-      "brandIndexEligible": false,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Falcon is globally excluded before the detail queue."
-    }
-  },
-  {
     "id": "gqtobaccos-13723",
     "source": "gqtobaccos",
     "sourceProductId": "13723",
@@ -2253998,119 +2253891,6 @@
     }
   },
   {
-    "id": "gqtobaccos-22903",
-    "source": "gqtobaccos",
-    "sourceProductId": "22903",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/peterson-terracotta-spigot-701-high-grade-fishtail-pipe/",
-    "entityType": "offer",
-    "displayName": "Peterson - Terracotta Spigot 701 - High Grade Fishtail Pipe",
-    "displayNameEn": "Peterson - Terracotta Spigot 701 - High Grade Fishtail Pipe",
-    "displayNameZh": null,
-    "rawTitle": "Peterson - Terracotta Spigot 701 - High Grade Fishtail Pipe",
-    "brand": {
-      "rawName": "Peterson Pipes",
-      "canonicalName": "Peterson Pipes",
-      "slug": "peterson-pipes",
-      "zhName": null,
-      "country": null,
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": null,
-      "shapeSlug": null,
-      "shapeZhName": null,
-      "finish": "Smooth",
-      "finishSlug": "smooth",
-      "finishZhName": "光面",
-      "bowlMaterial": "Briar",
-      "bowlMaterialSlug": "briar",
-      "bowlMaterialZhName": "石楠木",
-      "stemMaterial": "P-lip",
-      "stemMaterialSlug": "p-lip",
-      "stemMaterialZhName": null,
-      "filter": "None",
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": false,
-        "finish": true,
-        "bowlMaterial": true,
-        "stemMaterial": true,
-        "filter": true
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 174.99,
-      "rawText": "GBP 174.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/22903/86384/agrhrer__92532__62487__76677.1728569772.jpg?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/22903/86384/agrhrer__92532__62487__76677.1728569772.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/22903/86384/agrhrer__92532__62487__76677.1728569772.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/22903/86385/wkjaeg__86129__41807__90748.1728569772.jpg?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 130,
-      "heightMm": 45,
-      "weightGrams": 28,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": 18,
-      "outsideDiameterMm": 30
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "Peterson Pipes",
-      "title": "Peterson - Terracotta Spigot 701 - High Grade Fishtail Pipe",
-      "keywords": [
-        "Pipe Details Pipe Material : Briar Finish : Smooth Colour :Natural Mouthpiece : P-lip Filter : None DIMENSIONS Pipe Length : 130 mm Bowl Height : 45 mm Pipe Width : 30 mm Chamber Width : 18 mm Pipe Weight : 28 grams",
-        "Briar",
-        "Smooth",
-        "P-lip",
-        "None"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
     "id": "gqtobaccos-22906",
     "source": "gqtobaccos",
     "sourceProductId": "22906",
@@ -2260202,114 +2259982,6 @@
     }
   },
   {
-    "id": "gqtobaccos-25810",
-    "source": "gqtobaccos",
-    "sourceProductId": "25810",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/peterson-pipe-of-the-year-2026-rusticated-p-lip/",
-    "entityType": "offer",
-    "displayName": "Peterson - Pipe of the Year 2026 - Rusticated - P Lip",
-    "displayNameEn": "Peterson - Pipe of the Year 2026 - Rusticated - P Lip",
-    "displayNameZh": null,
-    "rawTitle": "Peterson - Pipe of the Year 2026 - Rusticated - P Lip",
-    "brand": {
-      "rawName": "Peterson Pipes",
-      "canonicalName": "Peterson Pipes",
-      "slug": "peterson-pipes",
-      "zhName": null,
-      "country": null,
-      "reviewStatus": "confirmed",
-      "indexEligible": true
-    },
-    "classification": {
-      "shape": null,
-      "shapeSlug": null,
-      "shapeZhName": null,
-      "finish": null,
-      "finishSlug": null,
-      "finishZhName": null,
-      "bowlMaterial": null,
-      "bowlMaterialSlug": null,
-      "bowlMaterialZhName": null,
-      "stemMaterial": null,
-      "stemMaterialSlug": null,
-      "stemMaterialZhName": null,
-      "filter": null,
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": false,
-        "finish": false,
-        "bowlMaterial": false,
-        "stemMaterial": false,
-        "filter": false
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 126.99,
-      "rawText": "GBP 126.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25810/91380/epfhighrg__36997.1791900376.jpg?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25810/91380/epfhighrg__36997.1791900376.jpg?c=2",
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/1280x1280/products/25810/91380/epfhighrg__36997.1791900376.jpg?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": 146,
-      "heightMm": 40,
-      "weightGrams": 65,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": 19,
-      "outsideDiameterMm": 45
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "Peterson Pipes",
-      "title": "Peterson - Pipe of the Year 2026 - Rusticated - P Lip",
-      "keywords": [
-        "Peterson&rsquo;s Pipe of the Year for 2026 commemorates 30 years of the marque&rsquo;s most anticipated annual series with a 493 Squat &ldquo;Cad&rdquo; Bulldog, inspired by one of Peterson&rsquo;s oldest and most distinctive shapes, appearing in catalogues as early as 1896. The Pipe of the Year is a celebration of the Irish marque&rsquo;s legacy and pipe-making prowess, and this edition features a broad, low-slung, horizontal bowl, its breadth and stoutness reflecting Peterson&rsquo;s characteristically muscular shaping aesthetic. Each piece is fitted with a patented P-Lip mouthpiece and a bright silver accent, honouring the Irish firm&rsquo;s celebrated engineering and silverwork. Individually serialised and limited to 1,100 pieces globally, the Pipe of the Year is dressed in various finishes and is available now in limited quantities. Dimensions Pipe Length : 146mm Bowl Height : 40 mm Pipe Width : 45mm Chamber Width : 19 mm Pipe Weight : 65 grams"
-      ]
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": []
-    },
-    "publication": {
-      "status": "eligible",
-      "listingEligible": true,
-      "publicIndexEligible": true,
-      "publiclySellable": false,
-      "brandIndexEligible": true,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
     "id": "gqtobaccos-25812",
     "source": "gqtobaccos",
     "sourceProductId": "25812",
@@ -2260469,11 +2260141,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2260527,7 +2260199,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2260805,11 +2260477,11 @@
       "canonical": "unknown"
     },
     "inventory": {
-      "status": "available",
-      "confidence": "complete-current-list",
+      "status": "sold",
+      "confidence": "complete-current-list-disappearance",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
     },
     "price": {
@@ -2260863,7 +2260535,7 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
@@ -2262214,113 +2261886,6 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Current complete GQ pipes list contains an eligible pipe offer."
-    }
-  },
-  {
-    "id": "gqtobaccos-25996",
-    "source": "gqtobaccos",
-    "sourceProductId": "25996",
-    "sourceUrl": "https://www.gqtobaccos.com/pipes/star-meerschaum-falcon-bowl-teardrop-carved-rounded-shoulder-smb-2612-01/",
-    "entityType": "component",
-    "displayName": "Star - Meerschaum Falcon Bowl - Teardrop Carved - Rounded Shoulder (SMB-2612-01)",
-    "displayNameEn": "Star - Meerschaum Falcon Bowl - Teardrop Carved - Rounded Shoulder (SMB-2612-01)",
-    "displayNameZh": null,
-    "rawTitle": "Star - Meerschaum Falcon Bowl - Teardrop Carved - Rounded Shoulder (SMB-2612-01)",
-    "brand": {
-      "rawName": "Meerschaum",
-      "canonicalName": "Unknown Meerschaum",
-      "slug": null,
-      "zhName": "无品牌海泡石",
-      "country": null,
-      "reviewStatus": "confirmed",
-      "indexEligible": false
-    },
-    "classification": {
-      "shape": null,
-      "shapeSlug": null,
-      "shapeZhName": null,
-      "finish": null,
-      "finishSlug": null,
-      "finishZhName": null,
-      "bowlMaterial": null,
-      "bowlMaterialSlug": null,
-      "bowlMaterialZhName": null,
-      "stemMaterial": null,
-      "stemMaterialSlug": null,
-      "stemMaterialZhName": null,
-      "filter": null,
-      "filterSizeMm": null,
-      "eligibility": {
-        "shape": false,
-        "finish": false,
-        "bowlMaterial": false,
-        "stemMaterial": false,
-        "filter": false
-      }
-    },
-    "condition": {
-      "raw": null,
-      "canonical": "unknown"
-    },
-    "inventory": {
-      "status": "sold",
-      "confidence": "complete-current-list-disappearance",
-      "listingEligible": false,
-      "publicIndexEligible": false,
-      "publiclySellable": false,
-      "reason": "Explicit pipe component is excluded before the detail queue."
-    },
-    "price": {
-      "currency": "GBP",
-      "amount": 44.99,
-      "rawText": "GBP 44.99",
-      "msrpAmount": null,
-      "msrpRawText": null,
-      "internationalShippingAmount": 20,
-      "internationalShippingCurrency": "GBP",
-      "siteDisplayAmount": null,
-      "siteDisplayCurrency": null,
-      "siteDisplayReady": false
-    },
-    "images": {
-      "main": "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25996/91733/SMB-2612-01__30895.1797949660.png?c=2",
-      "gallery": [
-        "https://cdn11.bigcommerce.com/s-6ihhxuk/images/stencil/500x659/products/25996/91733/SMB-2612-01__30895.1797949660.png?c=2"
-      ]
-    },
-    "measurements": {
-      "lengthMm": null,
-      "heightMm": null,
-      "weightGrams": null,
-      "chamberDepthMm": null,
-      "chamberDiameterMm": null,
-      "outsideDiameterMm": null
-    },
-    "model": {
-      "canonicalModelKey": null,
-      "confidence": null
-    },
-    "search": {
-      "brand": "Unknown Meerschaum",
-      "title": "Star - Meerschaum Falcon Bowl - Teardrop Carved - Rounded Shoulder (SMB-2612-01)",
-      "keywords": []
-    },
-    "integration": {
-      "legacyPipeCompatible": false,
-      "legacyMissingFields": [],
-      "adapterWarnings": [
-        "brand:not-index-eligible"
-      ]
-    },
-    "publication": {
-      "status": "excluded",
-      "listingEligible": false,
-      "publicIndexEligible": false,
-      "publiclySellable": false,
-      "brandIndexEligible": false,
-      "filterEligible": true,
-      "countsTowardAnomalyRate": false,
-      "reason": "Explicit pipe component is excluded before the detail queue."
     }
   },
   {
