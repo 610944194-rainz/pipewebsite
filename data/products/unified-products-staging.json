@@ -20982,7 +20982,7 @@
     "id": "danish-9633",
     "source": "danish",
     "sourceProductId": "9633",
-    "sourceUrl": "https://www.danishpipeshop.com/d/-zh/Chacom-Starter-Set-Bent-Brandy-bag-etc-i9633.html",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/chacom-starter-set-bent-brandy-bag-etc-i9633",
     "entityType": "offer",
     "displayName": "查科姆 Starter Set bag etc. 弯式白兰地斗",
     "displayNameEn": "Chacom, Starter Set, Bent Brandy, bag etc.",
@@ -21000,64 +21000,64 @@
     "classification": {
       "shape": "Brandy",
       "shapeSlug": "brandy",
-      "shapeZhName": "弯式白兰地斗",
-      "finish": null,
-      "finishSlug": null,
-      "finishZhName": null,
+      "shapeZhName": "白兰地斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
       "bowlMaterial": null,
       "bowlMaterialSlug": null,
       "bowlMaterialZhName": null,
-      "stemMaterial": null,
-      "stemMaterialSlug": null,
-      "stemMaterialZhName": null,
-      "filter": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
       "filterSizeMm": null,
       "eligibility": {
         "shape": true,
-        "finish": false,
+        "finish": true,
         "bowlMaterial": false,
-        "stemMaterial": false,
-        "filter": false
+        "stemMaterial": true,
+        "filter": true
       }
     },
     "condition": {
-      "raw": "新斗",
-      "canonical": "new"
+      "raw": "状态待确认",
+      "canonical": "unknown"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
     },
     "price": {
       "currency": "USD",
-      "amount": 112.03,
-      "rawText": "$ 112,03",
+      "amount": 93.75,
+      "rawText": "USD 93.75",
       "msrpAmount": null,
       "msrpRawText": null,
-      "siteDisplayAmount": 818,
+      "siteDisplayAmount": 684,
       "siteDisplayCurrency": "CNY",
       "siteDisplayReady": true
     },
     "images": {
-      "main": "https://www.danishpipeshop.com/img/Chacom-Starter-Set-Bent-Brandy-bag-etc-The-Danish-Pipe-Shop-img-48993-w500-h298.jpg",
+      "main": "https://dps-media.aperi.io/_C300031-ee6465f2-c13e-4486-86f1-97f89f6f4ab0.JPG",
       "gallery": [
-        "https://www.danishpipeshop.com/img/Chacom-Starter-Set-Bent-Brandy-bag-etc-The-Danish-Pipe-Shop-img-48993-w500-h298.jpg",
-        "https://www.danishpipeshop.com/img/Chacom-Starter-Set-Bent-Brandy-bag-etc-The-Danish-Pipe-Shop-img-48994-w500-h276.jpg",
-        "https://www.danishpipeshop.com/img/Chacom-Starter-Set-Bent-Brandy-bag-etc-The-Danish-Pipe-Shop-img-48995-w500-h337.jpg",
-        "https://www.danishpipeshop.com/img/Chacom-Starter-Set-Bent-Brandy-bag-etc-The-Danish-Pipe-Shop-img-48992-w500-h268.jpg"
+        "https://dps-media.aperi.io/_C300031-ee6465f2-c13e-4486-86f1-97f89f6f4ab0.JPG",
+        "https://dps-media.aperi.io/_C300032-51baefdb-2e64-4d60-809d-f276f9cb94f1.JPG",
+        "https://dps-media.aperi.io/_C300033-06b45742-4f42-45e2-be07-21e0c0a4af5e.JPG",
+        "https://dps-media.aperi.io/_C300034-36c03f23-87f7-4d4a-97e7-67e927debaf9.JPG"
       ]
     },
     "measurements": {
-      "lengthMm": 138,
-      "heightMm": 54,
-      "weightGrams": 55,
-      "chamberDepthMm": 45,
-      "chamberDiameterMm": 19,
-      "outsideDiameterMm": 39
+      "lengthMm": 128,
+      "heightMm": 43,
+      "weightGrams": 52,
+      "chamberDepthMm": 38,
+      "chamberDiameterMm": 18.5,
+      "outsideDiameterMm": 41
     },
     "model": {
       "canonicalModelKey": null,
@@ -21071,20 +21071,25 @@
         "Chacom, Trousse, Bent Brandy Set",
         "法国",
         "France",
-        "新斗",
-        "brandy",
-        "弯式白兰地斗",
+        "状态待确认",
+        "Brandy",
+        "白兰地斗",
+        "Smooth",
+        "光面",
         "unknown",
-        "已售",
+        "Acrylic",
+        "亚克力",
+        "可购买",
         "Chacom",
-        "medium"
+        "弯式白兰地斗",
+        "medium",
+        "新斗"
       ]
     },
     "integration": {
       "legacyPipeCompatible": true,
       "legacyMissingFields": [],
       "adapterWarnings": [
-        "finish:null",
         "bowlMaterial:null"
       ]
     },
@@ -21092,11 +21097,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -127107,12 +127112,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -127175,11 +127180,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -188914,12 +188919,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -188981,11 +188986,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -191320,12 +191325,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -191386,11 +191391,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -334670,11 +334675,11 @@
     },
     "price": {
       "currency": "USD",
-      "amount": 187.5,
-      "rawText": "USD 187.50",
+      "amount": 125,
+      "rawText": "USD 125.00",
       "msrpAmount": null,
       "msrpRawText": null,
-      "siteDisplayAmount": 1369,
+      "siteDisplayAmount": 913,
       "siteDisplayCurrency": "CNY",
       "siteDisplayReady": true
     },
@@ -350541,11 +350546,11 @@
     },
     "price": {
       "currency": "USD",
-      "amount": 3750,
-      "rawText": "USD 3750.00",
+      "amount": 3125,
+      "rawText": "USD 3125.00",
       "msrpAmount": null,
       "msrpRawText": null,
-      "siteDisplayAmount": 27375,
+      "siteDisplayAmount": 22813,
       "siteDisplayCurrency": "CNY",
       "siteDisplayReady": true
     },
@@ -375810,12 +375815,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -375874,11 +375879,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -379471,6 +379476,125 @@
     }
   },
   {
+    "id": "danish-9862754354308",
+    "source": "danish",
+    "sourceProductId": "9862754354308",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/chacom-christmas-pipe-2026-bent-tomato",
+    "entityType": "offer",
+    "displayName": "Chacom, Christmas Pipe 2026, Bent Tomato",
+    "displayNameEn": "Chacom, Christmas Pipe 2026, Bent Tomato",
+    "displayNameZh": null,
+    "rawTitle": "Chacom, Christmas Pipe 2026, Bent Tomato",
+    "brand": {
+      "rawName": "Chacom",
+      "canonicalName": "Chacom",
+      "slug": "chacom",
+      "zhName": "查科姆",
+      "country": "France",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Tomato",
+      "shapeSlug": "tomato",
+      "shapeZhName": "番茄斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "9mm",
+      "filterSizeMm": 9,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 143.75,
+      "rawText": "USD 143.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1049,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C300015-5c5e2106-105b-44d5-bdda-74d8fd11ca17.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C300015-5c5e2106-105b-44d5-bdda-74d8fd11ca17.JPG",
+        "https://dps-media.aperi.io/_C300016-3c2d8881-4f2d-4bbb-8122-76b6580322ad.JPG",
+        "https://dps-media.aperi.io/_C300017-d26642a5-ae07-4649-ac0c-3f011fcb561d.JPG",
+        "https://dps-media.aperi.io/_C300018-8fc628e1-e5be-4c35-92fb-396cbc7d673d.JPG",
+        "https://dps-media.aperi.io/_C300019-84e33d08-0d41-4624-9893-e7b76b74ddd0.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 140,
+      "heightMm": 40,
+      "weightGrams": 56,
+      "chamberDepthMm": 32,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 47
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Chacom",
+      "title": "Chacom, Christmas Pipe 2026, Bent Tomato",
+      "keywords": [
+        "全新未使用",
+        "Tomato",
+        "番茄斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Chacom"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-9977661459543",
     "source": "danish",
     "sourceProductId": "9977661459543",
@@ -380310,6 +380434,130 @@
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
       "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+    }
+  },
+  {
+    "id": "danish-16473174772575",
+    "source": "danish",
+    "sourceProductId": "16473174772575",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/dunhill-christmas-2026-bent-rhodesian-115-300",
+    "entityType": "offer",
+    "displayName": "Dunhill, Christmas 2026, Bent Rhodesian, 114/300",
+    "displayNameEn": "Dunhill, Christmas 2026, Bent Rhodesian, 114/300",
+    "displayNameZh": null,
+    "rawTitle": "Dunhill, Christmas 2026, Bent Rhodesian, 114/300",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Rhodesian",
+      "shapeSlug": "rhodesian",
+      "shapeZhName": "牛头斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Cumberland",
+      "stemMaterialSlug": "cumberland",
+      "stemMaterialZhName": "坎伯兰",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 3124.38,
+      "rawText": "USD 3124.38",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 22808,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C300008-88d190f0-a840-463b-8fa4-8a8d17dbbcc3.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C300008-88d190f0-a840-463b-8fa4-8a8d17dbbcc3.JPG",
+        "https://dps-media.aperi.io/_C300009-8d7a13ab-f9cb-4012-a1e2-91af73409589.JPG",
+        "https://dps-media.aperi.io/_C300010-1829e073-36ae-4ce0-abd8-5053a2e6bf61.JPG",
+        "https://dps-media.aperi.io/_C300011-f1510563-0054-476b-87ba-6dd03f979665.JPG",
+        "https://dps-media.aperi.io/_C300012-3dcdb381-3f27-4265-adf9-1e140a221e1a.JPG",
+        "https://dps-media.aperi.io/_C300013-8b31ed75-f2f8-4c1a-9fc5-359dcdb28836.JPG",
+        "https://dps-media.aperi.io/_C300014-99e2b9a2-deb9-4ac6-a344-1cbb72c8b49d.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 134,
+      "heightMm": 42,
+      "weightGrams": 53,
+      "chamberDepthMm": 31,
+      "chamberDiameterMm": 19.2,
+      "outsideDiameterMm": 45
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Dunhill, Christmas 2026, Bent Rhodesian, 114/300",
+      "keywords": [
+        "dun27-2",
+        "全新未使用",
+        "Rhodesian",
+        "牛头斗",
+        "Smooth",
+        "光面",
+        "Other",
+        "其他",
+        "Cumberland",
+        "坎伯兰",
+        "可购买",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -384928,12 +385176,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "sold",
+      "status": "available",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
     },
     "price": {
       "currency": "USD",
@@ -384994,11 +385242,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": false,
+      "publiclySellable": true,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
+      "reason": "Danish source status indicates available."
     }
   },
   {
@@ -388260,6 +388508,127 @@
     }
   },
   {
+    "id": "danish-74539198410440",
+    "source": "danish",
+    "sourceProductId": "74539198410440",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/neerup-classic-3-poker-sitter-2",
+    "entityType": "offer",
+    "displayName": "Neerup, Classic 3, Poker Sitter",
+    "displayNameEn": "Neerup, Classic 3, Poker Sitter",
+    "displayNameZh": null,
+    "rawTitle": "Neerup, Classic 3, Poker Sitter",
+    "brand": {
+      "rawName": "Neerup Pipes",
+      "canonicalName": "Neerup Pipes",
+      "slug": "neerup-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Poker",
+      "shapeSlug": "poker",
+      "shapeZhName": "扑克斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 193.75,
+      "rawText": "USD 193.75",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1414,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C300025-2d7002ab-945d-42fd-a865-7f19afc2aa45.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C300025-2d7002ab-945d-42fd-a865-7f19afc2aa45.JPG",
+        "https://dps-media.aperi.io/_C300026-11c43f2a-fe06-4c57-a139-b15835185189.JPG",
+        "https://dps-media.aperi.io/_C300027-d83d39d0-c9af-48bf-850c-f796286d1bd1.JPG",
+        "https://dps-media.aperi.io/_C300028-edf5d748-aafe-4c07-b001-f3749e509171.JPG",
+        "https://dps-media.aperi.io/_C300029-a9d8a1ae-0f0f-4258-aa8e-b1937fd8ad3b.JPG",
+        "https://dps-media.aperi.io/_C300030-4c1b0ad9-29bc-43b6-84a4-d820455bd439.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 149,
+      "heightMm": 64,
+      "weightGrams": 94,
+      "chamberDepthMm": 44,
+      "chamberDiameterMm": 21,
+      "outsideDiameterMm": 45
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Neerup Pipes",
+      "title": "Neerup, Classic 3, Poker Sitter",
+      "keywords": [
+        "n3900",
+        "全新未使用",
+        "Poker",
+        "扑克斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Neerup Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-75612823420848",
     "source": "danish",
     "sourceProductId": "75612823420848",
@@ -388906,12 +389275,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -388971,11 +389340,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -390345,12 +390714,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -390412,11 +390781,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -390636,6 +391005,125 @@
         "亚克力",
         "可购买",
         "White Star"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-88206810867916",
+    "source": "danish",
+    "sourceProductId": "88206810867916",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/chacom-reverse-calabash-straight-black-sand",
+    "entityType": "offer",
+    "displayName": "Chacom, Reverse Calabash, Straight, Black Sand",
+    "displayNameEn": "Chacom, Reverse Calabash, Straight, Black Sand",
+    "displayNameZh": null,
+    "rawTitle": "Chacom, Reverse Calabash, Straight, Black Sand",
+    "brand": {
+      "rawName": "Chacom",
+      "canonicalName": "Chacom",
+      "slug": "chacom",
+      "zhName": "查科姆",
+      "country": "France",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Calabash",
+      "shapeSlug": "calabash",
+      "shapeZhName": "葫芦斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 111.87,
+      "rawText": "USD 111.87",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 817,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C300020-24e1b1b0-1515-4b4e-80ef-0b96a1bc4d30.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C300020-24e1b1b0-1515-4b4e-80ef-0b96a1bc4d30.JPG",
+        "https://dps-media.aperi.io/_C300021-2f66b88f-2c5a-40bc-873b-f0944a9ca665.JPG",
+        "https://dps-media.aperi.io/_C300022-00ad3b20-0d01-44f8-857c-30e8482a4b43.JPG",
+        "https://dps-media.aperi.io/_C300023-0649c5e0-ac20-4309-bf0f-0b6125224844.JPG",
+        "https://dps-media.aperi.io/_C300024-44e08b90-16d0-45e1-871f-24f5f0c188b6.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 116,
+      "heightMm": 41,
+      "weightGrams": 30,
+      "chamberDepthMm": 29,
+      "chamberDiameterMm": 18.4,
+      "outsideDiameterMm": 30
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Chacom",
+      "title": "Chacom, Reverse Calabash, Straight, Black Sand",
+      "keywords": [
+        "全新未使用",
+        "Calabash",
+        "葫芦斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Chacom"
       ]
     },
     "integration": {
@@ -391971,6 +392459,127 @@
       "legacyPipeCompatible": true,
       "legacyMissingFields": [],
       "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-104792877610495",
+    "source": "danish",
+    "sourceProductId": "104792877610495",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/eltang-basic-pipe-smooth-poker-dark-brown-sand-4",
+    "entityType": "offer",
+    "displayName": "Eltang Basic Pipe, Sandblasted Poker, Dark Brown Sand",
+    "displayNameEn": "Eltang Basic Pipe, Sandblasted Poker, Dark Brown Sand",
+    "displayNameZh": null,
+    "rawTitle": "Eltang Basic Pipe, Sandblasted Poker, Dark Brown Sand",
+    "brand": {
+      "rawName": "Eltang Basic Pipes",
+      "canonicalName": "Eltang Basic Pipes",
+      "slug": "eltang-basic-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Poker",
+      "shapeSlug": "poker",
+      "shapeZhName": "扑克斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 156.25,
+      "rawText": "USD 156.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1141,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C170044-54f6b437-8eaa-4240-a423-3ea3a338b4e2.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C170044-54f6b437-8eaa-4240-a423-3ea3a338b4e2.JPG",
+        "https://dps-media.aperi.io/_C170045-da8dbcd1-6001-47b6-8e40-50aa96e7edac.JPG",
+        "https://dps-media.aperi.io/_C170046-0d2408c3-03c4-412c-b051-5aa5a791261b.JPG",
+        "https://dps-media.aperi.io/_C170047-3f245b65-648b-415c-8831-8febd9b109f0.JPG",
+        "https://dps-media.aperi.io/Basci_bag-8af7c2ac-aa9a-4813-9c9f-98b7652b189c.jpg",
+        "https://dps-media.aperi.io/Basic-Lid-Tam-23065511-76b6-4ae5-b4f7-6155aca93a63.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 134,
+      "heightMm": 48,
+      "weightGrams": 21,
+      "chamberDepthMm": 38,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 28
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Eltang Basic Pipes",
+      "title": "Eltang Basic Pipe, Sandblasted Poker, Dark Brown Sand",
+      "keywords": [
+        "eb704",
+        "全新未使用",
+        "Poker",
+        "扑克斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Eltang Basic Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
     },
     "publication": {
       "status": "eligible",
@@ -397653,6 +398262,130 @@
     }
   },
   {
+    "id": "danish-154174214753406",
+    "source": "danish",
+    "sourceProductId": "154174214753406",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/dunhill-christmas-2026-bent-rhodesian-115-300-2",
+    "entityType": "offer",
+    "displayName": "Dunhill, Christmas 2026, Bent Rhodesian, 115/300",
+    "displayNameEn": "Dunhill, Christmas 2026, Bent Rhodesian, 115/300",
+    "displayNameZh": null,
+    "rawTitle": "Dunhill, Christmas 2026, Bent Rhodesian, 115/300",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Rhodesian",
+      "shapeSlug": "rhodesian",
+      "shapeZhName": "牛头斗",
+      "finish": "Smooth",
+      "finishSlug": "smooth",
+      "finishZhName": "光面",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Cumberland",
+      "stemMaterialSlug": "cumberland",
+      "stemMaterialZhName": "坎伯兰",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 3124.38,
+      "rawText": "USD 3124.38",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 22808,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C300007-dc94adad-d693-492d-acba-17d84ca72dd4.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C300007-dc94adad-d693-492d-acba-17d84ca72dd4.JPG",
+        "https://dps-media.aperi.io/_C300001-c22e5c86-1ac7-4850-9cef-25884d804229.JPG",
+        "https://dps-media.aperi.io/_C300002-6f10544d-f1f4-4dbe-a863-a131a453c596.JPG",
+        "https://dps-media.aperi.io/_C300003-92e74131-56b7-4e64-92b3-fdee61919199.JPG",
+        "https://dps-media.aperi.io/_C300004-fc4a76f1-c569-4f8d-b16d-b535721f9e83.JPG",
+        "https://dps-media.aperi.io/_C300005-8923e5ca-dbb2-4130-a3f4-1a70d03c0ae2.JPG",
+        "https://dps-media.aperi.io/_C300006-88ec86b2-b751-49e4-adee-17efc5f5602d.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 133,
+      "heightMm": 43,
+      "weightGrams": 54,
+      "chamberDepthMm": 33,
+      "chamberDiameterMm": 19.1,
+      "outsideDiameterMm": 46
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Dunhill, Christmas 2026, Bent Rhodesian, 115/300",
+      "keywords": [
+        "dun27-1",
+        "全新未使用",
+        "Rhodesian",
+        "牛头斗",
+        "Smooth",
+        "光面",
+        "Other",
+        "其他",
+        "Cumberland",
+        "坎伯兰",
+        "可购买",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-156245111511066",
     "source": "danish",
     "sourceProductId": "156245111511066",
@@ -398421,12 +399154,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -398489,11 +399222,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -398543,12 +399276,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -398610,11 +399343,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -406797,6 +407530,127 @@
     }
   },
   {
+    "id": "danish-227102514706774",
+    "source": "danish",
+    "sourceProductId": "227102514706774",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/eltang-basic-pipe-sandblasted-poker-dark-brown-sand",
+    "entityType": "offer",
+    "displayName": "Eltang Basic Pipe, Sandblasted Poker, Black Sand",
+    "displayNameEn": "Eltang Basic Pipe, Sandblasted Poker, Black Sand",
+    "displayNameZh": null,
+    "rawTitle": "Eltang Basic Pipe, Sandblasted Poker, Black Sand",
+    "brand": {
+      "rawName": "Eltang Basic Pipes",
+      "canonicalName": "Eltang Basic Pipes",
+      "slug": "eltang-basic-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Poker",
+      "shapeSlug": "poker",
+      "shapeZhName": "扑克斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 156.25,
+      "rawText": "USD 156.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1141,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C170048-af1cbd1a-a8bc-48f6-b839-eacbb49e9a49.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C170048-af1cbd1a-a8bc-48f6-b839-eacbb49e9a49.JPG",
+        "https://dps-media.aperi.io/_C170049-2e356253-b674-491c-a536-be59ee2041e1.JPG",
+        "https://dps-media.aperi.io/_C170050-93932cc9-1d79-417c-9a54-edc545cd0f37.JPG",
+        "https://dps-media.aperi.io/_C170051-329df075-f685-466c-ba09-3e9692e828c5.JPG",
+        "https://dps-media.aperi.io/Basci_bag-84a68b4c-3809-423f-98dd-a33150b65720.jpg",
+        "https://dps-media.aperi.io/Basic-Lid-Tam-aab6a04a-afda-4fcf-9ac5-c5e833fd49ee.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 135,
+      "heightMm": 48,
+      "weightGrams": 22,
+      "chamberDepthMm": 39,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 29
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Eltang Basic Pipes",
+      "title": "Eltang Basic Pipe, Sandblasted Poker, Black Sand",
+      "keywords": [
+        "eb705",
+        "全新未使用",
+        "Poker",
+        "扑克斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Eltang Basic Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-228090431261611",
     "source": "danish",
     "sourceProductId": "228090431261611",
@@ -411728,6 +412582,127 @@
     }
   },
   {
+    "id": "danish-258762029728395",
+    "source": "danish",
+    "sourceProductId": "258762029728395",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/eltang-basic-pipe-smooth-poker-dark-brown-sand-3",
+    "entityType": "offer",
+    "displayName": "Eltang Basic Pipe, Sandblasted Poker, Dark Brown Sand",
+    "displayNameEn": "Eltang Basic Pipe, Sandblasted Poker, Dark Brown Sand",
+    "displayNameZh": null,
+    "rawTitle": "Eltang Basic Pipe, Sandblasted Poker, Dark Brown Sand",
+    "brand": {
+      "rawName": "Eltang Basic Pipes",
+      "canonicalName": "Eltang Basic Pipes",
+      "slug": "eltang-basic-pipes",
+      "zhName": null,
+      "country": null,
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Poker",
+      "shapeSlug": "poker",
+      "shapeZhName": "扑克斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": null,
+      "bowlMaterialSlug": null,
+      "bowlMaterialZhName": null,
+      "stemMaterial": "Acrylic",
+      "stemMaterialSlug": "acrylic",
+      "stemMaterialZhName": "亚克力",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": false,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 156.25,
+      "rawText": "USD 156.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 1141,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C170040-776297a0-cd6f-4fe1-9094-4b37bf7945a5.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C170040-776297a0-cd6f-4fe1-9094-4b37bf7945a5.JPG",
+        "https://dps-media.aperi.io/_C170041-e3112cb1-8f74-43ec-92b5-4d3265f51ef1.JPG",
+        "https://dps-media.aperi.io/_C170042-e21572fd-05d4-46ab-85f6-3149e33777e6.JPG",
+        "https://dps-media.aperi.io/_C170043-37bf33ae-5268-4370-926f-8ac7774fd872.JPG",
+        "https://dps-media.aperi.io/Basci_bag-1c6fb275-8f1c-42de-b7da-ebc025ffbf17.jpg",
+        "https://dps-media.aperi.io/Basic-Lid-Tam-7a4cddf9-ee86-48a9-9de1-d175c7cbce22.jpg"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 131,
+      "heightMm": 47,
+      "weightGrams": 20,
+      "chamberDepthMm": 38,
+      "chamberDiameterMm": 17,
+      "outsideDiameterMm": 28
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Eltang Basic Pipes",
+      "title": "Eltang Basic Pipe, Sandblasted Poker, Dark Brown Sand",
+      "keywords": [
+        "eb703",
+        "全新未使用",
+        "Poker",
+        "扑克斗",
+        "Sandblast",
+        "喷砂",
+        "Acrylic",
+        "亚克力",
+        "可购买",
+        "Eltang Basic Pipes"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": [
+        "bowlMaterial:null"
+      ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-260095330709098",
     "source": "danish",
     "sourceProductId": "260095330709098",
@@ -412378,12 +413353,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -412445,11 +413420,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -413826,12 +414801,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -413892,11 +414867,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
