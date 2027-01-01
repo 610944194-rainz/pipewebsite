@@ -63074,12 +63074,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -63139,11 +63139,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -67652,12 +67652,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -67717,11 +67717,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -107010,12 +107010,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -107077,11 +107077,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -187711,12 +187711,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -187779,11 +187779,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -189159,12 +189159,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -189226,11 +189226,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -287826,12 +287826,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -287891,11 +287891,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -349583,12 +349583,12 @@
       "canonical": "estate"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -349648,11 +349648,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -384770,6 +384770,128 @@
     }
   },
   {
+    "id": "danish-50198414626737",
+    "source": "danish",
+    "sourceProductId": "50198414626737",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/dunhill-cumberland-3203-zodiac-2027-32-528",
+    "entityType": "offer",
+    "displayName": "Dunhill, Cumberland 3203, Zodiac 2027, 32/528",
+    "displayNameEn": "Dunhill, Cumberland 3203, Zodiac 2027, 32/528",
+    "displayNameZh": null,
+    "rawTitle": "Dunhill, Cumberland 3203, Zodiac 2027, 32/528",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Cumberland",
+      "stemMaterialSlug": "cumberland",
+      "stemMaterialZhName": "坎伯兰",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 781.25,
+      "rawText": "USD 781.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 5703,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C310008-009e7b5b-bfda-416b-9029-4e62ca0ba971.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C310008-009e7b5b-bfda-416b-9029-4e62ca0ba971.JPG",
+        "https://dps-media.aperi.io/_C310009-812c6554-64a3-4b35-acb0-33cb72c5de47.JPG",
+        "https://dps-media.aperi.io/_C310010-6a9fbe33-28d2-454f-8241-351878582039.JPG",
+        "https://dps-media.aperi.io/_C310011-5f5b7fff-35a1-4b9f-b871-231766b3d5f2.JPG",
+        "https://dps-media.aperi.io/_C310012-30922c15-f14d-4f1c-9009-1ac61a4bd991.JPG",
+        "https://dps-media.aperi.io/_C310013-b8829bf4-5f8c-44f1-9e39-d8f318dc286a.JPG",
+        "https://dps-media.aperi.io/_C310014-a12eb0ba-b81f-418a-bc01-e7c414d29bfd.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 137,
+      "heightMm": 42,
+      "weightGrams": 30,
+      "chamberDepthMm": 36,
+      "chamberDiameterMm": 18.6,
+      "outsideDiameterMm": 33
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Dunhill, Cumberland 3203, Zodiac 2027, 32/528",
+      "keywords": [
+        "dun27-16",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Sandblast",
+        "喷砂",
+        "Briar",
+        "石楠木",
+        "Cumberland",
+        "坎伯兰",
+        "可购买",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
     "id": "danish-50199533704029",
     "source": "danish",
     "sourceProductId": "50199533704029",
@@ -386196,6 +386318,128 @@
       "adapterWarnings": [
         "bowlMaterial:null"
       ]
+    },
+    "publication": {
+      "status": "eligible",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "brandIndexEligible": true,
+      "filterEligible": true,
+      "countsTowardAnomalyRate": false,
+      "reason": "Danish source status indicates available."
+    }
+  },
+  {
+    "id": "danish-59511988839035",
+    "source": "danish",
+    "sourceProductId": "59511988839035",
+    "sourceUrl": "https://www.danishpipeshop.com/en/products/dunhill-cumberland-3203-zodiac-2027-527-528",
+    "entityType": "offer",
+    "displayName": "Dunhill, Cumberland 3203, Zodiac 2027, 527/528",
+    "displayNameEn": "Dunhill, Cumberland 3203, Zodiac 2027, 527/528",
+    "displayNameZh": null,
+    "rawTitle": "Dunhill, Cumberland 3203, Zodiac 2027, 527/528",
+    "brand": {
+      "rawName": "Dunhill",
+      "canonicalName": "Dunhill",
+      "slug": "dunhill",
+      "zhName": "登喜路",
+      "country": "United Kingdom",
+      "reviewStatus": "confirmed",
+      "indexEligible": true
+    },
+    "classification": {
+      "shape": "Billiard",
+      "shapeSlug": "billiard",
+      "shapeZhName": "撞球斗",
+      "finish": "Sandblast",
+      "finishSlug": "sandblast",
+      "finishZhName": "喷砂",
+      "bowlMaterial": "Briar",
+      "bowlMaterialSlug": "briar",
+      "bowlMaterialZhName": "石楠木",
+      "stemMaterial": "Cumberland",
+      "stemMaterialSlug": "cumberland",
+      "stemMaterialZhName": "坎伯兰",
+      "filter": "none",
+      "filterSizeMm": null,
+      "eligibility": {
+        "shape": true,
+        "finish": true,
+        "bowlMaterial": true,
+        "stemMaterial": true,
+        "filter": true
+      }
+    },
+    "condition": {
+      "raw": "全新未使用",
+      "canonical": "new"
+    },
+    "inventory": {
+      "status": "available",
+      "confidence": "source-status",
+      "listingEligible": true,
+      "publicIndexEligible": true,
+      "publiclySellable": true,
+      "reason": "Danish source status indicates available."
+    },
+    "price": {
+      "currency": "USD",
+      "amount": 781.25,
+      "rawText": "USD 781.25",
+      "msrpAmount": null,
+      "msrpRawText": null,
+      "siteDisplayAmount": 5703,
+      "siteDisplayCurrency": "CNY",
+      "siteDisplayReady": true
+    },
+    "images": {
+      "main": "https://dps-media.aperi.io/_C310007-5de3e5b7-52b4-4fda-b8d2-16337a55d497.JPG",
+      "gallery": [
+        "https://dps-media.aperi.io/_C310007-5de3e5b7-52b4-4fda-b8d2-16337a55d497.JPG",
+        "https://dps-media.aperi.io/_C310001-4831b2e8-dd99-43f5-ba75-693618c02d73.JPG",
+        "https://dps-media.aperi.io/_C310002-bcba96cb-ffa1-49dc-bf58-dfc119374150.JPG",
+        "https://dps-media.aperi.io/_C310003-2999de53-14d3-4dff-a3ed-9f26e03b090a.JPG",
+        "https://dps-media.aperi.io/_C310004-7e132903-522d-4d0e-ac7d-a72e4aac9342.JPG",
+        "https://dps-media.aperi.io/_C310005-1751aabe-3816-4a15-b31a-903a47526777.JPG",
+        "https://dps-media.aperi.io/_C310006-0bdc26ed-19cc-414f-9696-9e4e606f0ff0.JPG"
+      ]
+    },
+    "measurements": {
+      "lengthMm": 134,
+      "heightMm": 42,
+      "weightGrams": 29,
+      "chamberDepthMm": 37,
+      "chamberDiameterMm": 19,
+      "outsideDiameterMm": 32
+    },
+    "model": {
+      "canonicalModelKey": null,
+      "confidence": null
+    },
+    "search": {
+      "brand": "Dunhill",
+      "title": "Dunhill, Cumberland 3203, Zodiac 2027, 527/528",
+      "keywords": [
+        "dun27-15",
+        "全新未使用",
+        "Billiard",
+        "撞球斗",
+        "Sandblast",
+        "喷砂",
+        "Briar",
+        "石楠木",
+        "Cumberland",
+        "坎伯兰",
+        "可购买",
+        "Dunhill"
+      ]
+    },
+    "integration": {
+      "legacyPipeCompatible": true,
+      "legacyMissingFields": [],
+      "adapterWarnings": []
     },
     "publication": {
       "status": "eligible",
@@ -388071,12 +388315,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -388138,11 +388382,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -392397,12 +392641,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -392464,11 +392708,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -394215,12 +394459,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -394282,11 +394526,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
@@ -401086,12 +401330,12 @@
       "canonical": "new"
     },
     "inventory": {
-      "status": "available",
+      "status": "sold",
       "confidence": "source-status",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
-      "reason": "Danish source status indicates available."
+      "publiclySellable": false,
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     },
     "price": {
       "currency": "USD",
@@ -401151,11 +401395,11 @@
       "status": "eligible",
       "listingEligible": true,
       "publicIndexEligible": true,
-      "publiclySellable": true,
+      "publiclySellable": false,
       "brandIndexEligible": true,
       "filterEligible": true,
       "countsTowardAnomalyRate": false,
-      "reason": "Danish source status indicates available."
+      "reason": "Danish sold-reference products are retained; frontend sold filter decides visibility."
     }
   },
   {
